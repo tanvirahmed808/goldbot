@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Bot Terminal</title>
+<style>
+:root{--bg:#0a0e13;--panel:#111821;--panel2:#161f2b;--line:#222d3b;--text:#e6edf3;--muted:#8794a5;--dim:#5d6a7b;
+ --up:#2bb39a;--down:#ef5f5b;--amber:#f0b429;--blue:#5b9dff;--violet:#a78bfa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:13px/1.45 "Segoe UI",Inter,Arial,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--blue)}
+header{display:flex;align-items:center;gap:22px;padding:10px 18px;background:#0d131a;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.14em;font-size:13px;color:var(--amber);white-space:nowrap}
+.brand span{color:var(--muted);font-weight:500;letter-spacing:.04em;margin-left:8px}
+.quote{display:flex;align-items:baseline;gap:10px}
+.quote .sym{color:var(--muted);font-size:12px}
+.quote .px{font-size:26px;font-weight:650;letter-spacing:.01em}
+.quote .sub{color:var(--muted);font-size:12px}
+.pills{display:flex;gap:6px;flex-wrap:wrap}
+.pill{padding:3px 9px;border-radius:999px;border:1px solid var(--line);font-size:11.5px;color:var(--muted);white-space:nowrap;background:var(--panel)}
+.pill b{font-weight:600}
+.pill.ok{border-color:#1d5c50;color:var(--up)} .pill.bad{border-color:#6b2c2a;color:var(--down)} .pill.warn{border-color:#6b5215;color:var(--amber)}
+.acct{margin-left:auto;display:flex;gap:22px}
+.acct div{text-align:right} .acct .k{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em} .acct .v{font-size:16px;font-weight:600}
+nav{display:flex;gap:2px;padding:0 14px;background:#0d131a;border-bottom:1px solid var(--line)}
+nav button{background:none;border:0;color:var(--muted);padding:10px 14px;font:inherit;cursor:pointer;border-bottom:2px solid transparent}
+nav button.on{color:var(--text);border-bottom-color:var(--amber)} nav button:hover{color:var(--text)}
+main{padding:14px 18px 40px;max-width:1800px;margin:0 auto}
+.tab{display:none} .tab.on{display:block}
+.grid{display:grid;gap:12px}
+.g-main{grid-template-columns:minmax(0,1fr) 400px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))} .g3{grid-template-columns:repeat(3,minmax(0,1fr))} .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g6{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media(max-width:1200px){.g-main,.g2,.g3{grid-template-columns:1fr}.g4,.g6{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){header{gap:8px;padding:8px 10px;position:static}.acct{margin-left:0;width:100%;justify-content:space-between;gap:8px}nav{overflow-x:auto;white-space:nowrap;padding:0 6px}nav button{flex:0 0 auto}
+ main{padding:8px}.card{padding:10px;overflow-x:auto}.g4,.g6{grid-template-columns:1fr}#chart{height:360px!important}.card h3{flex-wrap:wrap}.card h3 .right{margin-left:0;width:100%}.row{flex-wrap:wrap}#toasts{right:6px;left:6px}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}
+.card h3{margin:0 0 10px;font-size:11.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;display:flex;align-items:center;gap:8px}
+.card h3 .right{margin-left:auto;text-transform:none;letter-spacing:0;font-weight:400}
+.kpi .v{font-size:22px;font-weight:650;line-height:1.2} .kpi .s{color:var(--muted);font-size:11.5px;margin-top:2px}
+.up{color:var(--up)} .down{color:var(--down)} .amber{color:var(--amber)} .muted{color:var(--muted)} .dim{color:var(--dim)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{font-weight:500;color:var(--muted);text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap;position:sticky;top:0;background:var(--panel)}
+td{padding:6px 8px;border-bottom:1px solid #18212c;vertical-align:top}
+td.n,th.n{text-align:right} tr:hover td{background:#141d28}
+.scroll{overflow:auto;max-height:420px}
+.tag{display:inline-block;white-space:nowrap;padding:1px 7px;border-radius:5px;font-size:11px;font-weight:600;letter-spacing:.03em}
+.tag.up{background:#10332d;color:var(--up)} .tag.down{background:#3a1c1c;color:var(--down)} .tag.flat{background:#1c2632;color:var(--muted)} .tag.amber{background:#3a2e10;color:var(--amber)}
+select,input,button.btn{font:inherit;color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:7px;padding:6px 9px}
+input{width:86px} label{color:var(--muted);font-size:11.5px;display:block;margin-bottom:3px}
+button.btn{cursor:pointer;font-weight:600} button.btn:hover{border-color:#3a4a5e}
+button.go{background:#12473e;border-color:#1c6a5c;color:#d6fff6} button.stop{background:#4a1f1e;border-color:#742e2c;color:#ffe1df}
+.row{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
+canvas{display:block;width:100%}
+.chartbox{position:relative}
+#tip{position:absolute;display:none;background:#0d131a;border:1px solid var(--line);padding:7px 9px;border-radius:7px;font-size:12px;pointer-events:none;white-space:nowrap;z-index:5}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.seg button{background:none;border:0;color:var(--muted);padding:4px 10px;font:inherit;cursor:pointer}
+.seg button.on{background:var(--panel2);color:var(--text)}
+.chk{text-transform:none;letter-spacing:0;font-weight:400;display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:12px;cursor:pointer;user-select:none}
+.chk input{width:auto}
+.pos{border:1px solid var(--line);border-radius:9px;padding:10px 12px;background:var(--panel2);margin-bottom:8px}
+.pos .pl{font-size:24px;font-weight:650}
+.bar{height:6px;border-radius:3px;background:#1c2632;position:relative;margin:8px 0 4px}
+.bar i{position:absolute;top:-3px;width:2px;height:12px;background:var(--text);border-radius:1px}
+.bar .l{position:absolute;left:0;top:0;bottom:0;background:#5a2624;border-radius:3px 0 0 3px} .bar .r{position:absolute;right:0;top:0;bottom:0;background:#134a41;border-radius:0 3px 3px 0}
+.gauge{height:10px;border-radius:5px;background:linear-gradient(90deg,#ef5f5b,#3a4656 50%,#2bb39a);position:relative;margin:10px 0 6px}
+.gauge i{position:absolute;top:-4px;width:4px;height:18px;background:#fff;border-radius:2px;transform:translateX(-2px)}
+.notes{margin:0;padding-left:18px;color:#c9d4e0} .notes li{margin:3px 0}
+pre{margin:0;font:11.5px/1.5 Consolas,monospace;color:#b9c4d1;white-space:pre-wrap;max-height:460px;overflow:auto}
+pre .e{color:var(--down)} pre .w{color:var(--amber)}
+#toasts{position:fixed;right:18px;top:70px;z-index:99;display:flex;flex-direction:column;gap:8px}
+.toast{background:#0d131a;border:1px solid #33465c;border-left:3px solid var(--amber);padding:11px 13px;border-radius:8px;max-width:380px;box-shadow:0 8px 24px rgba(0,0,0,.5);cursor:pointer}
+.msg{margin-top:8px;padding:8px 10px;border-radius:7px;background:#16202c;border:1px solid var(--line);display:none}
+footer{color:var(--dim);font-size:11.5px;padding:0 18px 20px;max-width:1800px;margin:0 auto}
+.lev{display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px dashed #1b2531}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">GOLD BOT TERMINAL<span id="acctKind">XAUUSD</span></div>
+  <div class="quote"><span class="sym">XAUUSD</span><span class="px" id="px">-</span><span class="sub" id="pxsub"></span></div>
+  <div class="pills" id="pills"></div>
+  <div class="acct">
+    <div><div class="k">Balance</div><div class="v" id="bal">-</div></div>
+    <div><div class="k">Equity</div><div class="v" id="eq">-</div></div>
+    <div><div class="k">Floating P/L</div><div class="v" id="fl">-</div></div>
+  </div>
+</header>
+<nav id="nav">
+  <button data-t="overview" class="on">Overview</button><button data-t="analysis">Market analysis</button>
+  <button data-t="news">News</button><button data-t="performance">Performance</button><button data-t="lab">Strategy lab</button>
+  <button data-t="activity">Activity &amp; log</button><button data-t="tv">TradingView</button>
+</nav>
+<div id="alarm" role="alert" style="display:none;background:#5a2624;color:#ffd9d6;padding:9px 18px;font-weight:600"></div>
+<div id="clocks" class="muted" style="padding:4px 18px;font-size:11.5px"></div>
+<div id="toasts"></div>
+<main>
+<section class="tab on" id="overview">
+  <div class="grid g-main">
+    <div class="card">
+      <h3>Live chart</h3>
+      <div class="chartbar" role="toolbar" aria-label="Chart time frame and overlays" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:8px">
+        <span class="seg" id="tfs"><button>M1</button><button>M5</button><button>M15</button><button class="on">H1</button><button>H4</button><button>D1</button></span>
+        <label class="chk"><input type="checkbox" id="oMA" checked>Moving averages</label>
+        <label class="chk"><input type="checkbox" id="oSR" checked>Support / resistance</label>
+        <label class="chk"><input type="checkbox" id="oFib">Fibonacci</label>
+        <label class="chk"><input type="checkbox" id="oFvg" checked>Fair value gaps</label>
+        <span class="right muted" id="chartnote" style="margin-left:auto"></span></div>
+      <div class="chartbox"><canvas id="chart" style="height:640px"></canvas><div id="tip"></div></div>
+      <div id="whyBox" style="display:none;margin-top:8px"></div>
+      <div class="muted" style="margin-top:6px;font-size:11.5px"><b>Click a candle to see why it formed.</b> Prices of your MT5 terminal, server time.
+        <span style="color:#f0b429">&#9473;</span> SMA 20 &nbsp;<span style="color:#5b9dff">&#9473;</span> SMA 50 &nbsp;<span style="color:#a78bfa">&#9473;</span> SMA 200 &nbsp;
+        &#9650; entry &nbsp;&#9660; exit &nbsp;<span class="up">- - take profit</span> &nbsp;<span class="down">- - stop loss</span></div>
+    </div>
+    <div class="grid" style="align-content:start">
+      <div class="card"><h3>Running trades <span class="right" id="posTotal"></span></h3><div id="positions" class="muted">loading ...</div></div>
+      <div class="card"><h3>Market bias <span class="right muted" id="confSession"></span></h3>
+        <div style="display:flex;align-items:baseline;gap:10px"><div id="confLabel" style="font-size:22px;font-weight:650">-</div><div class="muted" id="confSub"></div></div>
+        <div class="gauge"><i id="confNeedle" style="left:50%"></i></div>
+        <div class="muted" style="display:flex;justify-content:space-between;font-size:11px"><span>bearish</span><span>mixed</span><span>bullish</span></div>
+        <ul class="notes" id="notesShort" style="margin-top:8px"></ul></div>
+      <div class="card"><h3>Bot control</h3>
+        <div class="row">
+          <div><label>Strategy</label><select id="cStrategy"></select></div>
+          <div><label>Stop loss, USD (0 = auto)</label><input id="cSl" type="number" min="0" max="500" step="0.5" value="0"></div>
+          <div><label>Stop loss, x ATR (0 = off)</label><input id="cAtr" type="number" min="0" max="10" step="0.5" value="0"></div>
+          <div><label>Take profit, x stop</label><input id="cTp" type="number" min="0" max="20" step="0.5" value="2"></div>
+          <div><label>Hold, candles (0 = until TP / SL)</label><input id="cHold" type="number" min="0" max="120" step="1" value="4"></div>
+          <div><label title="When the trade is ahead by this many times its risk, the bot moves the stop loss to the entry price. 0 = off. Back-test (experiment_manage.py): no break-even or trailing rule beat a fixed stop; at 0.5 it was clearly worse. It only makes sense with a take profit above 1 x the stop.">Break-even at, x risk (0 = off)</label><input id="cBe" type="number" min="0" max="20" step="0.5" value="1"></div>
+          <div><label title="When the stop is moved, it goes to the entry price plus this many times the risk, so a part of the profit is kept. 0 = exactly the entry. Must be below the trigger.">Then keep, x risk</label><input id="cLock" type="number" min="0" max="10" step="0.1" value="0.3"></div>
+        </div>
+        <div class="row" style="margin-top:10px">
+          <button class="btn" id="bCareful" title="The rule that did least badly in the back-tests: SMA 20/50 cross, stop 2 ATR, target 2 ATR, up to 24 candles">Careful preset</button>
+          <button class="btn go" data-a="start">Start bot</button>
+          <button class="btn" id="bPause" data-a="pause">Pause new entries</button>
+          <button class="btn stop" data-a="stop">Stop bot</button>
+          <button class="btn stop" id="bClose" data-a="close" disabled title="Closes the bot's own open position at the market price, through the bot's own safety checks">Close position now</button>
+        </div>
+        <div style="border-top:1px solid var(--line,#243044);margin-top:10px;padding-top:8px">
+          <div class="muted" style="font-size:12px;margin-bottom:6px"><b style="color:var(--text)">Trade by hand</b> &middot; you choose the direction, the bot does the rest (0.01 lot, stop loss, take profit, profit lock, time exit)</div>
+          <div class="row">
+            <div><label>Stop loss, x ATR (H1)</label><input id="mAtr" type="number" min="0.5" max="10" step="0.5" value="2"></div>
+            <div><label>Take profit, x stop</label><input id="mTp" type="number" min="0" max="20" step="0.5" value="1.5"></div>
+            <div><label title="Only asks the terminal whether it would accept the order. Nothing is sent.">Check only</label><input id="mCheck" type="checkbox" style="width:auto"></div>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <button class="btn go" id="bBuy" style="min-width:110px">BUY 0.01</button>
+            <button class="btn stop" id="bSell" style="min-width:110px">SELL 0.01</button>
+          </div>
+        </div>
+        <details style="margin-top:8px"><summary class="muted" style="cursor:pointer;font-size:12px">Fixed safety settings (read-only, set in bot.py)</summary><div id="settings" class="muted" style="font-size:12px;margin-top:6px"></div></details>
+        <div class="msg" id="msg"></div>
+        <div class="dim" style="margin-top:8px;font-size:11.5px">Demo account only &middot; 0.01 lot &middot; one position at a time. "Pause" lets the bot still close its open trade; "Stop" does not close it.</div>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:12px"><h3>Level setups: sell at resistance, buy at support <span class="right muted">H1 levels &middot; M15 rejection candle &middot; stop beyond the level &middot; target at the next level &middot; you decide, the button opens 0.01 lot</span></h3>
+    <div id="setups" class="scroll" style="max-height:440px"><div class="muted">reading the levels ...</div></div>
+    <h3 style="margin-top:12px">Signal journal <span class="right muted" id="journalSub"></span></h3>
+    <div id="journalGroups" class="muted" style="font-size:12.5px;margin-bottom:6px"></div>
+    <div id="journal" class="scroll" style="max-height:200px"></div>
+    <div class="dim" style="font-size:11.5px;margin-top:6px">Every setup that reaches the state REJECTED is written down by itself (also when this page is closed, as long as the dashboard runs) and scored later with the M1 candles: target first = won, stop first = lost, neither after 24 hours = closed at the price. Honest note: as a mechanical rule, "rejection at a level" LOST in the back-test of 2018 to 2026 (results/19). So a grade is a checklist, not a forecast; this journal is the proof that counts. Under 30 closed signals the hit rate says nothing.</div></div>
+  <div class="card" style="margin-top:12px"><h3>Paper trades of all 12 entry rules <span class="right muted">nothing is sent &middot; every H1 signal is written down and scored &middot; stop 2 x ATR, target the same distance</span></h3>
+    <div id="paperRules" class="scroll" style="max-height:330px"></div>
+    <div id="paperRows" class="scroll" style="max-height:200px;margin-top:8px"></div>
+    <div class="dim" style="font-size:11.5px;margin-top:6px">The bot trades one rule with demo money. The other rules are followed here on paper at the same moment, so they can be compared without risk. A rule deserves the demo account only after 30 or more closed paper trades with a net result above zero and a hit-rate range that lies above 50% (target and stop are equal, costs included). Until then every figure here is noise.</div></div>
+  <div class="card" style="margin-top:12px"><h3>50-pip trade ideas, from the M1 / M5 / M15 charts <span class="right muted">target 50 pips = 5.00 USD &middot; stop 25 pips = 2.50 USD &middot; one row per side &middot; signals only, the bot does not trade them</span></h3>
+    <div id="ideas" class="scroll" style="max-height:300px"><div class="muted">reading the M1, M5 and M15 charts ...</div></div>
+    <div class="dim" style="font-size:11.5px;margin-top:6px">A rule fired on one of the last 3 closed candles. Stars: with the H1 trend, 50 pips of room before the next H1 level, enough hourly movement. In the back-test these rules reached the target about one time in three, which is what a random entry does with a 2 : 1 target, so treat them as candidates to look at, not as calls.</div></div>
+  <div class="grid g6" style="margin-top:12px" id="kpis"></div>
+  <div class="card" style="margin-top:12px"><h3>Latest trades</h3><div class="scroll" id="tradesShort"></div></div>
+</section>
+
+<section class="tab" id="analysis">
+  <div class="grid g2">
+    <div class="card"><h3>Trend, momentum and volatility by time frame <span class="right muted" id="anTime"></span></h3><div id="mtf"></div></div>
+    <div class="card"><h3>Reading</h3><ul class="notes" id="notes"></ul>
+      <div id="modelBox" style="margin-top:10px"></div></div>
+  </div>
+  <div class="card" style="margin-top:12px"><h3>Why did this candle form? <span class="right muted">newest closed candle of each time frame &middot; click any candle on the chart for its own answer</span></h3>
+    <div class="grid g3" id="candleCards" style="align-items:start"></div>
+    <h3 style="margin-top:14px">The last 6 H1 candles</h3><div id="candleH1"></div>
+    <div class="dim" style="font-size:11.5px;margin-top:6px">Evidence checked for every candle: US news releases and their surprise, the US dollar (EURUSD, USDJPY), silver and US stocks in the same candle, levels that broke or held, yesterday's high and low, round numbers, trading activity, session opens, and what the press wrote. Dots show how strong each piece of evidence is. The answer is "most likely": the orders themselves cannot be seen by anyone outside the market.</div></div>
+  <div class="grid g3" style="margin-top:12px">
+    <div class="card"><h3>Strategy signals on the last closed H1 candle</h3><div id="signals"></div></div>
+    <div class="card"><h3>Key levels</h3><div id="levels"></div></div>
+    <div class="card"><h3>Fibonacci and fair value gaps (H1)</h3><div id="fib"></div></div>
+  </div>
+</section>
+
+<section class="tab" id="news">
+  <div class="grid g2">
+    <div class="card"><h3>Gold headlines, last 2 days <span class="right muted" id="hlCount"></span></h3>
+      <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px"><div id="hlLabel" style="font-size:20px;font-weight:650">-</div><div class="muted" id="hlSub"></div></div>
+      <div class="scroll" id="headlines" style="max-height:430px"></div>
+      <div class="dim" style="font-size:11.5px;margin-top:6px">Tone = a simple count of rising and falling words in each headline. It shows what the press is saying, not where the price goes next.</div></div>
+    <div class="grid" style="align-content:start">
+      <div class="card"><h3>Next US releases (server time) and what gold usually did after them</h3><div id="newsNext" class="scroll"></div></div>
+      <div class="card"><h3>Last releases: what the chart did after</h3><div id="recent" class="scroll"></div></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:12px"><h3>Gold after each HIGH-impact US release, 2022-2026 <span class="right muted">median moves in USD of price, from our own M15 candles</span></h3>
+    <div id="reactions" class="scroll" style="max-height:520px"></div>
+    <div class="dim" style="font-size:11.5px;margin-top:6px">"Quiet 15 min" is what gold moves at that hour on any day. "Carried on" = the first 15-minute move continued over the rest of the hour (50% is a coin flip). "Against the surprise" = a number above the forecast sent gold down in the first 15 minutes.</div></div>
+</section>
+
+<section class="tab" id="performance">
+  <div class="grid g6" id="kpis2"></div>
+  <div class="grid g2" style="margin-top:12px">
+    <div class="card"><h3>Equity curve: closed trades and the running one (USD, 0.01 lot)</h3><canvas id="curve" style="height:240px"></canvas><div class="muted" id="curveNote" style="font-size:11.5px;margin-top:6px"></div></div>
+    <div class="card"><h3>By strategy</h3><div id="byStrategy"></div>
+      <h3 style="margin-top:14px">Signals: right or wrong after 4 candles <span class="right muted">direction only, before costs</span></h3><div id="sigScore"></div></div>
+  </div>
+  <div class="card" style="margin-top:12px"><h3>Trade history <span class="right"><a href="/api/export?what=trades" style="color:var(--muted)">Download CSV</a></span></h3><div class="scroll" id="trades" style="max-height:520px"></div></div>
+  <div class="card" style="margin-top:12px"><h3>Signal check, candle by candle</h3><div class="scroll" id="sigRows"></div></div>
+</section>
+
+<section class="tab" id="lab">
+  <div class="card"><h3>How every strategy did on past data (costs included)</h3>
+    <div class="muted" style="margin-bottom:10px">Each strategy was tested with rules fixed in advance: profit overall, profit in two thirds of the years, t-statistic above 3, and better than the same entries with a coin-flip direction. A high win rate alone is not a profit.</div>
+    <div id="labTables"></div></div>
+</section>
+
+<section class="tab" id="activity">
+  <div class="grid g2">
+    <div class="card"><h3>Decisions <span class="right muted">server time &middot; <a href="/api/export?what=decisions" style="color:var(--muted)">Download CSV (UTC)</a></span></h3><div class="scroll" id="decisions" style="max-height:560px"></div></div>
+    <div class="card"><h3>Bot log <span class="right muted">as the bot wrote it: this PC's clock</span></h3><pre id="log"></pre></div>
+  </div>
+  <div class="card" style="margin-top:12px"><h3>Orders <span class="right muted">server time</span></h3><div class="scroll" id="orders"></div></div>
+</section>
+
+<section class="tab" id="tv">
+  <div class="card"><h3>TradingView chart <span class="right muted">prices from OANDA, not from the bot's broker: they can differ by a few cents</span></h3>
+    <div id="tvbox" style="height:680px"></div></div>
+</section>
+</main>
+<footer>Demo account. The dashboard reads; only bot.py can send an order. No strategy shown here has passed its back-test rule, so nothing on this page is a promise of profit.</footer>
+
+<script>
+const $=id=>document.getElementById(id), S={tf:localStorage.tf||'H1',live:null,chart:null,an:null,perf:null};
+const f2=v=>v==null?'-':Number(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const sg=v=>v==null?'-':(v>=0?'+':'')+f2(v), cls=v=>v>0?'up':v<0?'down':'muted', pc=v=>v==null?'-':(v*100).toFixed(0)+'%';
+const esc=s=>String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const tm=t=>{const d=new Date(t*1000);return d.toISOString().slice(5,16).replace('T',' ');};
+const get=async u=>{const r=await fetch(u);return r.json();};
+function tbl(cols,rows,empty){if(!rows||!rows.length)return '<div class="muted" style="padding:6px 2px">'+(empty||'Nothing yet.')+'</div>';
+ return '<table><tr>'+cols.map(c=>'<th class="'+(c[2]||'')+'">'+c[0]+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+cols.map(c=>'<td class="'+(c[2]||'')+'">'+c[1](r)+'</td>').join('')+'</tr>').join('')+'</table>';}
+const tag=(t,k)=>'<span class="tag '+k+'">'+t+'</span>';
+const resTag=r=>r==='WON'||r==='RIGHT'?tag(r,'up'):r==='LOST'||r==='WRONG'?tag(r,'down'):r==='RUNNING'||r==='WAITING'?tag(r,'amber'):tag(r||'-','flat');
+
+// ---- tabs
+$('nav').onclick=e=>{const t=e.target.dataset.t;if(!t)return;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b===e.target));
+ document.querySelectorAll('.tab').forEach(s=>s.classList.toggle('on',s.id===t));if(t==='tv')loadTV();draw();drawCurve();};
+let tvLoaded=false;function loadTV(){if(tvLoaded)return;tvLoaded=true;const s=document.createElement('script');s.src='https://s3.tradingview.com/tv.js';
+ s.onload=()=>{try{new TradingView.widget({container_id:'tvbox',symbol:'OANDA:XAUUSD',interval:'60',autosize:true,timezone:'Etc/UTC',theme:'dark',style:'1',locale:'en',hide_side_toolbar:false,allow_symbol_change:true,withdateranges:true});}catch(e){}};
+ s.onerror=()=>{$('tvbox').innerHTML='<div class="muted">The TradingView chart could not be loaded (no internet?).</div>';};document.head.appendChild(s);}
+
+// ---- live
+async function loadLive(){let d;try{d=await get('/api/live');}catch(e){$('pills').innerHTML='<span class="pill bad">dashboard server not reachable</span>';return;}renderLive(d);}
+function renderLive(d){
+ if(d.error){$('pills').innerHTML='<span class="pill bad">'+esc(d.error)+'</span>';return;}
+ const prev=S.live?S.live.bid:d.bid;S.live=d;
+ $('px').textContent=f2(d.bid);$('px').className='px '+(d.bid>prev?'up':d.bid<prev?'down':'');
+ $('pxsub').textContent='ask '+f2(d.ask)+' · spread '+d.spread_points+' pts · '+tm(d.tick_time)+' server';
+ $('bal').textContent=f2(d.balance);$('eq').textContent=f2(d.equity);$('fl').textContent=sg(d.floating);$('fl').className='v '+cls(d.floating);
+ const b=d.bot,p=[];
+ p.push(b.running?'<span class="pill ok"><b>BOT RUNNING</b></span>':'<span class="pill bad" title="'+esc(d.bot_reason)+'"><b>BOT STOPPED</b></span>');
+ $('acctKind').innerHTML=d.demo?'XAUUSD &middot; DEMO ACCOUNT':'<b class="down">XAUUSD &middot; NOT A DEMO ACCOUNT: the bot refuses to trade on it</b>';
+ const off=d.server_offset_hours,pc0=-new Date().getTimezoneOffset()/60,utc=h=>'UTC'+(h>=0?'+':'')+h;
+ $('clocks').textContent='Clocks: chart, tables and candle times = broker server time ('+utc(off)+'). Bot log lines = this PC ('+utc(pc0)+', server '+(off-pc0>=0?'+':'')+(off-pc0)+' h).';
+ const al=$('alarm');if(d.unmanaged_position){al.style.display='block';al.textContent='THE BOT IS NOT RUNNING AND A POSITION IS OPEN. Nobody manages it: it only has its stop loss and take profit on the server. '+d.bot_reason+' Press Start bot, or close the position in the terminal.';
+  if(!S.alarmed){S.alarmed=true;toast('Bot stopped with a position open',d.bot_reason);}}
+ else{al.style.display=b.running?'none':'block';al.textContent=b.running?'':'The bot is not running. '+d.bot_reason;S.alarmed=false;}
+ if(b.mode)p.push('<span class="pill '+(b.mode==='LIVE_DEMO'?'ok':'warn')+'">'+(b.mode==='LIVE_DEMO'?'LIVE DEMO orders':'DRY RUN (nothing sent)')+'</span>');
+ if(b.paused)p.push('<span class="pill warn">new entries paused</span>');
+ if(b.kill_switch)p.push('<span class="pill bad">KILL SWITCH</span>');
+ p.push('<span class="pill '+(d.algo_trading?'ok':'bad')+'">Algo Trading '+(d.algo_trading?'on':'OFF')+'</span>');
+ p.push('<span class="pill '+(d.connected?'ok':'bad')+'">'+(d.connected?esc(d.server):'terminal offline')+'</span>');
+ p.push('<span class="pill">'+esc(d.session)+'</span>');
+ if(b.last)p.push('<span class="pill" title="'+esc(b.last.reason)+'">last: '+esc(b.last.action)+' · log '+(b.log_age_minutes==null?'-':b.log_age_minutes+' min ago')+'</span>');
+ $('pills').innerHTML=p.join('');
+ $('bClose').disabled=!d.positions.some(q=>q.by==='bot');
+ $('bPause').textContent=b.paused?'Allow new entries':'Pause new entries';$('bPause').dataset.a=b.paused?'resume':'pause';
+ if(d.message){$('msg').style.display='block';$('msg').textContent=d.message;}
+ // running trades
+ $('posTotal').innerHTML=d.positions.length?'<span class="'+cls(d.floating)+'" style="font-weight:650">'+sg(d.floating)+' USD</span>':'';
+ $('positions').innerHTML=d.positions.length?d.positions.map(q=>{const dir=q.side==='BUY'?1:-1,risk=q.sl?Math.abs(q.entry-q.sl)*q.volume*100:null,rew=q.tp?Math.abs(q.tp-q.entry)*q.volume*100:null;
+  let bar='';if(q.sl&&q.tp){const lo=Math.min(q.sl,q.tp),hi=Math.max(q.sl,q.tp),x=v=>Math.max(0,Math.min(100,(v-lo)/(hi-lo)*100)),xe=x(q.entry),xn=x(q.now);
+   bar='<div class="bar">'+(dir===1?'<span class="l" style="width:'+xe+'%"></span><span class="r" style="width:'+(100-xe)+'%"></span>':'<span class="r" style="left:0;right:auto;width:'+xe+'%;border-radius:3px 0 0 3px"></span><span class="l" style="left:auto;right:0;width:'+(100-xe)+'%;border-radius:0 3px 3px 0"></span>')+'<i style="left:'+xn+'%"></i></div>'+
+   '<div class="muted" style="display:flex;justify-content:space-between;font-size:11px"><span>'+(dir===1?'SL ':'TP ')+f2(lo)+'</span><span>entry '+f2(q.entry)+'</span><span>'+(dir===1?'TP ':'SL ')+f2(hi)+'</span></div>';}
+  return '<div class="pos"><div style="display:flex;justify-content:space-between;align-items:baseline"><div>'+tag(q.side,dir===1?'up':'down')+' <b>'+q.volume+' lot</b> <span class="muted">opened '+tm(q.opened)+' · '+q.by+'</span></div><div class="pl '+cls(q.profit)+'">'+sg(q.profit)+'</div></div>'+
+   '<div class="muted" style="margin-top:4px">entry '+f2(q.entry)+' → now <b style="color:var(--text)">'+f2(q.now)+'</b> ('+sg((q.now-q.entry)*dir)+')</div>'+bar+
+   '<div class="muted" style="margin-top:6px;font-size:12px">Stop loss '+(q.sl?f2(q.sl)+' <span class="down">(−'+f2(risk)+' USD)</span>':'<span class="down">none</span>')+' · Take profit '+(q.tp?f2(q.tp)+' <span class="up">(+'+f2(rew)+' USD)</span>':'<span class="down">none on the server</span>')+'<br><span class="dim">Both are read from the position on the broker\'s server right now, not from the bot\'s log.</span></div></div>';}).join('')
+  :'<div class="muted">No trade is running.</div>';
+ draw();if(S.perf)drawCurve();}
+
+// ---- chart
+const cv=$('chart'),tip=$('tip');
+$('tfs').onclick=e=>{if(e.target.tagName!=='BUTTON')return;S.tf=e.target.textContent;localStorage.tf=S.tf;markTf();loadChart();};
+function markTf(){document.querySelectorAll('#tfs button').forEach(b=>b.classList.toggle('on',b.textContent===S.tf));}
+['oMA','oSR','oFib','oFvg'].forEach(i=>{$(i).checked=localStorage[i]?localStorage[i]==='1':$(i).checked;$(i).onchange=()=>{localStorage[i]=$(i).checked?'1':'0';draw();};});
+async function loadChart(full){try{const old=S.chart,inc=full!==true&&old&&old.timeframe===S.tf&&old.candles.length>5;
+ const d=await get('/api/chart?tf='+S.tf+(inc?'&since='+old.candles[old.candles.length-2][0]:''));if(d.error){$('chartnote').textContent=d.error;return;}
+ if(d.update){if(S.chart!==old||d.timeframe!==S.tf)return;const i=old.candles.findIndex(k=>k[0]===d.candles[0][0]);if(i<0)return loadChart(true);   // only the newest candles came
+  const keys=['candles','sma20','sma50','sma200','patterns'];keys.forEach(k=>{old[k]=old[k].slice(0,i).concat(d[k]);});
+  const extra=old.candles.length-300;if(extra>0)keys.forEach(k=>{old[k]=old[k].slice(extra);});
+  ['support','resistance','gaps','fibonacci','marks'].forEach(k=>{old[k]=d[k];});}
+ else if(d.timeframe===S.tf)S.chart=d;$('chartnote').textContent='';draw();}catch(e){}}
+function draw(){const d=S.chart;if(!d||!cv.clientWidth)return;const dpr=devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;cv.width=w*dpr;cv.height=h*dpr;
+ const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,w,h);
+ const show=Math.min(d.candles.length,Math.max(60,Math.floor((w-80)/7))),off=d.candles.length-show,K=d.candles.slice(off),L=6,R=70,T=10,B=22,n=K.length;
+ let lo=Infinity,hi=-Infinity;K.forEach(k=>{lo=Math.min(lo,k[3]);hi=Math.max(hi,k[2]);});
+ const pos=(S.live&&S.live.positions)||[];pos.forEach(p=>{[p.entry,p.sl,p.tp].forEach(v=>{if(v&&Math.abs(v-K[n-1][4])<(hi-lo)*1.2){lo=Math.min(lo,v);hi=Math.max(hi,v);}});});
+ const pad=(hi-lo)*0.05||1;lo-=pad;hi+=pad;const st=(w-L-R)/n,y=p=>T+(hi-p)/(hi-lo)*(h-T-B),x=i=>L+st*(i+.5),inY=p=>p>lo&&p<hi;
+ c.font='11px Segoe UI';c.lineWidth=1;
+ for(let i=0;i<=6;i++){const p=lo+(hi-lo)*i/6;c.strokeStyle='#17202b';c.beginPath();c.moveTo(L,y(p));c.lineTo(w-R,y(p));c.stroke();c.fillStyle='#6d7b8d';c.fillText(p.toFixed(2),w-R+8,y(p)+4);}
+ for(let i=0;i<n;i+=Math.ceil(n/9)){c.fillStyle='#6d7b8d';c.fillText(tm(K[i][0]),x(i)-28,h-6);}
+ const used=[],hline=(p,col,label,dash,right)=>{if(!inY(p))return;c.setLineDash(dash||[]);c.strokeStyle=col;c.beginPath();c.moveTo(L,y(p));c.lineTo(w-R,y(p));c.stroke();c.setLineDash([]);
+  if(label&&!used.some(u=>u[0]===!!right&&Math.abs(u[1]-y(p))<13)){used.push([!!right,y(p)]);c.fillStyle=col;c.fillText(label,right?w-R-c.measureText(label).width-6:L+6,y(p)-4);}};
+ if($('oFvg').checked)(d.gaps||[]).forEach(g=>{const i=K.findIndex(k=>k[0]>=g.time);if(i<0||(!inY(g.top)&&!inY(g.bottom)))return;
+  c.fillStyle=g.kind==='bullish'?'rgba(43,179,154,.13)':'rgba(239,95,91,.13)';c.fillRect(x(i)-st/2,y(g.top),w-R-x(i)+st/2,y(g.bottom)-y(g.top));});
+ if($('oSR').checked){(d.support||[]).slice(0,3).forEach(p=>hline(p,'rgba(43,179,154,.6)','support '+p.toFixed(2),[2,4],true));(d.resistance||[]).slice(0,3).forEach(p=>hline(p,'rgba(239,95,91,.6)','resistance '+p.toFixed(2),[2,4],true));}
+ if($('oFib').checked&&d.fibonacci)Object.entries(d.fibonacci.levels).forEach(([k,p])=>hline(p,'rgba(240,180,41,.5)','fib '+k+'  '+p.toFixed(2),[6,5],true));
+ K.forEach((k,i)=>{const up=k[4]>=k[1];c.strokeStyle=c.fillStyle=up?'#2bb39a':'#ef5f5b';c.beginPath();c.moveTo(x(i),y(k[2]));c.lineTo(x(i),y(k[3]));c.stroke();
+  c.fillRect(x(i)-st*.33,y(Math.max(k[1],k[4])),Math.max(1,st*.66),Math.max(1,Math.abs(y(k[1])-y(k[4]))));});
+ if($('oMA').checked)[['sma20','#f0b429'],['sma50','#5b9dff'],['sma200','#a78bfa']].forEach(([key,col])=>{const a=d[key].slice(off);c.strokeStyle=col;c.lineWidth=1.4;c.beginPath();let on=false;
+  a.forEach((v,i)=>{if(v==null||!inY(v)){on=false;return;}if(on)c.lineTo(x(i),y(v));else{c.moveTo(x(i),y(v));on=true;}});c.stroke();c.lineWidth=1;});
+ const span=n>1?K[1][0]-K[0][0]:3600;(d.marks||[]).slice().reverse().forEach(m=>{const i=(m[0]-K[0][0])/span;if(i<0||i>n||!inY(m[2]))return;const X=L+st*(i+.5),Y=y(m[2]),o=m[1]==='OPEN';
+  c.fillStyle=o?'#e6edf3':'#f0b429';c.beginPath();if(o){c.moveTo(X,Y);c.lineTo(X-6,Y+11);c.lineTo(X+6,Y+11);}else{c.moveTo(X,Y);c.lineTo(X-6,Y-11);c.lineTo(X+6,Y-11);}c.closePath();c.fill();});
+ pos.forEach(p=>{hline(p.entry,'#8794a5','entry '+p.entry.toFixed(2),[1,3]);if(p.sl)hline(p.sl,'#ef5f5b','stop loss '+p.sl.toFixed(2),[5,4]);if(p.tp)hline(p.tp,'#2bb39a','take profit '+p.tp.toFixed(2),[5,4]);});
+ const px=S.live?S.live.bid:K[n-1][4];if(inY(px)){c.setLineDash([2,3]);c.strokeStyle='#e6edf3';c.beginPath();c.moveTo(L,y(px));c.lineTo(w-R,y(px));c.stroke();c.setLineDash([]);
+  c.fillStyle='#e6edf3';c.fillRect(w-R+3,y(px)-9,R-6,18);c.fillStyle='#0a0e13';c.font='bold 11px Segoe UI';c.fillText(px.toFixed(2),w-R+8,y(px)+4);}
+ cv._g={L,st,n,K};}
+cv.onmousemove=e=>{const g=cv._g;if(!g)return;const r=cv.getBoundingClientRect(),i=Math.floor((e.clientX-r.left-g.L)/g.st);if(i<0||i>=g.n){tip.style.display='none';return;}
+ const k=g.K[i];tip.style.display='block';tip.style.left=Math.min(e.clientX-r.left+14,r.width-190)+'px';tip.style.top=Math.max(4,e.clientY-r.top-70)+'px';
+ const pn=S.chart&&S.chart.patterns?S.chart.patterns[S.chart.candles.length-g.n+i]:'';tip.innerHTML=(pn?'<b class="amber">'+esc(pn)+'</b><br>':'')+'<b>'+tm(k[0])+'</b><br>O '+f2(k[1])+' &nbsp; H '+f2(k[2])+'<br>L '+f2(k[3])+' &nbsp; C '+f2(k[4])+'<br><span class="'+cls(k[4]-k[1])+'">'+sg(k[4]-k[1])+'</span> &nbsp; range '+f2(k[2]-k[3]);};
+cv.onmouseleave=()=>tip.style.display='none';cv.style.cursor='pointer';
+cv.onclick=async e=>{const g=cv._g;if(!g)return;const r=cv.getBoundingClientRect(),i=Math.floor((e.clientX-r.left-g.L)/g.st);if(i<0||i>=g.n)return;const box=$('whyBox');box.style.display='block';
+ box.innerHTML='<div class="muted">checking news, dollar, levels for the '+S.tf+' candle of '+tm(g.K[i][0])+' ...</div>';
+ try{const d=await get('/api/why?tf='+S.tf+'&t='+g.K[i][0]);box.innerHTML=d.error?'<div class="pos" style="margin:0"><span class="muted">'+esc(d.error.replace('ValueError: ',''))+'</span></div>':whyCard(d[0]);}catch(x){box.innerHTML='';}};window.onresize=()=>{draw();drawCurve();};
+
+// ---- analysis
+const trendTag=t=>tag(t,t.includes('up')?'up':t.includes('down')?'down':'flat');
+async function loadAnalysis(){let d;try{d=await get('/api/analysis');}catch(e){return;}if(d.error){$('notes').innerHTML='<li>'+esc(d.error)+'</li>';return;}S.an=d;
+ const cf=d.confluence;$('confLabel').textContent=cf.label.toUpperCase();$('confLabel').className=cf.score>0?'up':cf.score<0?'down':'muted';
+ const against=(cf.score<0&&cf.buy_signals>cf.sell_signals)||(cf.score>0&&cf.sell_signals>cf.buy_signals);
+ $('confSub').innerHTML='score '+(cf.score>0?'+':'')+cf.score.toFixed(2)+' on a scale of −1 to +1 (trend of each time frame; H1, H4, D1 weigh double, M1 half)<br>down: '+(cf.down.join(', ')||'none')+' · up: '+(cf.up.join(', ')||'none')+(cf.flat.length?' · flat: '+cf.flat.join(', '):'')+
+  '<br>H1 entry rules that fired on the last closed candle: '+cf.buy_signals+' buy / '+cf.sell_signals+' sell of '+cf.rules+(against?' <span class="amber">(against the bias: these are bounce rules, not counted in the score)</span>':' (not counted in the score)');
+ $('confNeedle').style.left=Math.max(2,Math.min(98,50+cf.score*48))+'%';$('confSession').textContent=d.session;
+ $('notesShort').innerHTML=d.notes.slice(0,3).map(n=>'<li>'+esc(n)+'</li>').join('');$('notes').innerHTML=d.notes.map(n=>'<li>'+esc(n)+'</li>').join('');
+ $('anTime').textContent='server time '+d.server_time.slice(0,16);
+ $('mtf').innerHTML=tbl([['Time frame',r=>'<b>'+r.timeframe+'</b>'],['Trend',r=>trendTag(r.trend)],['Close',r=>f2(r.close),'n'],['vs SMA 20',r=>'<span class="'+cls(r.close-r.sma20)+'">'+sg(r.close-r.sma20)+'</span>','n'],
+  ['vs SMA 50',r=>'<span class="'+cls(r.close-r.sma50)+'">'+sg(r.close-r.sma50)+'</span>','n'],['vs SMA 200',r=>r.sma200==null?'-':'<span class="'+cls(r.close-r.sma200)+'">'+sg(r.close-r.sma200)+'</span>','n'],
+  ['RSI 14',r=>r.rsi==null?'-':r.rsi,'n'],['Momentum',r=>tag(r.momentum,r.momentum==='bullish'||r.momentum==='oversold'?'up':r.momentum==='bearish'||r.momentum==='overbought'?'down':'flat')],
+  ['ATR',r=>f2(r.atr),'n'],['Vol.',r=>r.volatility?tag(r.volatility,r.volatility==='high'?'amber':'flat'):'-'],['Change, 20 c.',r=>r.change_20==null?'-':'<span class="'+cls(r.change_20)+'">'+sg(r.change_20)+'%</span>','n']],d.readings);
+ const m=d.model;$('modelBox').innerHTML=m?'<h3>The bot\'s own models (last decision, candle '+esc(m.candle_time)+')</h3><div class="grid g3">'+
+  kpi('P(up) next 4 candles',(m.p_up*100).toFixed(1)+'%',m.p_up>0.5?'model leans long':'model leans short')+kpi('Expected 4-candle range',f2(m.predicted_range_usd)+' USD','volatility model')+
+  kpi('Stop distance used',m.stop_distance_usd==null?'-':f2(m.stop_distance_usd)+' USD','spread '+(m.spread_points==null?'-':Math.round(m.spread_points))+' pts')+'</div>':'';
+ $('signals').innerHTML=tbl([['Strategy',r=>esc(r.name)],['Signal now',r=>r.signal===1?tag('BUY','up'):r.signal===-1?tag('SELL','down'):tag('no signal','flat')]],d.signals);
+ const lev=(k,v,c)=>'<div class="lev"><span class="muted">'+k+'</span><span class="'+(c||'')+'">'+f2(v)+' <span class="dim">('+sg(v-d.price)+')</span></span></div>';
+ const pv=d.pivots||{};$('levels').innerHTML=(d.resistance||[]).slice().reverse().map((v,i,a)=>lev('Resistance '+(a.length-i),v,'down')).join('')+
+  '<div class="lev"><b>Price now</b><b>'+f2(d.price)+'</b></div>'+(d.support||[]).map((v,i)=>lev('Support '+(i+1),v,'up')).join('')+
+  '<h3 style="margin-top:12px">Daily pivots ('+esc(pv.day||'')+')</h3>'+['R2','R1','P','S1','S2'].map(k=>pv[k]==null?'':lev(k,pv[k])).join('');
+ const fb=d.fibonacci;$('fib').innerHTML=(fb?'<div class="muted" style="margin-bottom:6px">'+esc(fb.direction)+' from '+f2(fb.low)+' to '+f2(fb.high)+'</div>'+Object.entries(fb.levels).map(([k,v])=>lev('Retracement '+k,v,'amber')).join(''):'<div class="muted">No clear leg.</div>')+
+  '<h3 style="margin-top:12px">Open fair value gaps</h3>'+tbl([['Kind',r=>tag(r.kind,r.kind==='bullish'?'up':'down')],['Zone',r=>f2(r.bottom)+' – '+f2(r.top)],['Formed',r=>esc(r.label.slice(5,16))]],d.gaps,'No unfilled gap in the last 48 candles.');
+ const cd=d.candles||{latest:[],h1:[]};
+ $('candleCards').innerHTML=cd.latest.map(whyCard).join('');
+ $('candleH1').innerHTML=tbl([['Candle',r=>esc(r.time.slice(5,16))],['Pattern',r=>tag(r.name,r.bias>0?'up':r.bias<0?'down':'flat')],['Size',r=>r.size==null?'-':r.size+'x','n'],['Why it formed',r=>'<b>'+esc(r.cause)+'</b> <span class="dim">'+esc(r.confidence)+'</span>'+
+  (r.reasons.filter(x=>x.weight>=2).length?'<ul class="notes" style="font-size:12px;margin-top:4px">'+r.reasons.filter(x=>x.weight>=2).map(x=>'<li><span class="muted">'+esc(x.text)+'</span></li>').join('')+'</ul>':'')],['What happened inside',r=>'<span class="muted">'+esc(r.what)+'</span>']],cd.h1);
+ const nw=d.news||{},um=(v)=>v==null?'-':f2(v);
+ $('newsNext').innerHTML=nw.error?'<div class="muted">'+esc(nw.error)+'</div>':tbl([['When',r=>esc(r.time.slice(5))],['In',r=>r.hours+' h','n'],['Importance',r=>tag(r.importance,r.importance==='HIGH'?'down':'amber')],['Release',r=>esc(r.name)],
+  ['Forecast',r=>r.forecast==null?'-':r.forecast,'n'],['Previous',r=>r.previous==null?'-':r.previous,'n'],['Usual move 15 min',r=>um(r.usual_move_15),'n'],['60 min',r=>um(r.usual_move_60),'n'],['Big one (1 in 10)',r=>um(r.big_move_60),'n']],nw.events,'No HIGH or MODERATE release in the next 72 hours.');
+ $('recent').innerHTML=tbl([['Released',r=>esc(r.time.slice(5))],['Release',r=>esc(r.name)],['Actual',r=>r.actual==null?'-':r.actual,'n'],['Forecast',r=>r.forecast==null?'-':r.forecast,'n'],
+  ['Gold, 15 min',r=>'<b class="'+cls(r.move_15)+'">'+sg(r.move_15)+'</b>','n'],['60 min',r=>r.move_60==null?'-':'<b class="'+cls(r.move_60)+'">'+sg(r.move_60)+'</b>','n'],['Range 60 min',r=>um(r.range_60),'n'],['Usual range',r=>um(r.usual_range_60),'n']],nw.recent,'No HIGH release in the last 7 days.');
+ const hl=nw.headlines||{items:[]};$('hlLabel').textContent=(hl.label||hl.error||'-').toUpperCase();$('hlLabel').className=hl.up>hl.down&&hl.label&&hl.label.startsWith('mostly')?'up':hl.down>hl.up&&hl.label&&hl.label.startsWith('mostly')?'down':'muted';
+ $('hlSub').textContent=hl.items.length?'tone '+(hl.score>0?'+':'')+(hl.score||0).toFixed(2)+' (−1 to +1, newer headlines weigh more) · '+hl.up+' rising · '+hl.down+' falling · '+hl.neutral+' neutral · left out: '+(hl.dropped?hl.dropped.local:0)+' local price pages, '+(hl.dropped?hl.dropped.repeat:0)+' repeats':'';$('hlCount').textContent=hl.items.length+' headlines';
+ $('headlines').innerHTML=tbl([['Age',r=>r.age_hours<1?Math.round(r.age_hours*60)+' min':r.age_hours.toFixed(0)+' h','n'],['Tone',r=>tag(r.tone==='up'?'rising':r.tone==='down'?'falling':'neutral',r.tone==='up'?'up':r.tone==='down'?'down':'flat')],
+  ['Headline',r=>'<a href="'+esc(r.link)+'" target="_blank" rel="noopener" style="color:var(--text);text-decoration:none">'+esc(r.title)+'</a> <span class="dim">'+esc(r.source)+'</span>']],hl.items,hl.error||'No headline found.');
+ const stTag=x=>tag(x,x==='REJECTED'?'up':x==='IN ZONE'?'amber':'flat');S.setups=d.setups||[];
+ $('setups').innerHTML=tbl([['Grade',r=>'<b class="'+(r.grade==='A'?'up':r.grade==='B'?'amber':'dim')+'" style="font-size:15px">'+r.grade+'</b> <span class="dim">'+r.passed+'/5</span>'],['Side',r=>tag(r.side,r.side==='BUY'?'up':'down')],['Level',r=>f2(r.level),'n'],
+  ['State',r=>stTag(r.state)+' <span class="dim">'+f2(r.distance)+' away ('+r.distance_atr+' ATR)</span>'],['Entry now',r=>f2(r.entry),'n'],['Stop loss',r=>'<span class="down">'+f2(r.sl)+'</span> <span class="dim">−'+f2(r.sl_usd)+'</span>','n'],
+  ['Take profit',r=>'<span class="up">'+f2(r.tp)+'</span> <span class="dim">+'+f2(r.tp_usd)+'</span>','n'],['Reward : risk',r=>r.ratio+' : 1','n'],
+  ['Checks',r=>r.checks.map(c=>'<span class="'+(c[1]?'up':'down')+'" title="'+esc(c[0])+'">'+(c[1]?'✓':'✗')+'</span> <span class="'+(c[1]?'muted':'dim')+'" style="font-size:11px">'+esc(c[0])+'</span>').join('<br>')],
+  ['',(r,i)=>'<button class="btn '+(r.side==='BUY'?'go':'stop')+'" onclick="manual(\''+r.side.toLowerCase()+'\','+S.setups.indexOf(r)+')" style="padding:4px 10px">'+r.side+' 0.01</button>']],
+  S.setups,'No H1 level is known on either side of the price.');
+ const J=d.journal||{rows:[],groups:[]};$('journalSub').textContent=J.rows.length?J.rows.length+' newest signals':'no signal written down yet';
+ $('journalGroups').innerHTML=J.groups.map(g=>'<span style="margin-right:18px"><b style="color:var(--text)">'+esc(g.name)+':</b> '+(g.n?g.wins+' won of '+g.n+' closed'+(g.n<30?' <span class="dim">(too few to say; range '+pc(g.low)+' to '+pc(g.high)+')</span>':' = '+pc(g.wins/g.n)+' <span class="dim">(range '+pc(g.low)+' to '+pc(g.high)+')</span>')+', net <span class="'+(g.net>0?'up':g.net<0?'down':'')+'">'+f2(g.net)+' USD</span>'+(g.needed!=null?' <span class="dim">· break-even needs '+pc(g.needed)+'</span>':''):'no closed signal yet')+(g.open?' <span class="dim">· '+g.open+' open</span>':'')+'</span>').join('');
+ $('journal').innerHTML=tbl([['Time (server)',r=>esc(r.server_time.slice(5,16))],['Grade',r=>r.grade],['Side',r=>tag(r.side,r.side==='BUY'?'up':'down')],['Level',r=>f2(r.level),'n'],['Entry',r=>f2(r.entry),'n'],['Stop',r=>f2(r.sl),'n'],['Target',r=>f2(r.tp),'n'],
+  ['Result',r=>tag(r.state,r.state==='WON'?'up':r.state==='LOST'?'down':'flat')],['Net, USD (0.01 lot)',r=>r.net==null?'-':'<span class="'+(r.net>0?'up':'down')+'">'+f2(r.net)+'</span>','n'],['Checks that failed',r=>'<span class="dim">'+esc(r.checks)+'</span>']],J.rows,'Signals appear here by themselves when a level is rejected.');
+ $('paperRules').innerHTML=tbl([['Rule',r=>'<b>'+esc(r.name)+'</b>'+(r.running?' '+tag('bot trades this','up'):'')],['Closed',r=>r.n,'n'],['Won',r=>r.wins,'n'],['Hit rate',r=>r.n?(r.n<30?'<span class="dim">too few to say</span>':pc(r.wins/r.n)):'-','n'],['95% range',r=>r.n?pc(r.low)+' to '+pc(r.high):'-','n'],
+  ['Net, USD (0.01 lot)',r=>r.n?'<span class="'+(r.net>0?'up':r.net<0?'down':'')+'">'+f2(r.net)+'</span>':'-','n'],['Open now',r=>r.open,'n']],J.rules||[],'No rule has fired since this was switched on. A row appears at the first H1 signal (checked at every full hour).');
+ $('paperRows').innerHTML=(J.paper||[]).length?tbl([['Time (server)',r=>esc(r.server_time.slice(5,16))],['Rule',r=>esc(r.source)],['Side',r=>tag(r.side,r.side==='BUY'?'up':'down')],['Entry',r=>f2(r.entry),'n'],['Stop',r=>f2(r.sl),'n'],['Target',r=>f2(r.tp),'n'],
+  ['Result',r=>tag(r.state,r.state==='WON'?'up':r.state==='LOST'?'down':'flat')],['Net, USD',r=>r.net==null?'-':'<span class="'+(r.net>0?'up':'down')+'">'+f2(r.net)+'</span>','n']],J.paper,''):'';
+ const sk=new Set(S.setups.filter(x=>x.state==='REJECTED').map(x=>x.side+x.level));if(S.setupKeys)S.setups.filter(x=>x.state==='REJECTED'&&x.grade!=='C'&&!S.setupKeys.has(x.side+x.level)).forEach(x=>toast('Level setup grade '+x.grade+': '+x.side+' at '+f2(x.level),'entry '+f2(x.entry)+' · SL '+f2(x.sl)+' · TP '+f2(x.tp)+' · reward '+x.ratio+' : 1'));S.setupKeys=sk;
+ const stars=n=>'<span class="amber">'+'★'.repeat(n)+'</span><span class="dim">'+'★'.repeat(3-n)+'</span>';
+ $('ideas').innerHTML=tbl([['Quality',r=>stars(r.stars)],['Side',r=>tag(r.side,r.side==='BUY'?'up':'down')+(r.against_position?'<br><span class="amber" style="font-size:11px">against the bot\'s open position</span>':'')],
+  ['Rules that agree',r=>'<b>'+r.rules.length+'</b> <span class="muted">'+r.rules.map(x=>esc(x.timeframe+' '+x.strategy)).join(', ')+'</span>'],['Entry now',r=>f2(r.entry),'n'],
+  ['Take profit (+50 pips)',r=>'<span class="up">'+f2(r.tp)+'</span>','n'],['Stop loss (−25 pips)',r=>'<span class="down">'+f2(r.sl)+'</span>','n'],['H1 trend',r=>r.with_h1_trend==null?'-':r.with_h1_trend?tag('with','up'):tag('against','down')],
+  ['Room to next level',r=>r.room==null?'open':'<span class="'+(r.room_ok?'':'down')+'">'+f2(r.room)+'</span>','n'],
+  ['Stop in usual candles (ATR)',r=>Object.entries(r.stop_in_atr).map(([k,v])=>'<span class="'+(v<1?'down':'')+'" title="'+(v<1?'smaller than one usual candle of this chart: ordinary noise can hit it':'')+'">'+k+' '+v+'x</span>').join(' · ')],
+  ['Back-test: reached target',r=>r.past_win_rate==null?'-':pc(r.past_win_rate)+' <span class="dim">of '+r.past_trades+' (break-even needs 36%)</span>','n']],
+  d.ideas,'No rule has fired on the last 3 closed M1, M5 or M15 candles. Ideas appear here by themselves.');
+ const flat=(d.ideas||[]).flatMap(g=>g.rules.map(x=>({...x,side:g.side,entry:g.entry,tp:g.tp,sl:g.sl})));
+ const seen=S.ideaKeys,now=new Set(flat.map(i=>i.timeframe+i.strategy+i.side+i.candle));if(seen)flat.filter(i=>i.stars>=2&&i.timeframe!=='M1'&&!seen.has(i.timeframe+i.strategy+i.side+i.candle)).slice(0,2).forEach(i=>toast('50-pip idea: '+i.side+' ('+i.timeframe+')',i.strategy+' · entry '+f2(i.entry)+' · TP '+f2(i.tp)+' · SL '+f2(i.sl)));S.ideaKeys=now;}
+async function loadReactions(){try{const d=await get('/api/reactions');$('reactions').innerHTML=tbl([['Release',r=>esc(r[0])],['Releases',r=>r[1].releases,'n'],['Move 15 min',r=>'<b>'+f2(r[1].move_15)+'</b>','n'],['Quiet 15 min',r=>f2(r[1].usual_15),'n'],
+  ['Times normal',r=>(r[1].move_15/r[1].usual_15).toFixed(1)+'x','n'],['Move 60 min',r=>f2(r[1].move_60),'n'],['Range 60 min',r=>f2(r[1].range_60),'n'],['Big one (1 in 10)',r=>f2(r[1].big_move_60),'n'],
+  ['Carried on',r=>pc(r[1].continue_share),'n'],['Against the surprise',r=>r[1].against_surprise_share==null?'-':pc(r[1].against_surprise_share),'n']],Object.entries(d),'Run python news_reaction.py to make this table.');}catch(e){}}
+const dots=w=>'<span class="amber">'+'●'.repeat(w)+'</span><span class="dim">'+'●'.repeat(3-w)+'</span>';
+function whyCard(k){return '<div class="pos" style="margin:0"><div style="display:flex;justify-content:space-between;align-items:baseline"><span><b>'+k.timeframe+'</b> '+tag(k.name,k.bias>0?'up':k.bias<0?'down':'flat')+'</span><span class="dim">'+esc((k.time||'').slice(5,16))+'</span></div>'+
+ '<div style="font-size:15px;font-weight:650;margin:8px 0 2px">'+esc(k.cause)+'</div><div class="dim" style="font-size:11.5px">evidence: '+esc(k.confidence)+'</div>'+
+ (k.reasons.length?'<div style="margin-top:8px">'+k.reasons.map(x=>'<div style="display:flex;gap:8px;margin:5px 0;font-size:12.5px"><span style="white-space:nowrap">'+dots(x.weight)+'</span><span><b>'+esc(x.title)+'.</b> <span class="muted">'+esc(x.text)+'</span></span></div>').join('')+'</div>':'')+
+ '<div class="muted" style="font-size:12px;margin-top:8px;border-top:1px solid var(--line);padding-top:6px">'+esc(k.what)+' '+esc(k.meaning)+'</div></div>';}
+const kpi=(k,v,s,c)=>'<div class="card kpi"><h3>'+k+'</h3><div class="v '+(c||'')+'">'+v+'</div><div class="s">'+(s||'')+'</div></div>';
+
+// ---- performance
+async function loadPerf(){let d;try{d=await get('/api/performance');}catch(e){return;}if(d.error)return;S.perf=d;const s=d.statistics;
+ const cards=kpi('Net result',sg(s.net)+' USD',s.closed+' closed trade'+(s.closed===1?'':'s'),cls(s.net))+kpi('Win rate',pc(s.win_rate),s.won+' won · '+s.lost+' lost')+
+  kpi('Profit factor',s.profit_factor==null?'-':s.profit_factor,'gross +'+f2(s.gross_profit)+' / −'+f2(s.gross_loss))+kpi('Expectancy',s.expectancy==null?'-':sg(s.expectancy)+' USD','average per trade',cls(s.expectancy))+
+  kpi('Average win / loss',(s.average_win==null?'-':'+'+f2(s.average_win))+' / '+(s.average_loss==null?'-':f2(s.average_loss)),'best '+sg(s.best)+' · worst '+sg(s.worst))+
+  kpi('Max drawdown',f2(s.max_drawdown)+' USD','longest losing streak '+s.longest_losing_streak,s.max_drawdown>0?'down':'');
+ $('kpis').innerHTML=cards;$('kpis2').innerHTML=cards;
+ const cols=[['Opened',r=>esc((r.opened||'').slice(5,16))],['Side',r=>tag(r.side,r.side==='LONG'?'up':r.side==='SHORT'?'down':'flat')],['Lots',r=>r.volume,'n'],['Strategy',r=>esc(r.strategy)],['Entry',r=>f2(r.entry),'n'],
+  ['Stop loss',r=>f2(r.sl),'n'],['Take profit',r=>r.tp?f2(r.tp):'-','n'],['Closed',r=>esc((r.closed||'').slice(5,16))],['Exit',r=>r.exit?f2(r.exit):'-','n'],['Closed by',r=>esc(r.how)],
+  ['Net USD',r=>r.net==null?'-':'<b class="'+cls(r.net)+'">'+sg(r.net)+'</b>','n'],['Result',r=>resTag(r.result)]];
+ $('trades').innerHTML=tbl(cols,d.trades,'No trade yet. The first one appears here when the bot opens it.');$('tradesShort').innerHTML=tbl(cols,d.trades.slice(0,8),'No trade yet.');
+ $('byStrategy').innerHTML=tbl([['Strategy',r=>esc(r.strategy)],['Trades',r=>r.trades,'n'],['Running',r=>r.running,'n'],['Won',r=>r.won,'n'],['Lost',r=>r.lost,'n'],['Win rate',r=>pc(r.win_rate),'n'],
+  ['Profit factor',r=>r.profit_factor==null?'-':r.profit_factor,'n'],['Net USD',r=>'<b class="'+cls(r.net)+'">'+sg(r.net)+'</b>','n']],d.per_strategy);
+ const g=d.signals,dn=g.right+g.wrong;$('sigScore').innerHTML='<div class="grid g3">'+kpi('Right',g.right,'',  'up')+kpi('Wrong',g.wrong,'','down')+kpi('Hit rate',dn>=30?pc(g.right/dn):dn?'too few to say':'-',dn?g.right+' of '+dn+' signals · 95% range '+pc(g.low)+' to '+pc(g.high)+(dn<30?' · needs 30 or more':'')+' · '+g.waiting+' waiting':g.waiting+' still waiting')+'</div>';
+ $('sigRows').innerHTML=tbl([['Candle',r=>esc(r.candle)],['Mode',r=>esc(r.mode)],['Signal',r=>tag(r.side,r.side==='LONG'?'up':'down')],['Close then',r=>f2(r.then),'n'],['4 candles later',r=>f2(r.later),'n'],
+  ['Move for the signal',r=>r.move==null?'-':'<span class="'+cls(r.move)+'">'+sg(r.move)+'</span>','n'],['Result',r=>resTag(r.result)]],g.rows);
+ const mt=d.multiple||{};$('labTables').innerHTML=(mt.tests?'<div class="muted" style="margin-top:10px">'+mt.tests+' rule and time-frame combinations are tested here. With that many, some look good by luck alone. After the Bonferroni correction a rule needs a t-statistic of at least <b>'+mt.t_needed+'</b> (not 3) on top of the other pass rules.</div>':'')+Object.entries(d.backtests||{}).map(([name,rows])=>'<h3 style="margin-top:14px">'+esc(name)+'</h3>'+tbl([['Strategy',r=>esc(r.strategy)],['Trades',r=>r.trades,'n'],['Win rate',r=>pc(r.win_rate),'n'],
+  ['Net USD (0.01 lot)',r=>'<b class="'+cls(r.net)+'">'+sg(r.net)+'</b>','n'],['Per trade',r=>r.per_trade==null?'-':sg(r.per_trade),'n'],['t-statistic',r=>r.t==null?'-':r.t.toFixed(2),'n'],
+  ['Profitable years',r=>r.years_positive+' of '+r.years,'n'],['Max drawdown',r=>f2(r.drawdown),'n'],['Verdict',r=>r.passes&&(!mt.t_needed||Math.abs(r.t)>=mt.t_needed)?tag('PASS','up'):r.passes?tag('passes alone, not after correction','amber'):tag('no edge shown','flat')]],rows.slice().sort((a,b)=>b.net-a.net))).join('')||'<div class="muted">No back-test file found.</div>';
+ drawCurve();}
+function drawCurve(){const el=$('curve'),d=S.perf;if(!d||!el.clientWidth)return;const pts=d.statistics.curve,dpr=devicePixelRatio||1,w=el.clientWidth,h=el.clientHeight;el.width=w*dpr;el.height=h*dpr;
+ const c=el.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,w,h);c.font='11px Segoe UI';
+ const fl=S.live&&S.live.positions&&S.live.positions.length?S.live.floating:null,base=[0].concat(pts.map(p=>p[1]));
+ if(base.length+(fl==null?0:1)<2){c.fillStyle='#6d7b8d';c.fillText('No closed trade yet.',12,24);$('curveNote').textContent='';return;}
+ const v=fl==null?base:base.concat([base[base.length-1]+fl]),lo=Math.min(...v),hi=Math.max(...v),pad=(hi-lo)*.1||1,L=8,R=56,T=10,B=18,y=p=>T+(hi+pad-p)/(hi-lo+2*pad)*(h-T-B),x=i=>L+(w-L-R)*i/(v.length-1);
+ c.strokeStyle='#263241';c.beginPath();c.moveTo(L,y(0));c.lineTo(w-R,y(0));c.stroke();
+ const last=v[v.length-1],col=last>=0?'#2bb39a':'#ef5f5b';c.strokeStyle=col;c.lineWidth=2;c.beginPath();v.forEach((p,i)=>i?c.lineTo(x(i),y(p)):c.moveTo(x(i),y(p)));c.stroke();
+ c.fillStyle=col;v.forEach((p,i)=>{c.beginPath();c.arc(x(i),y(p),2.5,0,7);c.fill();});c.fillStyle='#6d7b8d';[hi,0,lo].forEach(p=>c.fillText(p.toFixed(2),w-R+8,y(p)+4));
+ c.fillStyle=col;c.fillText(sg(last),Math.min(x(v.length-1)+6,w-R+8),y(last)-6);if(fl!=null){c.strokeStyle='#f0b429';c.lineWidth=1.5;c.beginPath();c.arc(x(v.length-1),y(last),6,0,7);c.stroke();}
+ $('curveNote').textContent=pts.length+' closed trades'+(fl!=null?', plus the running trade at its floating result (the ringed point, not final)':'')+'. Under about 100 trades the curve says very little.';}
+
+// ---- activity
+async function loadActivity(){let d;try{d=await get('/api/activity');}catch(e){return;}if(d.error)return;
+ const actTag=a=>a.startsWith('OPEN')||a==='CLOSE'?tag(a,'up'):a==='SKIP'?tag(a,'amber'):tag(a,'flat');
+ const srv=t=>{const x=new Date((t||'').slice(0,19).replace(' ','T')+'Z');return isNaN(x)?esc((t||'').slice(5,19)):new Date(x.getTime()+((S.live&&S.live.server_offset_hours)||0)*3600000).toISOString().slice(5,19).replace('T',' ');};
+ $('decisions').innerHTML=tbl([['Time',r=>srv(r.created_utc)],['Candle',r=>esc((r.candle_time||'').slice(5,16))],['Action',r=>actTag(r.action)],['Mode',r=>esc(r.mode==='LIVE_DEMO'?'live':'dry')],
+  ['P(up)',r=>r.p_up==null?'-':(r.p_up*100).toFixed(1)+'%','n'],['Status',r=>esc(r.order_status||'')],['Reason',r=>'<span class="muted">'+esc((r.reason||'').slice(0,150))+'</span>']],d.decisions);
+ $('orders').innerHTML=tbl([['Time',r=>srv(r.created_utc)],['Purpose',r=>esc(r.purpose)],['Attempt',r=>r.attempt,'n'],['Sent',r=>r.sent?'yes':'no'],['Check',r=>r.check_retcode,'n'],['Answer',r=>r.send_retcode==null?'-':r.send_retcode,'n'],
+  ['Status',r=>{const s=r.status||'';return tag(s,s==='FILLED'||s==='ADOPTED'?'up':s==='DRY_RUN'?'flat':'down');}],['Note',r=>'<span class="muted">'+esc(r.note||'')+'</span>']],d.orders);
+ $('log').innerHTML=d.log.map(l=>'<span class="'+(l.includes(' ERROR ')?'e':l.includes(' WARNING ')?'w':'')+'">'+esc(l.replace(/\b\d{8,}\b/g,'#'))+'</span>').join('\n');}
+
+// ---- controls
+async function loadOptions(){const d=await get('/api/options');$('cStrategy').innerHTML=d.strategies.map(s=>'<option>'+s+'</option>').join('');
+ $('settings').innerHTML=Object.entries(d.settings||{}).map(([k,v])=>'<div class="lev"><span>'+esc(k)+'</span><span style="color:var(--text)">'+esc(Array.isArray(v)?v.join(', '):String(v))+'</span></div>').join('');}
+document.querySelectorAll('button[data-a]').forEach(b=>b.onclick=async()=>{const a=b.dataset.a;
+ if(a==='close'){if(!confirm('Close the bot\'s open position NOW at the market price?\n\nThis sends a real order to the DEMO account and cannot be undone. The bot keeps running and may open a new trade later.'))return;$('msg').style.display='block';$('msg').textContent='Closing ... this takes a few seconds.';}
+ if(a==='stop'&&!confirm('Stop the bot completely? An open position is NOT closed and is no longer managed by the bot (it keeps its stop loss and take profit).'))return;
+ if(a==='start'&&!confirm('Start the bot with strategy "'+$('cStrategy').value+'"? If DRY_RUN is False in bot.py it sends real orders to the DEMO account.'))return;
+ const body=new URLSearchParams({token:'__TOKEN__',action:a,strategy:$('cStrategy').value,sl_usd:$('cSl').value,tp_r:$('cTp').value,sl_atr:$('cAtr').value,hold:$('cHold').value,breakeven:$('cBe').value,lock:$('cLock').value});
+ const r=await (await fetch('/api/control',{method:'POST',body})).json();$('msg').style.display='block';$('msg').textContent=r.message||r.error;loadLive();});
+
+async function manual(side,i){const s=i==null?null:S.setups[i],check=$('mCheck').checked,p=S.live&&S.live.positions&&S.live.positions.length;
+ const sc=S.an&&S.an.confluence?S.an.confluence.score:0,against=((side==='buy'&&sc<=-0.5)||(side==='sell'&&sc>=0.5))?'\n\nWARNING: this trade goes AGAINST the market bias ('+S.an.confluence.label+', score '+sc.toFixed(2)+'). Trades against the trend lost most often in the back-tests.':'';
+ const what=s?'stop loss '+f2(s.sl_usd)+' USD away (about '+f2(s.sl)+'), take profit '+f2(s.tp_usd)+' USD away (about '+f2(s.tp)+')':'stop loss '+$('mAtr').value+' x ATR of the H1 chart, take profit '+$('mTp').value+' x the stop';
+ if(!check&&!confirm(side.toUpperCase()+' 0.01 lot XAUUSD now at the market price?\n\n'+what+'\n\nThis sends a REAL order to the DEMO account. The most you can lose is the stop distance in USD (0.01 lot: 1.00 of price = 1 USD), plus slippage.'+(s&&s.grade==='C'?'\n\nWARNING: grade C ('+s.passed+' of 5 checks). Failed: '+s.checks.filter(c=>!c[1]).map(c=>c[0]).join('; ')+'.':'')+against))return;
+ $('msg').style.display='block';$('msg').textContent=(check?'Checking':'Sending')+' ... this takes a few seconds.';
+ const body=new URLSearchParams({token:'__TOKEN__',action:side+(check?'_check':''),sl_atr:$('mAtr').value,tp_r:$('mTp').value,sl_usd:s?s.sl_usd:'',tp_usd:s?s.tp_usd:''});
+ const r=await (await fetch('/api/control',{method:'POST',body})).json();$('msg').textContent=r.message||r.error;$('msg').scrollIntoView({block:'nearest'});loadLive();loadActivity();}
+$('bBuy').onclick=()=>manual('buy');$('bSell').onclick=()=>manual('sell');
+$('bCareful').onclick=()=>{$('cStrategy').value='sma_20_50_cross';$('cSl').value=0;$('cAtr').value=2;$('cTp').value=1;$('cHold').value=24;$('cBe').value=1;$('cLock').value=0.3;$('msg').style.display='block';$('msg').textContent='Careful preset filled in: SMA 20/50 cross, stop 2 x ATR, target the same distance, time exit after 24 candles. Profit protection is on (at 1 x the risk the stop goes to entry + 0.3 x the risk); with this target at 1 x the risk the take profit is reached first, so it only acts if you raise the take profit. Press Start bot to use it (the bot must be stopped first).';};
+// ---- pop-ups
+function toast(title,text){const b=document.createElement('div');b.className='toast';b.innerHTML='<b>'+esc(title)+'</b><br><span class="muted">'+esc(text)+'</span><div class="dim" style="font-size:11px;margin-top:4px">'+new Date().toLocaleTimeString()+' · click to close</div>';
+ b.onclick=()=>b.remove();$('toasts').appendChild(b);try{const a=new (window.AudioContext||window.webkitAudioContext)(),o=a.createOscillator(),g=a.createGain();o.connect(g);g.connect(a.destination);o.frequency.value=880;g.gain.value=.07;o.start();o.stop(a.currentTime+.25);}catch(e){}
+ if(window.Notification&&Notification.permission==='granted')new Notification('Gold bot: '+title,{body:text});}
+if(window.Notification&&Notification.permission==='default')Notification.requestPermission();
+async function pollEvents(){try{const list=await get('/api/events');if(!Array.isArray(list))return;const sd=+(localStorage.seenD||-1),sf=+(localStorage.seenF||-1);
+ const md=Math.max(0,...list.filter(e=>e.kind==='d').map(e=>e.id)),mf=Math.max(0,...list.filter(e=>e.kind==='f').map(e=>e.id));
+ if(sd>=0)list.filter(e=>(e.kind==='d'&&e.id>sd)||(e.kind==='f'&&e.id>sf)).reverse().forEach(e=>toast(e.title,e.text));localStorage.seenD=md;localStorage.seenF=mf;}catch(e){}}
+
+if(location.hash){const b=document.querySelector('nav button[data-t="'+location.hash.slice(1)+'"]');if(b)b.click();}
+markTf();loadOptions();loadReactions();loadLive();loadChart();loadAnalysis();loadPerf();loadActivity();pollEvents();
+let liveStream=false;try{if(location.search.includes('nostream'))throw 0;   // ?nostream = polling only (used for automatic screenshots)
+ const es=new EventSource('/api/stream');es.onmessage=e=>{liveStream=true;try{renderLive(JSON.parse(e.data));}catch(x){}};es.onerror=()=>{liveStream=false;};}catch(e){}
+setInterval(()=>{if(!liveStream)loadLive();},2000);   // polling only while the push stream is down
+setInterval(loadChart,3000);setInterval(loadAnalysis,15000);setInterval(loadPerf,10000);setInterval(loadActivity,8000);setInterval(pollEvents,5000);
+</script>
+</body>
+</html>

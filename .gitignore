@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local state of the bot and the dashboard (account activity, never share)
+logs/
+STOP
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Market data and generated data sets (large; rebuilt with the pull_*.py / make_*.py scripts)
+data/*.csv

@@ -1,0 +1,27 @@
+Candles: 99000, 2022-10-06 06:15:00 to 2026-12-28 18:30:00
+Costs per round trip at 0.01 lot: spread 0.15 USD (x3 in hours (23, 0, 1)), slippage 0.06 USD. No swap.
+
+fibonacci_38.2           trades  2597  win  55.5%  gross   1325.25  net    758.28 USD  per trade   0.292  t   0.76  years + 2/5  coin-flip median  -1371.46 p95    277.01  max drawdown   884.16  no edge shown
+fibonacci_50.0           trades  2083  win  47.7%  gross    174.62  net   -279.91 USD  per trade  -0.134  t  -0.31  years + 1/5  coin-flip median   -570.50 p95    942.25  max drawdown   752.70  no edge shown
+fibonacci_61.8           trades  1710  win  40.5%  gross    134.45  net   -236.95 USD  per trade  -0.139  t  -0.29  years + 1/5  coin-flip median   -348.16 p95    892.39  max drawdown   778.61  no edge shown
+engulfing_with_trend     trades  4675  win  37.5%  gross   1808.84  net    731.09 USD  per trade   0.156  t   0.72  years + 2/5  coin-flip median   -454.04 p95   1233.98  max drawdown   703.40  no edge shown
+pin_bar_with_trend       trades  4168  win  36.6%  gross    875.51  net    -92.17 USD  per trade  -0.022  t  -0.10  years + 2/5  coin-flip median  -1581.88 p95   -306.93  max drawdown   945.84  no edge shown
+donchian_20_breakout     trades  5121  win  35.8%  gross   -490.29  net  -1645.20 USD  per trade  -0.321  t  -1.72  years + 0/5  coin-flip median  -1561.71 p95    -99.38  max drawdown  1851.93  no edge shown
+sma_20_50_cross          trades  1945  win  35.7%  gross   -115.36  net   -569.41 USD  per trade  -0.293  t  -0.96  years + 1/5  coin-flip median   -303.36 p95    542.69  max drawdown   700.36  no edge shown
+rsi_30_70_reversal       trades  2317  win  37.7%  gross   -541.65  net  -1084.02 USD  per trade  -0.468  t  -1.52  years + 0/5  coin-flip median   -378.62 p95    892.88  max drawdown  1432.79  no edge shown
+trend_pullback_sma       trades  3655  win  36.1%  gross    389.37  net   -443.28 USD  per trade  -0.121  t  -0.58  years + 1/5  coin-flip median   -716.07 p95    357.66  max drawdown   785.45  no edge shown
+
+Net USD by calendar year (0.01 lot):
+                         2022     2023     2024     2025     2026
+fibonacci_38.2          -46.0   -261.5   -218.6     95.5   1188.8
+fibonacci_50.0          -31.8    -79.4   -203.8   -224.5    259.6
+fibonacci_61.8          -76.5    -57.5    -43.7   -228.3    168.9
+engulfing_with_trend   -137.7   -224.1   -247.9    284.0   1056.8
+pin_bar_with_trend      -55.4   -427.1   -294.4     95.1    589.6
+donchian_20_breakout    -80.4   -229.2   -248.2   -456.5   -630.8
+sma_20_50_cross         -85.9    -74.1   -296.5    153.7   -266.6
+rsi_30_70_reversal       -3.3   -141.4    -61.9   -241.6   -635.8
+trend_pullback_sma      -60.3   -216.3   -139.2    347.1   -374.7
+
+VERDICT (rule fixed in advance): no strategy passed all four checks. None of these patterns has shown an edge after costs.
+Saved: data/patterns_results_m15.json, data/patterns_trades_m15.csv

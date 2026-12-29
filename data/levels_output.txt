@@ -1,0 +1,19 @@
+﻿Signals in the whole history: 2222 sell, 2260 buy; with the trend: 1485.
+
+no filter, target 1.5 x stop           development 2018-2022  trades  1076  win  40.2%  net   -142.27  t -0.50  years + 1/5  coin-flip p95   220.75  did not pass
+no filter, target 1.5 x stop           hold-out 2023-2026     trades   928  win  38.7%  net  -2372.00  t -3.05  years + 1/4  coin-flip p95  1093.95  did not pass
+      hold-out by year: 2023: +22  2024: -484  2025: -576  2026: -1334
+no filter, target 2 x stop             development 2018-2022  trades  1013  win  36.3%  net   -193.05  t -0.64  years + 2/5  coin-flip p95   277.25  did not pass
+no filter, target 2 x stop             hold-out 2023-2026     trades   894  win  34.2%  net  -2388.91  t -2.93  years + 1/4  coin-flip p95   781.61  did not pass
+      hold-out by year: 2023: +14  2024: -391  2025: -738  2026: -1273
+with the trend, target 1.5 x stop      development 2018-2022  trades   441  win  42.0%  net    163.06  t  0.84  years + 2/5  coin-flip p95   235.71  did not pass
+with the trend, target 1.5 x stop      hold-out 2023-2026     trades   379  win  38.8%  net  -1508.76  t -2.89  years + 0/4  coin-flip p95   771.81  did not pass
+      hold-out by year: 2023: -2  2024: -38  2025: -176  2026: -1293
+with the trend, target 2 x stop        development 2018-2022  trades   427  win  38.4%  net    242.65  t  1.13  years + 3/5  coin-flip p95   261.01  did not pass
+with the trend, target 2 x stop        hold-out 2023-2026     trades   374  win  34.2%  net  -1569.96  t -2.87  years + 1/4  coin-flip p95   489.26  did not pass
+      hold-out by year: 2023: +45  2024: -57  2025: -188  2026: -1370
+
+VERDICT (rule fixed in advance): none of the 4 passed the hold-out.
+
+Signals of this rule in the file since 2026-12-22 (the file ends 2026-12-24 12:00:00): [('2026-12-22 01:00:00', 'BUY', 3624.26, 12.97, False), ('2026-12-23 10:00:00', 'SELL', 3608.53, 9.62, True), ('2026-12-23 11:00:00', 'SELL', 3603.11, 16.51, True), ('2026-12-23 13:00:00', 'SELL', 3603.21, 14.91, True), ('2026-12-23 20:00:00', 'SELL', 3606.58, 14.23, True), ('2026-12-24 01:00:00', 'SELL', 3617.16, 18.99, True), ('2026-12-24 02:00:00', 'SELL', 3612.71, 16.02, True)]
+Saved: data/levels_results.json

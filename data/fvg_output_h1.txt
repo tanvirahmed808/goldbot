@@ -1,0 +1,11 @@
+Candles: 50000, 2018-06-26 02:00:00 to 2026-12-24 12:00:00 (xauusd_h1.csv)
+Pass rule: net > 0, profit in at least 6 of 9 calendar years (two thirds), t above 3, above the coin-flip p95.
+
+fvg_retest_with_trend    trades  1486  win  36.5%  net    808.33 USD  per trade   0.544  t   1.01  years + 6/9  coin-flip median     74.94 p95   1339.64  max drawdown   806.29  no edge shown
+    by year: 2018: -46  2019: -77  2020: +21  2021: +90  2022: +171  2023: -151  2024: +219  2025: +324  2026: +257
+fvg_retest_any_trend     trades  1829  win  35.4%  net    738.42 USD  per trade   0.404  t   0.84  years + 5/9  coin-flip median     40.83 p95   1358.64  max drawdown   886.19  no edge shown
+    by year: 2018: -73  2019: -112  2020: -62  2021: +31  2022: +86  2023: -87  2024: +211  2025: +299  2026: +446
+fvg_momentum             trades  2434  win  36.0%  net    289.99 USD  per trade   0.119  t   0.26  years + 3/9  coin-flip median    -77.35 p95   1562.25  max drawdown   878.90  no edge shown
+    by year: 2018: -28  2019: -189  2020: -85  2021: -255  2022: +17  2023: -114  2024: -97  2025: +628  2026: +413
+
+Saved: data/fvg_results_h1.json

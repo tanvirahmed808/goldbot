@@ -1,0 +1,25 @@
+Development: 2018-06-26 02:00:00 to 2022-12-30 23:00:00 (26642 candles)
+Hold-out:    2023-01-03 01:00:00 to 2026-12-24 12:00:00 (23358 candles)
+
+DEVELOPMENT 2018-2022: 192 formulas, 32 with a net result above zero. The 10 best by t-statistic:
+  sma_20_50_cross          with_20day_move  sl1.5_tp3_24  trades   257  win  43.2%  net    302.84  t  2.05  years + 3/5
+  sma_20_50_cross          with_20day_move  sl2_tp2_24    trades   256  win  55.1%  net    220.35  t  1.63  years + 3/5
+  sma_20_50_cross          nofilter         sl2_tp2_24    trades   487  win  54.4%  net    270.04  t  1.41  years + 3/5
+  sma_20_50_cross          with_20day_move  sl1_tp3_48    trades   259  win  29.0%  net    174.32  t  1.30  years + 2/5
+  sma_20_50_cross          with_5day_move   sl2_tp2_24    trades   248  win  55.6%  net    150.15  t  1.11  years + 4/5
+  sma_20_50_cross          with_sma200      sl2_tp2_24    trades   263  win  54.4%  net    152.29  t  1.09  years + 3/5
+  rsi2_pullback            with_20day_move  sl1_tp3_48    trades   687  win  28.1%  net    236.90  t  1.02  years + 4/5
+  sma_20_50_cross          with_sma200      sl1.5_tp3_24  trades   264  win  39.4%  net    142.53  t  0.96  years + 3/5
+  sma_20_50_cross          nofilter         sl1.5_tp3_24  trades   493  win  39.8%  net    163.18  t  0.82  years + 3/5
+  sma_20_50_cross          with_5day_move   sl1.5_tp3_24  trades   249  win  39.8%  net    111.55  t  0.79  years + 3/5
+
+HOLD-OUT 2023-2026: the 3 best of the development period, run once.
+  sma_20_50_cross          with_20day_move  sl1.5_tp3_24  trades   226  win  38.5%  net     45.42  t  0.13  years + 1/4  coin-flip p95   494.39  always-long   -67.87  did not pass
+      by year: 2023: -5  2024: +166  2025: -39  2026: -77
+  sma_20_50_cross          with_20day_move  sl2_tp2_24    trades   226  win  54.0%  net     85.17  t  0.22  years + 3/4  coin-flip p95   473.82  always-long   339.58  did not pass
+      by year: 2023: +36  2024: +139  2025: +23  2026: -113
+  sma_20_50_cross          nofilter         sl2_tp2_24    trades   422  win  53.6%  net    657.54  t  1.10  years + 4/4  coin-flip p95   905.31  always-long    73.43  did not pass
+      by year: 2023: +66  2024: +165  2025: +105  2026: +322
+
+VERDICT (rule fixed in advance): none of the 3 passed the hold-out. The good development results did not repeat.
+Saved: data/improve_results.json

@@ -1,0 +1,4121 @@
+{
+ "M1|fibonacci_38.2|sl5|nofilter": {
+  "trades": 3571,
+  "win_rate": 0.4906188742649118,
+  "gross_usd": -337.570000000002,
+  "net_usd": -1096.4800000000027,
+  "net_per_trade": -0.3070512461495387,
+  "t_stat": -3.6698886747594037,
+  "max_drawdown_usd": 1228.0500000000675,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -1096.48
+  },
+  "exits": {
+   "stop": 1819,
+   "target": 1751,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fibonacci_38.2|sl2.5|nofilter": {
+  "trades": 5983,
+  "win_rate": 0.3294333946180846,
+  "gross_usd": -177.5700000000029,
+  "net_usd": -1441.8000000000036,
+  "net_per_trade": -0.24098278455624328,
+  "t_stat": -5.288564231653695,
+  "max_drawdown_usd": 1474.9800000001405,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -1441.8
+  },
+  "exits": {
+   "stop": 4012,
+   "target": 1970,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fibonacci_38.2|sl5|h1trend": {
+  "trades": 2171,
+  "win_rate": 0.49792722247812066,
+  "gross_usd": -47.57000000000198,
+  "net_usd": -509.7800000000022,
+  "net_per_trade": -0.23481345002303186,
+  "t_stat": -2.18786746936782,
+  "max_drawdown_usd": 617.5099999999771,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -509.78
+  },
+  "exits": {
+   "stop": 1090,
+   "target": 1080,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|fibonacci_38.2|sl2.5|h1trend": {
+  "trades": 3418,
+  "win_rate": 0.3399648917495611,
+  "gross_usd": 167.42999999999847,
+  "net_usd": -555.150000000002,
+  "net_per_trade": -0.16241954359274488,
+  "t_stat": -2.6730023237621925,
+  "max_drawdown_usd": 629.5899999999954,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -555.15
+  },
+  "exits": {
+   "stop": 2256,
+   "target": 1161,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|fibonacci_50.0|sl5|nofilter": {
+  "trades": 2645,
+  "win_rate": 0.49035916824196596,
+  "gross_usd": -256.1300000000001,
+  "net_usd": -820.5800000000004,
+  "net_per_trade": -0.31023818525519864,
+  "t_stat": -3.1911528739170225,
+  "max_drawdown_usd": 823.3200000000137,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -820.58
+  },
+  "exits": {
+   "stop": 1348,
+   "target": 1296,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fibonacci_50.0|sl2.5|nofilter": {
+  "trades": 4146,
+  "win_rate": 0.3333333333333333,
+  "gross_usd": -1.1300000000005639,
+  "net_usd": -879.2900000000012,
+  "net_per_trade": -0.21208152436083,
+  "t_stat": -3.862886082378838,
+  "max_drawdown_usd": 912.1400000000527,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -879.29
+  },
+  "exits": {
+   "stop": 2764,
+   "target": 1381,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fibonacci_50.0|sl5|h1trend": {
+  "trades": 1604,
+  "win_rate": 0.5093516209476309,
+  "gross_usd": 148.8699999999999,
+  "net_usd": -193.6700000000003,
+  "net_per_trade": -0.12074189526184557,
+  "t_stat": -0.9670584839296926,
+  "max_drawdown_usd": 299.28000000000156,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -193.67
+  },
+  "exits": {
+   "target": 816,
+   "stop": 787,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|fibonacci_50.0|sl2.5|h1trend": {
+  "trades": 2334,
+  "win_rate": 0.3491859468723222,
+  "gross_usd": 276.36999999999944,
+  "net_usd": -218.57000000000082,
+  "net_per_trade": -0.09364610111396779,
+  "t_stat": -1.2654234970178853,
+  "max_drawdown_usd": 279.2400000000107,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -218.57
+  },
+  "exits": {
+   "stop": 1519,
+   "target": 814,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|fibonacci_61.8|sl5|nofilter": {
+  "trades": 1991,
+  "win_rate": 0.4937217478653943,
+  "gross_usd": -125.9900000000016,
+  "net_usd": -551.6000000000018,
+  "net_per_trade": -0.2770467101958824,
+  "t_stat": -2.471346966998717,
+  "max_drawdown_usd": 600.2799999999799,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -551.6
+  },
+  "exits": {
+   "stop": 1008,
+   "target": 982,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fibonacci_61.8|sl2.5|nofilter": {
+  "trades": 2742,
+  "win_rate": 0.3347921225382932,
+  "gross_usd": 29.009999999998854,
+  "net_usd": -553.1100000000015,
+  "net_per_trade": -0.2017177242888408,
+  "t_stat": -2.9844992922729663,
+  "max_drawdown_usd": 611.859999999986,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -553.11
+  },
+  "exits": {
+   "stop": 1824,
+   "target": 917,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fibonacci_61.8|sl5|h1trend": {
+  "trades": 1191,
+  "win_rate": 0.5121746431570109,
+  "gross_usd": 144.0099999999993,
+  "net_usd": -111.80000000000084,
+  "net_per_trade": -0.09387069689336762,
+  "t_stat": -0.6477950518192659,
+  "max_drawdown_usd": 200.80999999999804,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -111.8
+  },
+  "exits": {
+   "target": 609,
+   "stop": 581,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|fibonacci_61.8|sl2.5|h1trend": {
+  "trades": 1517,
+  "win_rate": 0.34805537244561635,
+  "gross_usd": 166.5099999999993,
+  "net_usd": -156.26000000000084,
+  "net_per_trade": -0.10300593276203088,
+  "t_stat": -1.1229531378466686,
+  "max_drawdown_usd": 201.35999999999686,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -156.26
+  },
+  "exits": {
+   "stop": 989,
+   "target": 527,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|engulfing_with_trend|sl5|nofilter": {
+  "trades": 3420,
+  "win_rate": 0.49239766081871345,
+  "gross_usd": -254.9600000000005,
+  "net_usd": -983.9600000000012,
+  "net_per_trade": -0.28770760233918163,
+  "t_stat": -3.3650605833635967,
+  "max_drawdown_usd": 1022.6200000000664,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -983.96
+  },
+  "exits": {
+   "stop": 1735,
+   "target": 1684,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|engulfing_with_trend|sl2.5|nofilter": {
+  "trades": 4777,
+  "win_rate": 0.3282394808457191,
+  "gross_usd": -182.50000000000136,
+  "net_usd": -1195.5700000000018,
+  "net_per_trade": -0.25027632405275313,
+  "t_stat": -4.911486624006217,
+  "max_drawdown_usd": 1215.9900000000823,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -1195.57
+  },
+  "exits": {
+   "stop": 3209,
+   "target": 1568
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|engulfing_with_trend|sl5|h1trend": {
+  "trades": 1969,
+  "win_rate": 0.49212798374809547,
+  "gross_usd": -149.9600000000014,
+  "net_usd": -570.0500000000018,
+  "net_per_trade": -0.2895124428643991,
+  "t_stat": -2.5691345061868693,
+  "max_drawdown_usd": 661.7799999999997,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -570.05
+  },
+  "exits": {
+   "stop": 999,
+   "target": 969,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|engulfing_with_trend|sl2.5|h1trend": {
+  "trades": 2548,
+  "win_rate": 0.32103610675039246,
+  "gross_usd": -239.3600000000015,
+  "net_usd": -778.9400000000018,
+  "net_per_trade": -0.3057064364207228,
+  "t_stat": -4.407889441135659,
+  "max_drawdown_usd": 783.2200000000381,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -778.94
+  },
+  "exits": {
+   "stop": 1730,
+   "target": 817,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|pin_bar_with_trend|sl5|nofilter": {
+  "trades": 3343,
+  "win_rate": 0.5043374214777147,
+  "gross_usd": 140.54000000000133,
+  "net_usd": -571.6899999999993,
+  "net_per_trade": -0.17101106790308085,
+  "t_stat": -1.9775473905879786,
+  "max_drawdown_usd": 752.0299999999746,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -571.69
+  },
+  "exits": {
+   "target": 1685,
+   "stop": 1657,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|pin_bar_with_trend|sl2.5|nofilter": {
+  "trades": 4457,
+  "win_rate": 0.33856854386358537,
+  "gross_usd": 175.00000000000182,
+  "net_usd": -769.3699999999985,
+  "net_per_trade": -0.1726205968140001,
+  "t_stat": -3.2464055767578506,
+  "max_drawdown_usd": 903.420000000033,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -769.37
+  },
+  "exits": {
+   "stop": 2948,
+   "target": 1509
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|pin_bar_with_trend|sl5|h1trend": {
+  "trades": 1922,
+  "win_rate": 0.5010405827263268,
+  "gross_usd": 15.540000000001328,
+  "net_usd": -394.67999999999904,
+  "net_per_trade": -0.20534859521331897,
+  "t_stat": -1.800480162157726,
+  "max_drawdown_usd": 572.1599999999938,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -394.68
+  },
+  "exits": {
+   "target": 962,
+   "stop": 959,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|pin_bar_with_trend|sl2.5|h1trend": {
+  "trades": 2394,
+  "win_rate": 0.341687552213868,
+  "gross_usd": 145.26000000000067,
+  "net_usd": -361.3799999999994,
+  "net_per_trade": -0.1509523809523807,
+  "t_stat": -2.076535074024369,
+  "max_drawdown_usd": 490.5999999999985,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -361.38
+  },
+  "exits": {
+   "stop": 1576,
+   "target": 817,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|donchian_20_breakout|sl5|nofilter": {
+  "trades": 4370,
+  "win_rate": 0.49244851258581235,
+  "gross_usd": -327.42999999999984,
+  "net_usd": -1257.4300000000003,
+  "net_per_trade": -0.28774141876430215,
+  "t_stat": -3.80442156275412,
+  "max_drawdown_usd": 1316.9800000000826,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -1257.43
+  },
+  "exits": {
+   "stop": 2217,
+   "target": 2152,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|donchian_20_breakout|sl2.5|nofilter": {
+  "trades": 5427,
+  "win_rate": 0.32356734844297036,
+  "gross_usd": -397.5000000000009,
+  "net_usd": -1547.3700000000013,
+  "net_per_trade": -0.28512437810945296,
+  "t_stat": -5.986215290968222,
+  "max_drawdown_usd": 1546.1100000001118,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -1547.37
+  },
+  "exits": {
+   "stop": 3671,
+   "target": 1756
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|donchian_20_breakout|sl5|h1trend": {
+  "trades": 2370,
+  "win_rate": 0.4911392405063291,
+  "gross_usd": -214.36000000000058,
+  "net_usd": -720.160000000001,
+  "net_per_trade": -0.303864978902954,
+  "t_stat": -2.9588160894019517,
+  "max_drawdown_usd": 815.1000000000248,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -720.16
+  },
+  "exits": {
+   "stop": 1206,
+   "target": 1163,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|donchian_20_breakout|sl2.5|h1trend": {
+  "trades": 2760,
+  "win_rate": 0.3242753623188406,
+  "gross_usd": -191.86000000000058,
+  "net_usd": -776.2600000000009,
+  "net_per_trade": -0.28125362318840613,
+  "t_stat": -4.2099287034671615,
+  "max_drawdown_usd": 805.3100000000142,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -776.26
+  },
+  "exits": {
+   "stop": 1865,
+   "target": 894,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|sma_20_50_cross|sl5|nofilter": {
+  "trades": 1600,
+  "win_rate": 0.505625,
+  "gross_usd": 85.61999999999944,
+  "net_usd": -257.88000000000085,
+  "net_per_trade": -0.16117500000000054,
+  "t_stat": -1.2893706457269574,
+  "max_drawdown_usd": 414.1299999999994,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -257.88
+  },
+  "exits": {
+   "target": 808,
+   "stop": 791,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|sma_20_50_cross|sl2.5|nofilter": {
+  "trades": 1869,
+  "win_rate": 0.34884965222043873,
+  "gross_usd": 217.49999999999955,
+  "net_usd": -182.19000000000077,
+  "net_per_trade": -0.09747993579454295,
+  "t_stat": -1.1786609997453148,
+  "max_drawdown_usd": 329.67000000000286,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -182.19
+  },
+  "exits": {
+   "stop": 1217,
+   "target": 652
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|sma_20_50_cross|sl5|h1trend": {
+  "trades": 863,
+  "win_rate": 0.5063731170336037,
+  "gross_usd": 50.61999999999989,
+  "net_usd": -135.1100000000002,
+  "net_per_trade": -0.15655851680185423,
+  "t_stat": -0.9196631368425296,
+  "max_drawdown_usd": 242.57999999999996,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -135.11
+  },
+  "exits": {
+   "target": 436,
+   "stop": 426,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|sma_20_50_cross|sl2.5|h1trend": {
+  "trades": 918,
+  "win_rate": 0.35076252723311546,
+  "gross_usd": 115.42999999999938,
+  "net_usd": -81.25000000000077,
+  "net_per_trade": -0.088507625272332,
+  "t_stat": -0.7493458110155128,
+  "max_drawdown_usd": 163.61999999999932,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -81.25
+  },
+  "exits": {
+   "stop": 596,
+   "target": 321,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|rsi_30_70_reversal|sl5|nofilter": {
+  "trades": 1886,
+  "win_rate": 0.4931071049840933,
+  "gross_usd": -125.08999999999924,
+  "net_usd": -526.8499999999995,
+  "net_per_trade": -0.27934782608695624,
+  "t_stat": -2.4259578778587403,
+  "max_drawdown_usd": 593.9499999999816,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -526.85
+  },
+  "exits": {
+   "stop": 955,
+   "target": 930,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|rsi_30_70_reversal|sl2.5|nofilter": {
+  "trades": 2273,
+  "win_rate": 0.33260008798944124,
+  "gross_usd": -12.500000000000455,
+  "net_usd": -494.03000000000065,
+  "net_per_trade": -0.21734711834579878,
+  "t_stat": -2.9311734415794835,
+  "max_drawdown_usd": 525.1699999999793,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -494.03
+  },
+  "exits": {
+   "stop": 1517,
+   "target": 756
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|rsi_30_70_reversal|sl5|h1trend": {
+  "trades": 882,
+  "win_rate": 0.48639455782312924,
+  "gross_usd": -119.99999999999955,
+  "net_usd": -308.5199999999997,
+  "net_per_trade": -0.3497959183673466,
+  "t_stat": -2.0765623068271326,
+  "max_drawdown_usd": 360.56999999999994,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -308.52
+  },
+  "exits": {
+   "stop": 453,
+   "target": 429
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|rsi_30_70_reversal|sl2.5|h1trend": {
+  "trades": 1048,
+  "win_rate": 0.3282442748091603,
+  "gross_usd": -40.000000000000455,
+  "net_usd": -262.4800000000006,
+  "net_per_trade": -0.25045801526717615,
+  "t_stat": -2.300030007030802,
+  "max_drawdown_usd": 322.1399999999988,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -262.48
+  },
+  "exits": {
+   "stop": 704,
+   "target": 344
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|trend_pullback_sma|sl5|nofilter": {
+  "trades": 2480,
+  "win_rate": 0.5024193548387097,
+  "gross_usd": 56.27999999999838,
+  "net_usd": -473.520000000002,
+  "net_per_trade": -0.19093548387096856,
+  "t_stat": -1.9013732709178515,
+  "max_drawdown_usd": 583.7599999999849,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -473.52
+  },
+  "exits": {
+   "target": 1245,
+   "stop": 1234,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|trend_pullback_sma|sl2.5|nofilter": {
+  "trades": 3519,
+  "win_rate": 0.33986928104575165,
+  "gross_usd": 168.77999999999884,
+  "net_usd": -578.3100000000018,
+  "net_per_trade": -0.1643393009377669,
+  "t_stat": -2.7445811209373168,
+  "max_drawdown_usd": 607.969999999974,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -578.31
+  },
+  "exits": {
+   "stop": 2323,
+   "target": 1195,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|trend_pullback_sma|sl5|h1trend": {
+  "trades": 1545,
+  "win_rate": 0.49902912621359224,
+  "gross_usd": -18.72000000000071,
+  "net_usd": -348.57000000000096,
+  "net_per_trade": -0.22561165048543752,
+  "t_stat": -1.7731207800996003,
+  "max_drawdown_usd": 404.0899999999987,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -348.57
+  },
+  "exits": {
+   "stop": 774,
+   "target": 770,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|trend_pullback_sma|sl2.5|h1trend": {
+  "trades": 2100,
+  "win_rate": 0.3419047619047619,
+  "gross_usd": 131.27999999999884,
+  "net_usd": -313.9200000000014,
+  "net_per_trade": -0.14948571428571494,
+  "t_stat": -1.9257314890979016,
+  "max_drawdown_usd": 377.13000000000056,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -313.92
+  },
+  "exits": {
+   "stop": 1382,
+   "target": 717,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|fvg_retest_with_trend|sl5|nofilter": {
+  "trades": 2774,
+  "win_rate": 0.505407354001442,
+  "gross_usd": 145.88999999999987,
+  "net_usd": -446.8500000000005,
+  "net_per_trade": -0.1610850757029562,
+  "t_stat": -1.6967180024023052,
+  "max_drawdown_usd": 635.9399999999831,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -446.85
+  },
+  "exits": {
+   "target": 1401,
+   "stop": 1372,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fvg_retest_with_trend|sl2.5|nofilter": {
+  "trades": 3408,
+  "win_rate": 0.3392018779342723,
+  "gross_usd": 150.8199999999997,
+  "net_usd": -572.6600000000008,
+  "net_per_trade": -0.16803403755868568,
+  "t_stat": -2.761851792723574,
+  "max_drawdown_usd": 640.049999999982,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -572.66
+  },
+  "exits": {
+   "stop": 2251,
+   "target": 1156,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fvg_retest_with_trend|sl5|h1trend": {
+  "trades": 1536,
+  "win_rate": 0.5078125,
+  "gross_usd": 115.88999999999942,
+  "net_usd": -212.97000000000082,
+  "net_per_trade": -0.13865234375000055,
+  "t_stat": -1.0866683419295238,
+  "max_drawdown_usd": 340.29999999999797,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -212.97
+  },
+  "exits": {
+   "target": 779,
+   "stop": 756,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|fvg_retest_with_trend|sl2.5|h1trend": {
+  "trades": 1745,
+  "win_rate": 0.3461318051575931,
+  "gross_usd": 164.01999999999953,
+  "net_usd": -206.93000000000075,
+  "net_per_trade": -0.1185845272206308,
+  "t_stat": -1.3882899101398447,
+  "max_drawdown_usd": 331.03000000000026,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -206.93
+  },
+  "exits": {
+   "stop": 1141,
+   "target": 603,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|fvg_retest_any_trend|sl5|nofilter": {
+  "trades": 3211,
+  "win_rate": 0.5060728744939271,
+  "gross_usd": 190.89000000000033,
+  "net_usd": -494.22000000000025,
+  "net_per_trade": -0.15391466832762388,
+  "t_stat": -1.7441412099921754,
+  "max_drawdown_usd": 622.4699999999829,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -494.22
+  },
+  "exits": {
+   "target": 1624,
+   "stop": 1586,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fvg_retest_any_trend|sl2.5|nofilter": {
+  "trades": 4121,
+  "win_rate": 0.3389953894685756,
+  "gross_usd": 171.2199999999998,
+  "net_usd": -702.8900000000009,
+  "net_per_trade": -0.17056297015287572,
+  "t_stat": -3.083806240651608,
+  "max_drawdown_usd": 750.1500000000042,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -702.89
+  },
+  "exits": {
+   "stop": 2724,
+   "target": 1396,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fvg_retest_any_trend|sl5|h1trend": {
+  "trades": 1909,
+  "win_rate": 0.5102147721320063,
+  "gross_usd": 190.89000000000033,
+  "net_usd": -217.80000000000013,
+  "net_per_trade": -0.11409114719748566,
+  "t_stat": -0.9968137696159123,
+  "max_drawdown_usd": 349.39999999999867,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -217.8
+  },
+  "exits": {
+   "target": 973,
+   "stop": 935,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|fvg_retest_any_trend|sl2.5|h1trend": {
+  "trades": 2208,
+  "win_rate": 0.348731884057971,
+  "gross_usd": 251.22000000000025,
+  "net_usd": -217.8599999999999,
+  "net_per_trade": -0.09866847826086952,
+  "t_stat": -1.2971070628881323,
+  "max_drawdown_usd": 306.86999999999574,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -217.86
+  },
+  "exits": {
+   "stop": 1438,
+   "target": 769,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|fvg_momentum|sl5|nofilter": {
+  "trades": 4221,
+  "win_rate": 0.4996446339729922,
+  "gross_usd": -19.769999999999982,
+  "net_usd": -917.5800000000008,
+  "net_per_trade": -0.21738450604122267,
+  "t_stat": -2.8244564784484307,
+  "max_drawdown_usd": 1006.0200000000423,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -917.58
+  },
+  "exits": {
+   "stop": 2112,
+   "target": 2108,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_momentum",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fvg_momentum|sl2.5|nofilter": {
+  "trades": 5780,
+  "win_rate": 0.32820069204152247,
+  "gross_usd": -222.50000000000136,
+  "net_usd": -1446.8000000000022,
+  "net_per_trade": -0.25031141868512147,
+  "t_stat": -5.403572659730416,
+  "max_drawdown_usd": 1564.5000000001094,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -1446.8
+  },
+  "exits": {
+   "stop": 3883,
+   "target": 1897
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_momentum",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M1|fvg_momentum|sl5|h1trend": {
+  "trades": 2600,
+  "win_rate": 0.5073076923076923,
+  "gross_usd": 185.22999999999956,
+  "net_usd": -369.4700000000008,
+  "net_per_trade": -0.14210384615384647,
+  "t_stat": -1.4491172620476411,
+  "max_drawdown_usd": 466.6399999999959,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -369.47
+  },
+  "exits": {
+   "target": 1318,
+   "stop": 1281,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_momentum",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M1|fvg_momentum|sl2.5|h1trend": {
+  "trades": 3098,
+  "win_rate": 0.3444157520981278,
+  "gross_usd": 253.60999999999922,
+  "net_usd": -404.17000000000115,
+  "net_per_trade": -0.130461588121369,
+  "t_stat": -2.037724949056104,
+  "max_drawdown_usd": 492.949999999988,
+  "years_positive": 0,
+  "years": 1,
+  "by_year": {
+   "2026": -404.17
+  },
+  "exits": {
+   "stop": 2031,
+   "target": 1066,
+   "time": 1
+  },
+  "months": 4,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M1",
+  "strategy": "fvg_momentum",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fibonacci_38.2|sl5|nofilter": {
+  "trades": 12588,
+  "win_rate": 0.48069590085795993,
+  "gross_usd": -2419.5499999999993,
+  "net_usd": -5095.730000000001,
+  "net_per_trade": -0.4048085478233239,
+  "t_stat": -9.096163217971442,
+  "max_drawdown_usd": 5201.780000000316,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -225.14,
+   "2026": -4870.59
+  },
+  "exits": {
+   "stop": 6525,
+   "target": 6042,
+   "time": 21
+  },
+  "months": 18,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fibonacci_38.2|sl2.5|nofilter": {
+  "trades": 17727,
+  "win_rate": 0.3165228182997687,
+  "gross_usd": -2239.63,
+  "net_usd": -5988.4000000000015,
+  "net_per_trade": -0.3378123766006657,
+  "t_stat": -12.897412714106586,
+  "max_drawdown_usd": 6061.030000000488,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -651.62,
+   "2026": -5336.78
+  },
+  "exits": {
+   "stop": 12112,
+   "target": 5607,
+   "time": 8
+  },
+  "months": 18,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fibonacci_38.2|sl5|h1trend": {
+  "trades": 7782,
+  "win_rate": 0.4838087895142637,
+  "gross_usd": -1268.6800000000003,
+  "net_usd": -2923.9000000000024,
+  "net_per_trade": -0.375726034438448,
+  "t_stat": -6.6369162367096,
+  "max_drawdown_usd": 3135.3600000001966,
+  "years_positive": 1,
+  "years": 2,
+  "by_year": {
+   "2025": 35.04,
+   "2026": -2958.94
+  },
+  "exits": {
+   "stop": 4012,
+   "target": 3756,
+   "time": 14
+  },
+  "months": 18,
+  "months_positive": 5,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fibonacci_38.2|sl2.5|h1trend": {
+  "trades": 10766,
+  "win_rate": 0.31673787850640905,
+  "gross_usd": -1339.63,
+  "net_usd": -3617.290000000002,
+  "net_per_trade": -0.33599201188928124,
+  "t_stat": -9.993433111680234,
+  "max_drawdown_usd": 3711.6600000002677,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -261.98,
+   "2026": -3355.31
+  },
+  "exits": {
+   "stop": 7354,
+   "target": 3409,
+   "time": 3
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fibonacci_50.0|sl5|nofilter": {
+  "trades": 8269,
+  "win_rate": 0.4848228322650865,
+  "gross_usd": -1257.5199999999986,
+  "net_usd": -3017.71,
+  "net_per_trade": -0.36494255653646146,
+  "t_stat": -6.645901033128897,
+  "max_drawdown_usd": 3128.9800000001997,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -263.48,
+   "2026": -2754.23
+  },
+  "exits": {
+   "stop": 4251,
+   "target": 3999,
+   "time": 19
+  },
+  "months": 18,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fibonacci_50.0|sl2.5|nofilter": {
+  "trades": 11469,
+  "win_rate": 0.31572063824221813,
+  "gross_usd": -1518.5899999999983,
+  "net_usd": -3944.7799999999997,
+  "net_per_trade": -0.34395152149271946,
+  "t_stat": -10.569943971053167,
+  "max_drawdown_usd": 4003.7300000002842,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -448.1,
+   "2026": -3496.68
+  },
+  "exits": {
+   "stop": 7846,
+   "target": 3618,
+   "time": 5
+  },
+  "months": 18,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fibonacci_50.0|sl5|h1trend": {
+  "trades": 4978,
+  "win_rate": 0.4853354760948172,
+  "gross_usd": -742.5999999999999,
+  "net_usd": -1801.4800000000007,
+  "net_per_trade": -0.3618883085576538,
+  "t_stat": -5.112768941104907,
+  "max_drawdown_usd": 1931.3000000001189,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -116.06,
+   "2026": -1685.42
+  },
+  "exits": {
+   "stop": 2559,
+   "target": 2408,
+   "time": 11
+  },
+  "months": 18,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fibonacci_50.0|sl2.5|h1trend": {
+  "trades": 6793,
+  "win_rate": 0.31561901957897837,
+  "gross_usd": -905.139999999999,
+  "net_usd": -2342.47,
+  "net_per_trade": -0.34483586044457526,
+  "t_stat": -8.156159490640272,
+  "max_drawdown_usd": 2435.460000000164,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -188.53,
+   "2026": -2153.94
+  },
+  "exits": {
+   "stop": 4648,
+   "target": 2142,
+   "time": 3
+  },
+  "months": 18,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fibonacci_61.8|sl5|nofilter": {
+  "trades": 4987,
+  "win_rate": 0.48867054341287347,
+  "gross_usd": -566.9700000000007,
+  "net_usd": -1630.4400000000014,
+  "net_per_trade": -0.32693803890114326,
+  "t_stat": -4.622935935849292,
+  "max_drawdown_usd": 1701.4700000000873,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -335.56,
+   "2026": -1294.88
+  },
+  "exits": {
+   "stop": 2545,
+   "target": 2431,
+   "time": 11
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fibonacci_61.8|sl2.5|nofilter": {
+  "trades": 6696,
+  "win_rate": 0.31810035842293904,
+  "gross_usd": -769.3500000000008,
+  "net_usd": -2185.110000000002,
+  "net_per_trade": -0.3263306451612906,
+  "t_stat": -7.6475394116693485,
+  "max_drawdown_usd": 2217.6500000001442,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -446.89,
+   "2026": -1738.22
+  },
+  "exits": {
+   "stop": 4565,
+   "target": 2127,
+   "time": 4
+  },
+  "months": 18,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fibonacci_61.8|sl5|h1trend": {
+  "trades": 2884,
+  "win_rate": 0.4930651872399445,
+  "gross_usd": -208.8100000000013,
+  "net_usd": -823.7500000000018,
+  "net_per_trade": -0.28562760055478564,
+  "t_stat": -3.070209392953785,
+  "max_drawdown_usd": 903.1200000000374,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -101.49,
+   "2026": -722.26
+  },
+  "exits": {
+   "stop": 1461,
+   "target": 1418,
+   "time": 5
+  },
+  "months": 18,
+  "months_positive": 7,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fibonacci_61.8|sl2.5|h1trend": {
+  "trades": 3847,
+  "win_rate": 0.31998960228749673,
+  "gross_usd": -388.4000000000001,
+  "net_usd": -1201.6700000000005,
+  "net_per_trade": -0.31236547959448935,
+  "t_stat": -5.540280341826177,
+  "max_drawdown_usd": 1257.3400000000645,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -151.08,
+   "2026": -1050.59
+  },
+  "exits": {
+   "stop": 2616,
+   "target": 1229,
+   "time": 2
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|engulfing_with_trend|sl5|nofilter": {
+  "trades": 6821,
+  "win_rate": 0.48717196891951325,
+  "gross_usd": -854.0899999999992,
+  "net_usd": -2308.4000000000005,
+  "net_per_trade": -0.33842545081366376,
+  "t_stat": -5.597885229443808,
+  "max_drawdown_usd": 2395.9700000001744,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -451.51,
+   "2026": -1856.89
+  },
+  "exits": {
+   "stop": 3486,
+   "target": 3314,
+   "time": 21
+  },
+  "months": 18,
+  "months_positive": 4,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|engulfing_with_trend|sl2.5|nofilter": {
+  "trades": 7719,
+  "win_rate": 0.323228397460811,
+  "gross_usd": -586.7299999999977,
+  "net_usd": -2221.519999999999,
+  "net_per_trade": -0.28779893768622866,
+  "t_stat": -7.210463804444891,
+  "max_drawdown_usd": 2348.5800000001996,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -436.91,
+   "2026": -1784.61
+  },
+  "exits": {
+   "stop": 5221,
+   "target": 2492,
+   "time": 6
+  },
+  "months": 18,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|engulfing_with_trend|sl5|h1trend": {
+  "trades": 4139,
+  "win_rate": 0.4877989852621406,
+  "gross_usd": -507.90999999999804,
+  "net_usd": -1389.9999999999986,
+  "net_per_trade": -0.33582991060642636,
+  "t_stat": -4.326443224931291,
+  "max_drawdown_usd": 1439.5300000000434,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -251.32,
+   "2026": -1138.68
+  },
+  "exits": {
+   "stop": 2115,
+   "target": 2013,
+   "time": 11
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|engulfing_with_trend|sl2.5|h1trend": {
+  "trades": 4569,
+  "win_rate": 0.3212956883344277,
+  "gross_usd": -414.88999999999805,
+  "net_usd": -1381.5799999999986,
+  "net_per_trade": -0.3023812650470559,
+  "t_stat": -5.8376101870267805,
+  "max_drawdown_usd": 1419.980000000098,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -226.85,
+   "2026": -1154.73
+  },
+  "exits": {
+   "stop": 3099,
+   "target": 1466,
+   "time": 4
+  },
+  "months": 18,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|pin_bar_with_trend|sl5|nofilter": {
+  "trades": 5439,
+  "win_rate": 0.47692590549733405,
+  "gross_usd": -1247.499999999999,
+  "net_usd": -2410.39,
+  "net_per_trade": -0.4431678617392903,
+  "t_stat": -6.551851534090901,
+  "max_drawdown_usd": 2470.9400000001456,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -544.75,
+   "2026": -1865.64
+  },
+  "exits": {
+   "stop": 2834,
+   "target": 2585,
+   "time": 20
+  },
+  "months": 18,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|pin_bar_with_trend|sl2.5|nofilter": {
+  "trades": 6162,
+  "win_rate": 0.3184031158714703,
+  "gross_usd": -700.7900000000009,
+  "net_usd": -2008.9100000000017,
+  "net_per_trade": -0.3260159039272966,
+  "t_stat": -7.329723299618849,
+  "max_drawdown_usd": 2074.7200000001235,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -479.56,
+   "2026": -1529.35
+  },
+  "exits": {
+   "stop": 4198,
+   "target": 1957,
+   "time": 7
+  },
+  "months": 18,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|pin_bar_with_trend|sl5|h1trend": {
+  "trades": 3298,
+  "win_rate": 0.4787750151607035,
+  "gross_usd": -701.9899999999998,
+  "net_usd": -1406.2700000000004,
+  "net_per_trade": -0.4264008489993937,
+  "t_stat": -4.908733366894256,
+  "max_drawdown_usd": 1430.5500000000538,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -269.98,
+   "2026": -1136.29
+  },
+  "exits": {
+   "stop": 1713,
+   "target": 1572,
+   "time": 13
+  },
+  "months": 18,
+  "months_positive": 5,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|pin_bar_with_trend|sl2.5|h1trend": {
+  "trades": 3710,
+  "win_rate": 0.31886792452830187,
+  "gross_usd": -412.8600000000001,
+  "net_usd": -1199.7600000000007,
+  "net_per_trade": -0.3233854447439355,
+  "t_stat": -5.640284055631782,
+  "max_drawdown_usd": 1218.050000000064,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -210.82,
+   "2026": -988.94
+  },
+  "exits": {
+   "stop": 2526,
+   "target": 1179,
+   "time": 5
+  },
+  "months": 18,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|donchian_20_breakout|sl5|nofilter": {
+  "trades": 7618,
+  "win_rate": 0.4658703071672355,
+  "gross_usd": -2592.9,
+  "net_usd": -4214.880000000002,
+  "net_per_trade": -0.5532790758729328,
+  "t_stat": -9.69110393370298,
+  "max_drawdown_usd": 4251.820000000201,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -755.57,
+   "2026": -3459.31
+  },
+  "exits": {
+   "stop": 4057,
+   "target": 3535,
+   "time": 26
+  },
+  "months": 18,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|donchian_20_breakout|sl2.5|nofilter": {
+  "trades": 8171,
+  "win_rate": 0.3013095092399951,
+  "gross_usd": -1965.930000000002,
+  "net_usd": -3695.6400000000035,
+  "net_per_trade": -0.4522873577285526,
+  "t_stat": -11.882117182098996,
+  "max_drawdown_usd": 3700.75000000023,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -842.67,
+   "2026": -2852.97
+  },
+  "exits": {
+   "stop": 5709,
+   "target": 2460,
+   "time": 2
+  },
+  "months": 18,
+  "months_positive": 0,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|donchian_20_breakout|sl5|h1trend": {
+  "trades": 4301,
+  "win_rate": 0.4640781213671239,
+  "gross_usd": -1551.2000000000003,
+  "net_usd": -2468.5100000000007,
+  "net_per_trade": -0.5739386189258313,
+  "t_stat": -7.553626448802787,
+  "max_drawdown_usd": 2547.070000000091,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -456.4,
+   "2026": -2012.11
+  },
+  "exits": {
+   "stop": 2300,
+   "target": 1987,
+   "time": 14
+  },
+  "months": 18,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|donchian_20_breakout|sl2.5|h1trend": {
+  "trades": 4600,
+  "win_rate": 0.3032608695652174,
+  "gross_usd": -1040.9300000000012,
+  "net_usd": -2015.0300000000013,
+  "net_per_trade": -0.4380500000000003,
+  "t_stat": -8.619661450745074,
+  "max_drawdown_usd": 2029.8300000001004,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -354.9,
+   "2026": -1660.13
+  },
+  "exits": {
+   "stop": 3205,
+   "target": 1393,
+   "time": 2
+  },
+  "months": 18,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|sma_20_50_cross|sl5|nofilter": {
+  "trades": 1933,
+  "win_rate": 0.4821520951888257,
+  "gross_usd": -329.2399999999989,
+  "net_usd": -745.3699999999992,
+  "net_per_trade": -0.3856026901189856,
+  "t_stat": -3.401546878334041,
+  "max_drawdown_usd": 778.9800000000093,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -253.23,
+   "2026": -492.14
+  },
+  "exits": {
+   "stop": 991,
+   "target": 927,
+   "time": 15
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|sma_20_50_cross|sl2.5|nofilter": {
+  "trades": 1975,
+  "win_rate": 0.3149367088607595,
+  "gross_usd": -280.33999999999924,
+  "net_usd": -701.6899999999996,
+  "net_per_trade": -0.3552860759493669,
+  "t_stat": -4.538326190705786,
+  "max_drawdown_usd": 741.5700000000148,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -227.33,
+   "2026": -474.36
+  },
+  "exits": {
+   "stop": 1352,
+   "target": 619,
+   "time": 4
+  },
+  "months": 18,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|sma_20_50_cross|sl5|h1trend": {
+  "trades": 926,
+  "win_rate": 0.49892008639308855,
+  "gross_usd": -12.300000000000182,
+  "net_usd": -210.36000000000035,
+  "net_per_trade": -0.22717062634989238,
+  "t_stat": -1.3867751919802782,
+  "max_drawdown_usd": 232.28000000000253,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -96.97,
+   "2026": -113.39
+  },
+  "exits": {
+   "stop": 461,
+   "target": 458,
+   "time": 7
+  },
+  "months": 18,
+  "months_positive": 4,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|sma_20_50_cross|sl2.5|h1trend": {
+  "trades": 930,
+  "win_rate": 0.3333333333333333,
+  "gross_usd": -4.230000000000018,
+  "net_usd": -203.13000000000014,
+  "net_per_trade": -0.21841935483870983,
+  "t_stat": -1.8852355452676517,
+  "max_drawdown_usd": 287.06000000000125,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -104.83,
+   "2026": -98.3
+  },
+  "exits": {
+   "stop": 620,
+   "target": 309,
+   "time": 1
+  },
+  "months": 18,
+  "months_positive": 6,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|rsi_30_70_reversal|sl5|nofilter": {
+  "trades": 2299,
+  "win_rate": 0.4775989560678556,
+  "gross_usd": -496.41000000000076,
+  "net_usd": -984.9000000000011,
+  "net_per_trade": -0.42840365376250594,
+  "t_stat": -4.116345746494662,
+  "max_drawdown_usd": 1088.1900000000305,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -244.8,
+   "2026": -740.1
+  },
+  "exits": {
+   "stop": 1195,
+   "target": 1097,
+   "time": 7
+  },
+  "months": 18,
+  "months_positive": 4,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|rsi_30_70_reversal|sl2.5|nofilter": {
+  "trades": 2439,
+  "win_rate": 0.3050430504305043,
+  "gross_usd": -515.3700000000008,
+  "net_usd": -1030.560000000001,
+  "net_per_trade": -0.42253382533825384,
+  "t_stat": -6.041767038775761,
+  "max_drawdown_usd": 1037.5000000000316,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -310.48,
+   "2026": -720.08
+  },
+  "exits": {
+   "stop": 1694,
+   "target": 744,
+   "time": 1
+  },
+  "months": 18,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|rsi_30_70_reversal|sl5|h1trend": {
+  "trades": 754,
+  "win_rate": 0.47214854111405835,
+  "gross_usd": -197.09999999999945,
+  "net_usd": -357.5399999999996,
+  "net_per_trade": -0.4741909814323602,
+  "t_stat": -2.6108978833735486,
+  "max_drawdown_usd": 376.6999999999954,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -83.48,
+   "2026": -274.06
+  },
+  "exits": {
+   "stop": 395,
+   "target": 356,
+   "time": 3
+  },
+  "months": 18,
+  "months_positive": 5,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|rsi_30_70_reversal|sl2.5|h1trend": {
+  "trades": 793,
+  "win_rate": 0.29508196721311475,
+  "gross_usd": -227.5,
+  "net_usd": -395.23000000000013,
+  "net_per_trade": -0.49839848675914267,
+  "t_stat": -4.101241583130501,
+  "max_drawdown_usd": 394.59999999999434,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -122.99,
+   "2026": -272.24
+  },
+  "exits": {
+   "stop": 559,
+   "target": 234
+  },
+  "months": 18,
+  "months_positive": 5,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|trend_pullback_sma|sl5|nofilter": {
+  "trades": 4341,
+  "win_rate": 0.4846809490900714,
+  "gross_usd": -657.8400000000006,
+  "net_usd": -1589.5500000000009,
+  "net_per_trade": -0.36617138908085717,
+  "t_stat": -4.836874333078253,
+  "max_drawdown_usd": 1668.0700000001118,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -598.97,
+   "2026": -990.58
+  },
+  "exits": {
+   "stop": 2227,
+   "target": 2093,
+   "time": 21
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|trend_pullback_sma|sl2.5|nofilter": {
+  "trades": 5130,
+  "win_rate": 0.32046783625730996,
+  "gross_usd": -502.3900000000008,
+  "net_usd": -1595.2900000000013,
+  "net_per_trade": -0.3109727095516572,
+  "t_stat": -6.369982889201928,
+  "max_drawdown_usd": 1640.380000000127,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -548.6,
+   "2026": -1046.69
+  },
+  "exits": {
+   "stop": 3482,
+   "target": 1638,
+   "time": 10
+  },
+  "months": 18,
+  "months_positive": 1,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|trend_pullback_sma|sl5|h1trend": {
+  "trades": 3205,
+  "win_rate": 0.4842433697347894,
+  "gross_usd": -509.9500000000007,
+  "net_usd": -1199.2000000000012,
+  "net_per_trade": -0.37416536661466493,
+  "t_stat": -4.245479211649913,
+  "max_drawdown_usd": 1223.8500000000695,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -269.28,
+   "2026": -929.92
+  },
+  "exits": {
+   "stop": 1648,
+   "target": 1543,
+   "time": 14
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|trend_pullback_sma|sl2.5|h1trend": {
+  "trades": 3714,
+  "win_rate": 0.32256327409800756,
+  "gross_usd": -313.03000000000065,
+  "net_usd": -1106.4700000000012,
+  "net_per_trade": -0.2979186860527736,
+  "t_stat": -5.185932401557129,
+  "max_drawdown_usd": 1128.4200000000687,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -287.99,
+   "2026": -818.48
+  },
+  "exits": {
+   "stop": 2514,
+   "target": 1191,
+   "time": 9
+  },
+  "months": 18,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fvg_retest_with_trend|sl5|nofilter": {
+  "trades": 3239,
+  "win_rate": 0.48811361531336833,
+  "gross_usd": -364.0799999999995,
+  "net_usd": -1058.97,
+  "net_per_trade": -0.32694350108058046,
+  "t_stat": -3.727936350390847,
+  "max_drawdown_usd": 1135.6900000000514,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -392.9,
+   "2026": -666.07
+  },
+  "exits": {
+   "stop": 1648,
+   "target": 1575,
+   "time": 16
+  },
+  "months": 18,
+  "months_positive": 4,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fvg_retest_with_trend|sl2.5|nofilter": {
+  "trades": 3306,
+  "win_rate": 0.3179068360556564,
+  "gross_usd": -381.1400000000008,
+  "net_usd": -1085.0000000000014,
+  "net_per_trade": -0.3281911675741081,
+  "t_stat": -5.401677727366226,
+  "max_drawdown_usd": 1130.570000000055,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -372.4,
+   "2026": -712.6
+  },
+  "exits": {
+   "stop": 2254,
+   "target": 1050,
+   "time": 2
+  },
+  "months": 18,
+  "months_positive": 2,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fvg_retest_with_trend|sl5|h1trend": {
+  "trades": 1863,
+  "win_rate": 0.4830917874396135,
+  "gross_usd": -305.8099999999995,
+  "net_usd": -704.2399999999998,
+  "net_per_trade": -0.37801395598497034,
+  "t_stat": -3.2696237825285928,
+  "max_drawdown_usd": 756.6800000000167,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -253.8,
+   "2026": -450.44
+  },
+  "exits": {
+   "stop": 958,
+   "target": 896,
+   "time": 9
+  },
+  "months": 18,
+  "months_positive": 4,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fvg_retest_with_trend|sl2.5|h1trend": {
+  "trades": 1885,
+  "win_rate": 0.3039787798408488,
+  "gross_usd": -412.60000000000036,
+  "net_usd": -814.1500000000008,
+  "net_per_trade": -0.4319098143236078,
+  "t_stat": -5.433330352832896,
+  "max_drawdown_usd": 854.7400000000256,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -258.53,
+   "2026": -555.62
+  },
+  "exits": {
+   "stop": 1311,
+   "target": 573,
+   "time": 1
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fvg_retest_any_trend|sl5|nofilter": {
+  "trades": 4050,
+  "win_rate": 0.4925925925925926,
+  "gross_usd": -261.24999999999955,
+  "net_usd": -1130.0500000000004,
+  "net_per_trade": -0.27902469135802477,
+  "t_stat": -3.5580100833612094,
+  "max_drawdown_usd": 1169.3800000000576,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -289.97,
+   "2026": -840.08
+  },
+  "exits": {
+   "stop": 2040,
+   "target": 1989,
+   "time": 21
+  },
+  "months": 18,
+  "months_positive": 4,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fvg_retest_any_trend|sl2.5|nofilter": {
+  "trades": 4213,
+  "win_rate": 0.32470923332542134,
+  "gross_usd": -274.46000000000095,
+  "net_usd": -1172.6900000000014,
+  "net_per_trade": -0.2783503441727988,
+  "t_stat": -5.145391642010383,
+  "max_drawdown_usd": 1231.1800000000717,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -293.8,
+   "2026": -878.89
+  },
+  "exits": {
+   "stop": 2843,
+   "target": 1366,
+   "time": 4
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fvg_retest_any_trend|sl5|h1trend": {
+  "trades": 2162,
+  "win_rate": 0.4898242368177613,
+  "gross_usd": -190.49999999999955,
+  "net_usd": -654.4199999999998,
+  "net_per_trade": -0.30269195189639214,
+  "t_stat": -2.82197528234092,
+  "max_drawdown_usd": 711.2299999999885,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -173.89,
+   "2026": -480.53
+  },
+  "exits": {
+   "stop": 1093,
+   "target": 1055,
+   "time": 14
+  },
+  "months": 18,
+  "months_positive": 6,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fvg_retest_any_trend|sl2.5|h1trend": {
+  "trades": 2194,
+  "win_rate": 0.3081130355515041,
+  "gross_usd": -416.6600000000003,
+  "net_usd": -885.2000000000005,
+  "net_per_trade": -0.403463992707384,
+  "t_stat": -5.459320668243415,
+  "max_drawdown_usd": 922.0100000000315,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -219.46,
+   "2026": -665.74
+  },
+  "exits": {
+   "stop": 1517,
+   "target": 675,
+   "time": 2
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fvg_momentum|sl5|nofilter": {
+  "trades": 6297,
+  "win_rate": 0.47927584564078135,
+  "gross_usd": -1295.9199999999996,
+  "net_usd": -2643.4900000000007,
+  "net_per_trade": -0.4198014927743371,
+  "t_stat": -6.677117051228383,
+  "max_drawdown_usd": 2681.0100000001576,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -565.31,
+   "2026": -2078.18
+  },
+  "exits": {
+   "stop": 3265,
+   "target": 3008,
+   "time": 24
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_momentum",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fvg_momentum|sl2.5|nofilter": {
+  "trades": 6693,
+  "win_rate": 0.3179441207231436,
+  "gross_usd": -771.909999999999,
+  "net_usd": -2191.54,
+  "net_per_trade": -0.3274376213954878,
+  "t_stat": -7.671515002322669,
+  "max_drawdown_usd": 2188.830000000171,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -668.02,
+   "2026": -1523.52
+  },
+  "exits": {
+   "stop": 4562,
+   "target": 2126,
+   "time": 5
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_momentum",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M5|fvg_momentum|sl5|h1trend": {
+  "trades": 3245,
+  "win_rate": 0.488135593220339,
+  "gross_usd": -381.6699999999987,
+  "net_usd": -1077.5199999999993,
+  "net_per_trade": -0.33205546995377483,
+  "t_stat": -3.791875997352524,
+  "max_drawdown_usd": 1138.1500000000494,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -119.58,
+   "2026": -957.94
+  },
+  "exits": {
+   "stop": 1652,
+   "target": 1576,
+   "time": 17
+  },
+  "months": 18,
+  "months_positive": 3,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_momentum",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M5|fvg_momentum|sl2.5|h1trend": {
+  "trades": 3360,
+  "win_rate": 0.32916666666666666,
+  "gross_usd": -101.6899999999996,
+  "net_usd": -814.7900000000001,
+  "net_per_trade": -0.24249702380952384,
+  "t_stat": -3.9895657356472585,
+  "max_drawdown_usd": 859.610000000022,
+  "years_positive": 0,
+  "years": 2,
+  "by_year": {
+   "2025": -131.19,
+   "2026": -683.6
+  },
+  "exits": {
+   "stop": 2251,
+   "target": 1104,
+   "time": 5
+  },
+  "months": 18,
+  "months_positive": 4,
+  "passes": false,
+  "frame": "M5",
+  "strategy": "fvg_momentum",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fibonacci_38.2|sl5|nofilter": {
+  "trades": 11639,
+  "win_rate": 0.4674800240570496,
+  "gross_usd": -3316.560000000003,
+  "net_usd": -5828.2500000000055,
+  "net_per_trade": -0.5007517827992101,
+  "t_stat": -11.132848111575107,
+  "max_drawdown_usd": 5881.160000000339,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -63.32,
+   "2023": -341.13,
+   "2024": -626.02,
+   "2025": -844.26,
+   "2026": -3953.52
+  },
+  "exits": {
+   "stop": 5757,
+   "target": 5113,
+   "time": 769
+  },
+  "months": 51,
+  "months_positive": 9,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fibonacci_38.2|sl2.5|nofilter": {
+  "trades": 15234,
+  "win_rate": 0.3094394118419325,
+  "gross_usd": -3270.590000000002,
+  "net_usd": -6528.230000000004,
+  "net_per_trade": -0.42853026125771326,
+  "t_stat": -15.54788334344812,
+  "max_drawdown_usd": 6567.7400000004745,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -54.42,
+   "2023": -562.45,
+   "2024": -686.94,
+   "2025": -1236.47,
+   "2026": -3987.95
+  },
+  "exits": {
+   "stop": 10347,
+   "target": 4434,
+   "time": 453
+  },
+  "months": 51,
+  "months_positive": 4,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fibonacci_38.2|sl5|h1trend": {
+  "trades": 7733,
+  "win_rate": 0.4699340488814173,
+  "gross_usd": -2002.4800000000037,
+  "net_usd": -3670.8100000000054,
+  "net_per_trade": -0.4746941678520633,
+  "t_stat": -8.621859332584696,
+  "max_drawdown_usd": 3715.1600000002163,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -61.52,
+   "2023": -211.34,
+   "2024": -463.54,
+   "2025": -467.17,
+   "2026": -2467.24
+  },
+  "exits": {
+   "stop": 3781,
+   "target": 3391,
+   "time": 561
+  },
+  "months": 51,
+  "months_positive": 9,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fibonacci_38.2|sl2.5|h1trend": {
+  "trades": 9956,
+  "win_rate": 0.3128766572920852,
+  "gross_usd": -1907.680000000002,
+  "net_usd": -4036.8400000000033,
+  "net_per_trade": -0.4054680594616315,
+  "t_stat": -11.869103182638913,
+  "max_drawdown_usd": 4071.0800000002787,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -55.24,
+   "2023": -348.27,
+   "2024": -491.27,
+   "2025": -705.37,
+   "2026": -2436.69
+  },
+  "exits": {
+   "stop": 6722,
+   "target": 2919,
+   "time": 315
+  },
+  "months": 51,
+  "months_positive": 6,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_38.2",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fibonacci_50.0|sl5|nofilter": {
+  "trades": 7730,
+  "win_rate": 0.4642949547218629,
+  "gross_usd": -2360.390000000002,
+  "net_usd": -4028.9900000000034,
+  "net_per_trade": -0.5212147477360936,
+  "t_stat": -9.482632589797465,
+  "max_drawdown_usd": 4099.67000000022,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -0.82,
+   "2023": -369.16,
+   "2024": -400.62,
+   "2025": -656.12,
+   "2026": -2602.27
+  },
+  "exits": {
+   "stop": 3797,
+   "target": 3352,
+   "time": 581
+  },
+  "months": 51,
+  "months_positive": 10,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fibonacci_50.0|sl2.5|nofilter": {
+  "trades": 9924,
+  "win_rate": 0.3066303909713825,
+  "gross_usd": -2401.2199999999993,
+  "net_usd": -4524.860000000001,
+  "net_per_trade": -0.4559512293430069,
+  "t_stat": -13.409608325427191,
+  "max_drawdown_usd": 4558.2000000003,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -57.54,
+   "2023": -461.54,
+   "2024": -508.28,
+   "2025": -802.44,
+   "2026": -2695.06
+  },
+  "exits": {
+   "stop": 6765,
+   "target": 2847,
+   "time": 312
+  },
+  "months": 51,
+  "months_positive": 4,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fibonacci_50.0|sl5|h1trend": {
+  "trades": 4874,
+  "win_rate": 0.46491588018054986,
+  "gross_usd": -1415.6100000000035,
+  "net_usd": -2467.0500000000043,
+  "net_per_trade": -0.5061653672548224,
+  "t_stat": -7.330183698367175,
+  "max_drawdown_usd": 2533.500000000092,
+  "years_positive": 1,
+  "years": 5,
+  "by_year": {
+   "2022": 7.01,
+   "2023": -235.71,
+   "2024": -223.51,
+   "2025": -394.24,
+   "2026": -1620.6
+  },
+  "exits": {
+   "stop": 2371,
+   "target": 2108,
+   "time": 395
+  },
+  "months": 51,
+  "months_positive": 13,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fibonacci_50.0|sl2.5|h1trend": {
+  "trades": 6131,
+  "win_rate": 0.30843255586364376,
+  "gross_usd": -1420.7300000000007,
+  "net_usd": -2731.9400000000014,
+  "net_per_trade": -0.44559451965421654,
+  "t_stat": -10.296316806426567,
+  "max_drawdown_usd": 2753.460000000165,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -52.67,
+   "2023": -291.61,
+   "2024": -279.58,
+   "2025": -449.14,
+   "2026": -1658.94
+  },
+  "exits": {
+   "stop": 4165,
+   "target": 1763,
+   "time": 203
+  },
+  "months": 51,
+  "months_positive": 4,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_50.0",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fibonacci_61.8|sl5|nofilter": {
+  "trades": 4698,
+  "win_rate": 0.4616858237547893,
+  "gross_usd": -1555.3199999999995,
+  "net_usd": -2569.8,
+  "net_per_trade": -0.5469987228607919,
+  "t_stat": -7.824981830035423,
+  "max_drawdown_usd": 2632.600000000109,
+  "years_positive": 1,
+  "years": 5,
+  "by_year": {
+   "2022": 6.09,
+   "2023": -233.54,
+   "2024": -324.23,
+   "2025": -598.17,
+   "2026": -1419.95
+  },
+  "exits": {
+   "stop": 2279,
+   "target": 1980,
+   "time": 439
+  },
+  "months": 51,
+  "months_positive": 9,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fibonacci_61.8|sl2.5|nofilter": {
+  "trades": 5789,
+  "win_rate": 0.30782518569701156,
+  "gross_usd": -1415.4099999999992,
+  "net_usd": -2656.6,
+  "net_per_trade": -0.4589048194852306,
+  "t_stat": -10.351903339580721,
+  "max_drawdown_usd": 2675.740000000152,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -39.45,
+   "2023": -286.02,
+   "2024": -393.15,
+   "2025": -532.52,
+   "2026": -1405.46
+  },
+  "exits": {
+   "stop": 3925,
+   "target": 1639,
+   "time": 225
+  },
+  "months": 51,
+  "months_positive": 6,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fibonacci_61.8|sl5|h1trend": {
+  "trades": 2811,
+  "win_rate": 0.4610458911419424,
+  "gross_usd": -975.1200000000044,
+  "net_usd": -1581.0300000000047,
+  "net_per_trade": -0.5624439701173977,
+  "t_stat": -6.230390628200238,
+  "max_drawdown_usd": 1652.980000000036,
+  "years_positive": 1,
+  "years": 5,
+  "by_year": {
+   "2022": 26.43,
+   "2023": -133.38,
+   "2024": -272.21,
+   "2025": -311.8,
+   "2026": -890.07
+  },
+  "exits": {
+   "stop": 1366,
+   "target": 1173,
+   "time": 272
+  },
+  "months": 51,
+  "months_positive": 14,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fibonacci_61.8|sl2.5|h1trend": {
+  "trades": 3390,
+  "win_rate": 0.30973451327433627,
+  "gross_usd": -806.8000000000029,
+  "net_usd": -1532.5000000000036,
+  "net_per_trade": -0.4520648967551633,
+  "t_stat": -7.814320032942815,
+  "max_drawdown_usd": 1575.7000000000512,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -5.55,
+   "2023": -169.1,
+   "2024": -245.96,
+   "2025": -296.42,
+   "2026": -815.47
+  },
+  "exits": {
+   "stop": 2292,
+   "target": 953,
+   "time": 145
+  },
+  "months": 51,
+  "months_positive": 7,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fibonacci_61.8",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|engulfing_with_trend|sl5|nofilter": {
+  "trades": 6037,
+  "win_rate": 0.4742421732648667,
+  "gross_usd": -1116.760000000001,
+  "net_usd": -2435.5300000000016,
+  "net_per_trade": -0.40343382474739137,
+  "t_stat": -6.6315374678550105,
+  "max_drawdown_usd": 2488.920000000142,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -64.83,
+   "2023": -343.63,
+   "2024": -242.62,
+   "2025": -224.87,
+   "2026": -1559.58
+  },
+  "exits": {
+   "stop": 2721,
+   "target": 2539,
+   "time": 777
+  },
+  "months": 51,
+  "months_positive": 12,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|engulfing_with_trend|sl2.5|nofilter": {
+  "trades": 6657,
+  "win_rate": 0.31801111611837163,
+  "gross_usd": -1304.8200000000008,
+  "net_usd": -2738.1900000000014,
+  "net_per_trade": -0.4113249211356469,
+  "t_stat": -9.984502252273225,
+  "max_drawdown_usd": 2771.1100000001625,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -117.58,
+   "2023": -325.92,
+   "2024": -454.45,
+   "2025": -353.07,
+   "2026": -1487.17
+  },
+  "exits": {
+   "stop": 4402,
+   "target": 1868,
+   "time": 387
+  },
+  "months": 51,
+  "months_positive": 7,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|engulfing_with_trend|sl5|h1trend": {
+  "trades": 4138,
+  "win_rate": 0.47559207346544224,
+  "gross_usd": -583.2300000000027,
+  "net_usd": -1491.2100000000037,
+  "net_per_trade": -0.3603697438376036,
+  "t_stat": -4.919765354427289,
+  "max_drawdown_usd": 1536.3100000000284,
+  "years_positive": 1,
+  "years": 5,
+  "by_year": {
+   "2022": -80.46,
+   "2023": -202.17,
+   "2024": -248.24,
+   "2025": 97.5,
+   "2026": -1057.84
+  },
+  "exits": {
+   "stop": 1826,
+   "target": 1749,
+   "time": 563
+  },
+  "months": 51,
+  "months_positive": 14,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|engulfing_with_trend|sl2.5|h1trend": {
+  "trades": 4474,
+  "win_rate": 0.3196244970943228,
+  "gross_usd": -772.4700000000007,
+  "net_usd": -1739.3100000000009,
+  "net_per_trade": -0.3887594993294593,
+  "t_stat": -7.708919231377675,
+  "max_drawdown_usd": 1765.4200000000978,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -106.94,
+   "2023": -209.4,
+   "2024": -339.09,
+   "2025": -98.41,
+   "2026": -985.47
+  },
+  "exits": {
+   "stop": 2944,
+   "target": 1272,
+   "time": 258
+  },
+  "months": 51,
+  "months_positive": 9,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "engulfing_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|pin_bar_with_trend|sl5|nofilter": {
+  "trades": 5228,
+  "win_rate": 0.4724560061208875,
+  "gross_usd": -918.6599999999964,
+  "net_usd": -2066.6399999999976,
+  "net_per_trade": -0.39530221882172867,
+  "t_stat": -6.079141061510403,
+  "max_drawdown_usd": 2115.7400000000794,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -49.66,
+   "2023": -407.17,
+   "2024": -209.95,
+   "2025": -503.4,
+   "2026": -896.46
+  },
+  "exits": {
+   "stop": 2333,
+   "target": 2173,
+   "time": 722
+  },
+  "months": 51,
+  "months_positive": 11,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|pin_bar_with_trend|sl2.5|nofilter": {
+  "trades": 5840,
+  "win_rate": 0.32602739726027397,
+  "gross_usd": -789.51,
+  "net_usd": -2055.8100000000004,
+  "net_per_trade": -0.35202226027397265,
+  "t_stat": -7.96901197458607,
+  "max_drawdown_usd": 2069.7800000001594,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -93.84,
+   "2023": -476.6,
+   "2024": -282.33,
+   "2025": -389.07,
+   "2026": -813.97
+  },
+  "exits": {
+   "stop": 3794,
+   "target": 1668,
+   "time": 378
+  },
+  "months": 51,
+  "months_positive": 7,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|pin_bar_with_trend|sl5|h1trend": {
+  "trades": 3786,
+  "win_rate": 0.46724775488642367,
+  "gross_usd": -735.4900000000016,
+  "net_usd": -1571.0500000000022,
+  "net_per_trade": -0.4149630216587433,
+  "t_stat": -5.431185093870969,
+  "max_drawdown_usd": 1595.3100000000584,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -76.15,
+   "2023": -349.87,
+   "2024": -182.83,
+   "2025": -400.9,
+   "2026": -561.3
+  },
+  "exits": {
+   "stop": 1690,
+   "target": 1576,
+   "time": 520
+  },
+  "months": 51,
+  "months_positive": 13,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|pin_bar_with_trend|sl2.5|h1trend": {
+  "trades": 4164,
+  "win_rate": 0.3225264169068204,
+  "gross_usd": -613.7499999999989,
+  "net_usd": -1519.6899999999996,
+  "net_per_trade": -0.3649591738712775,
+  "t_stat": -6.9858571960288085,
+  "max_drawdown_usd": 1529.2700000000941,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -90.96,
+   "2023": -382.7,
+   "2024": -198.86,
+   "2025": -367.59,
+   "2026": -479.58
+  },
+  "exits": {
+   "stop": 2708,
+   "target": 1188,
+   "time": 268
+  },
+  "months": 51,
+  "months_positive": 5,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "pin_bar_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|donchian_20_breakout|sl5|nofilter": {
+  "trades": 7074,
+  "win_rate": 0.46098388464800677,
+  "gross_usd": -2431.209999999998,
+  "net_usd": -3947.05,
+  "net_per_trade": -0.5579657902176987,
+  "t_stat": -9.830459306276584,
+  "max_drawdown_usd": 3962.0100000001758,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -82.55,
+   "2023": -396.88,
+   "2024": -378.09,
+   "2025": -578.35,
+   "2026": -2511.18
+  },
+  "exits": {
+   "stop": 3417,
+   "target": 2941,
+   "time": 716
+  },
+  "months": 51,
+  "months_positive": 9,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|donchian_20_breakout|sl2.5|nofilter": {
+  "trades": 7507,
+  "win_rate": 0.31224190755295056,
+  "gross_usd": -1670.5200000000007,
+  "net_usd": -3267.690000000002,
+  "net_per_trade": -0.4352857333155724,
+  "t_stat": -11.175587710837545,
+  "max_drawdown_usd": 3287.230000000154,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -74.6,
+   "2023": -258.67,
+   "2024": -412.22,
+   "2025": -632.44,
+   "2026": -1889.76
+  },
+  "exits": {
+   "stop": 5057,
+   "target": 2127,
+   "time": 323
+  },
+  "months": 51,
+  "months_positive": 6,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|donchian_20_breakout|sl5|h1trend": {
+  "trades": 4593,
+  "win_rate": 0.4691922490746789,
+  "gross_usd": -1291.0700000000022,
+  "net_usd": -2276.3000000000025,
+  "net_per_trade": -0.49560200304811725,
+  "t_stat": -7.000745004245495,
+  "max_drawdown_usd": 2336.630000000042,
+  "years_positive": 1,
+  "years": 5,
+  "by_year": {
+   "2022": 11.06,
+   "2023": -118.21,
+   "2024": -312.84,
+   "2025": -199.62,
+   "2026": -1656.69
+  },
+  "exits": {
+   "stop": 2212,
+   "target": 1960,
+   "time": 421
+  },
+  "months": 51,
+  "months_positive": 11,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|donchian_20_breakout|sl2.5|h1trend": {
+  "trades": 4850,
+  "win_rate": 0.31752577319587627,
+  "gross_usd": -867.9500000000005,
+  "net_usd": -1899.9500000000012,
+  "net_per_trade": -0.39174226804123735,
+  "t_stat": -8.024634107431455,
+  "max_drawdown_usd": 1954.8100000000436,
+  "years_positive": 1,
+  "years": 5,
+  "by_year": {
+   "2022": 6.58,
+   "2023": -94.72,
+   "2024": -266.62,
+   "2025": -305.57,
+   "2026": -1239.62
+  },
+  "exits": {
+   "stop": 3250,
+   "target": 1412,
+   "time": 188
+  },
+  "months": 51,
+  "months_positive": 14,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "donchian_20_breakout",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|sma_20_50_cross|sl5|nofilter": {
+  "trades": 1947,
+  "win_rate": 0.4745762711864407,
+  "gross_usd": -364.76000000000204,
+  "net_usd": -792.8300000000024,
+  "net_per_trade": -0.4072059578839252,
+  "t_stat": -3.9150964785383615,
+  "max_drawdown_usd": 862.7900000000091,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -36.51,
+   "2023": -96.4,
+   "2024": -165.0,
+   "2025": -122.03,
+   "2026": -372.89
+  },
+  "exits": {
+   "stop": 830,
+   "target": 751,
+   "time": 366
+  },
+  "months": 51,
+  "months_positive": 16,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|sma_20_50_cross|sl2.5|nofilter": {
+  "trades": 2004,
+  "win_rate": 0.32435129740518964,
+  "gross_usd": -388.1800000000014,
+  "net_usd": -821.6200000000017,
+  "net_per_trade": -0.4099900199600807,
+  "t_stat": -5.5474628692161465,
+  "max_drawdown_usd": 866.8100000000047,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -62.36,
+   "2023": -153.47,
+   "2024": -150.15,
+   "2025": -125.22,
+   "2026": -330.42
+  },
+  "exits": {
+   "stop": 1290,
+   "target": 533,
+   "time": 181
+  },
+  "months": 51,
+  "months_positive": 13,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|sma_20_50_cross|sl5|h1trend": {
+  "trades": 983,
+  "win_rate": 0.47304170905391657,
+  "gross_usd": -173.62000000000057,
+  "net_usd": -390.85000000000076,
+  "net_per_trade": -0.39760935910478207,
+  "t_stat": -2.7024109995762746,
+  "max_drawdown_usd": 429.51999999999776,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -33.98,
+   "2023": -30.22,
+   "2024": -139.52,
+   "2025": -34.4,
+   "2026": -152.73
+  },
+  "exits": {
+   "stop": 422,
+   "target": 388,
+   "time": 173
+  },
+  "months": 51,
+  "months_positive": 19,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|sma_20_50_cross|sl2.5|h1trend": {
+  "trades": 997,
+  "win_rate": 0.34503510531594783,
+  "gross_usd": -42.060000000000855,
+  "net_usd": -259.530000000001,
+  "net_per_trade": -0.2603109327983962,
+  "t_stat": -2.436376664868763,
+  "max_drawdown_usd": 295.4499999999982,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -31.36,
+   "2023": -63.19,
+   "2024": -1.16,
+   "2025": -9.19,
+   "2026": -154.63
+  },
+  "exits": {
+   "stop": 624,
+   "target": 286,
+   "time": 87
+  },
+  "months": 51,
+  "months_positive": 20,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "sma_20_50_cross",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|rsi_30_70_reversal|sl5|nofilter": {
+  "trades": 2347,
+  "win_rate": 0.463996591393268,
+  "gross_usd": -712.19,
+  "net_usd": -1223.6600000000003,
+  "net_per_trade": -0.5213719642096294,
+  "t_stat": -5.349916951219524,
+  "max_drawdown_usd": 1231.9900000000134,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -33.25,
+   "2023": -116.43,
+   "2024": -164.33,
+   "2025": -278.63,
+   "2026": -631.02
+  },
+  "exits": {
+   "stop": 1101,
+   "target": 954,
+   "time": 292
+  },
+  "months": 51,
+  "months_positive": 13,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|rsi_30_70_reversal|sl2.5|nofilter": {
+  "trades": 2555,
+  "win_rate": 0.31037181996086105,
+  "gross_usd": -663.4099999999985,
+  "net_usd": -1211.6599999999985,
+  "net_per_trade": -0.47423091976516574,
+  "t_stat": -7.213579287315455,
+  "max_drawdown_usd": 1216.9300000000208,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -21.32,
+   "2023": -143.43,
+   "2024": -263.43,
+   "2025": -281.8,
+   "2026": -501.68
+  },
+  "exits": {
+   "stop": 1706,
+   "target": 690,
+   "time": 159
+  },
+  "months": 51,
+  "months_positive": 10,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|rsi_30_70_reversal|sl5|h1trend": {
+  "trades": 340,
+  "win_rate": 0.47352941176470587,
+  "gross_usd": -93.47999999999865,
+  "net_usd": -166.07999999999876,
+  "net_per_trade": -0.4884705882352905,
+  "t_stat": -1.918404348371626,
+  "max_drawdown_usd": 209.53999999999982,
+  "years_positive": 3,
+  "years": 5,
+  "by_year": {
+   "2022": 16.61,
+   "2023": 2.2,
+   "2024": 0.04,
+   "2025": -55.02,
+   "2026": -129.91
+  },
+  "exits": {
+   "stop": 157,
+   "target": 136,
+   "time": 47
+  },
+  "months": 51,
+  "months_positive": 22,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|rsi_30_70_reversal|sl2.5|h1trend": {
+  "trades": 360,
+  "win_rate": 0.3416666666666667,
+  "gross_usd": -21.44999999999959,
+  "net_usd": -97.94999999999966,
+  "net_per_trade": -0.2720833333333324,
+  "t_stat": -1.5291129538507995,
+  "max_drawdown_usd": 136.03999999999962,
+  "years_positive": 2,
+  "years": 5,
+  "by_year": {
+   "2022": 14.0,
+   "2023": 13.91,
+   "2024": -8.52,
+   "2025": -42.22,
+   "2026": -75.12
+  },
+  "exits": {
+   "stop": 226,
+   "target": 104,
+   "time": 30
+  },
+  "months": 51,
+  "months_positive": 23,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "rsi_30_70_reversal",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|trend_pullback_sma|sl5|nofilter": {
+  "trades": 4231,
+  "win_rate": 0.4722287875206807,
+  "gross_usd": -946.759999999997,
+  "net_usd": -1869.1699999999973,
+  "net_per_trade": -0.44177972110612085,
+  "t_stat": -6.085128795949626,
+  "max_drawdown_usd": 1960.3200000000602,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -86.34,
+   "2023": -229.58,
+   "2024": -200.45,
+   "2025": -329.99,
+   "2026": -1022.81
+  },
+  "exits": {
+   "stop": 1933,
+   "target": 1759,
+   "time": 539
+  },
+  "months": 51,
+  "months_positive": 12,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|trend_pullback_sma|sl2.5|nofilter": {
+  "trades": 4826,
+  "win_rate": 0.3265644426025694,
+  "gross_usd": -601.3199999999999,
+  "net_usd": -1643.5800000000004,
+  "net_per_trade": -0.3405677579776213,
+  "t_stat": -6.97631041538893,
+  "max_drawdown_usd": 1694.1000000000413,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -79.29,
+   "2023": -284.96,
+   "2024": -122.61,
+   "2025": -323.9,
+   "2026": -832.82
+  },
+  "exits": {
+   "stop": 3143,
+   "target": 1404,
+   "time": 279
+  },
+  "months": 51,
+  "months_positive": 9,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|trend_pullback_sma|sl5|h1trend": {
+  "trades": 3743,
+  "win_rate": 0.4720812182741117,
+  "gross_usd": -759.9699999999973,
+  "net_usd": -1575.699999999998,
+  "net_per_trade": -0.42097248196633663,
+  "t_stat": -5.468892354085764,
+  "max_drawdown_usd": 1648.9500000000573,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -106.91,
+   "2023": -260.13,
+   "2024": -169.35,
+   "2025": -191.24,
+   "2026": -848.07
+  },
+  "exits": {
+   "stop": 1685,
+   "target": 1556,
+   "time": 502
+  },
+  "months": 51,
+  "months_positive": 11,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|trend_pullback_sma|sl2.5|h1trend": {
+  "trades": 4219,
+  "win_rate": 0.32590661294145534,
+  "gross_usd": -540.5499999999986,
+  "net_usd": -1452.6399999999992,
+  "net_per_trade": -0.3443090779805639,
+  "t_stat": -6.602779435948112,
+  "max_drawdown_usd": 1502.9700000000573,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -92.46,
+   "2023": -276.56,
+   "2024": -177.4,
+   "2025": -211.6,
+   "2026": -694.62
+  },
+  "exits": {
+   "stop": 2743,
+   "target": 1223,
+   "time": 253
+  },
+  "months": 51,
+  "months_positive": 11,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "trend_pullback_sma",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fvg_retest_with_trend|sl5|nofilter": {
+  "trades": 3099,
+  "win_rate": 0.47725072604065827,
+  "gross_usd": -472.25000000000136,
+  "net_usd": -1139.840000000002,
+  "net_per_trade": -0.36780897063568957,
+  "t_stat": -4.346528276900437,
+  "max_drawdown_usd": 1179.9700000000234,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -24.44,
+   "2023": -218.89,
+   "2024": -158.1,
+   "2025": -206.79,
+   "2026": -531.62
+  },
+  "exits": {
+   "stop": 1391,
+   "target": 1291,
+   "time": 417
+  },
+  "months": 51,
+  "months_positive": 14,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fvg_retest_with_trend|sl2.5|nofilter": {
+  "trades": 3186,
+  "win_rate": 0.31763967357187695,
+  "gross_usd": -646.3799999999992,
+  "net_usd": -1327.7399999999998,
+  "net_per_trade": -0.4167419962335216,
+  "t_stat": -7.015019832336619,
+  "max_drawdown_usd": 1334.610000000051,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -27.78,
+   "2023": -277.69,
+   "2024": -306.69,
+   "2025": -255.16,
+   "2026": -460.42
+  },
+  "exits": {
+   "stop": 2108,
+   "target": 881,
+   "time": 197
+  },
+  "months": 51,
+  "months_positive": 8,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fvg_retest_with_trend|sl5|h1trend": {
+  "trades": 2136,
+  "win_rate": 0.476123595505618,
+  "gross_usd": -365.62000000000216,
+  "net_usd": -826.4800000000025,
+  "net_per_trade": -0.386928838951312,
+  "t_stat": -3.787617003500086,
+  "max_drawdown_usd": 867.1400000000116,
+  "years_positive": 1,
+  "years": 5,
+  "by_year": {
+   "2022": 16.92,
+   "2023": -198.61,
+   "2024": -59.61,
+   "2025": -150.06,
+   "2026": -435.12
+  },
+  "exits": {
+   "stop": 967,
+   "target": 891,
+   "time": 278
+  },
+  "months": 51,
+  "months_positive": 18,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fvg_retest_with_trend|sl2.5|h1trend": {
+  "trades": 2164,
+  "win_rate": 0.3188539741219963,
+  "gross_usd": -407.4499999999998,
+  "net_usd": -871.19,
+  "net_per_trade": -0.40258317929759707,
+  "t_stat": -5.575746505476828,
+  "max_drawdown_usd": 917.0600000000056,
+  "years_positive": 1,
+  "years": 5,
+  "by_year": {
+   "2022": 30.74,
+   "2023": -154.18,
+   "2024": -163.67,
+   "2025": -232.66,
+   "2026": -351.42
+  },
+  "exits": {
+   "stop": 1427,
+   "target": 602,
+   "time": 135
+  },
+  "months": 51,
+  "months_positive": 10,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_retest_with_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fvg_retest_any_trend|sl5|nofilter": {
+  "trades": 3811,
+  "win_rate": 0.4794017318289163,
+  "gross_usd": -497.2100000000021,
+  "net_usd": -1320.9200000000028,
+  "net_per_trade": -0.3466071897139866,
+  "t_stat": -4.535441471235817,
+  "max_drawdown_usd": 1339.81000000002,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -29.05,
+   "2023": -202.77,
+   "2024": -210.39,
+   "2025": -162.68,
+   "2026": -716.03
+  },
+  "exits": {
+   "stop": 1709,
+   "target": 1600,
+   "time": 502
+  },
+  "months": 51,
+  "months_positive": 14,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fvg_retest_any_trend|sl2.5|nofilter": {
+  "trades": 3972,
+  "win_rate": 0.32678751258811684,
+  "gross_usd": -546.789999999999,
+  "net_usd": -1398.0099999999998,
+  "net_per_trade": -0.3519662638469284,
+  "t_stat": -6.563967596616657,
+  "max_drawdown_usd": 1411.480000000065,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -16.81,
+   "2023": -267.37,
+   "2024": -311.57,
+   "2025": -217.4,
+   "2026": -584.86
+  },
+  "exits": {
+   "stop": 2593,
+   "target": 1131,
+   "time": 248
+  },
+  "months": 51,
+  "months_positive": 11,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fvg_retest_any_trend|sl5|h1trend": {
+  "trades": 2322,
+  "win_rate": 0.47674418604651164,
+  "gross_usd": -380.31000000000176,
+  "net_usd": -882.3300000000021,
+  "net_per_trade": -0.3799870801033601,
+  "t_stat": -3.881797932615703,
+  "max_drawdown_usd": 938.7000000000003,
+  "years_positive": 1,
+  "years": 5,
+  "by_year": {
+   "2022": 21.29,
+   "2023": -221.15,
+   "2024": -99.2,
+   "2025": -143.82,
+   "2026": -439.45
+  },
+  "exits": {
+   "stop": 1046,
+   "target": 966,
+   "time": 310
+  },
+  "months": 51,
+  "months_positive": 19,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fvg_retest_any_trend|sl2.5|h1trend": {
+  "trades": 2359,
+  "win_rate": 0.32047477744807124,
+  "gross_usd": -419.91999999999916,
+  "net_usd": -926.1099999999992,
+  "net_per_trade": -0.3925858414582447,
+  "t_stat": -5.667502142668739,
+  "max_drawdown_usd": 974.4000000000068,
+  "years_positive": 1,
+  "years": 5,
+  "by_year": {
+   "2022": 33.16,
+   "2023": -185.48,
+   "2024": -191.34,
+   "2025": -219.5,
+   "2026": -362.95
+  },
+  "exits": {
+   "stop": 1554,
+   "target": 659,
+   "time": 146
+  },
+  "months": 51,
+  "months_positive": 10,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_retest_any_trend",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fvg_momentum|sl5|nofilter": {
+  "trades": 5839,
+  "win_rate": 0.4646343551978078,
+  "gross_usd": -1756.2200000000018,
+  "net_usd": -3010.6100000000024,
+  "net_per_trade": -0.515603699263573,
+  "t_stat": -8.285986705658152,
+  "max_drawdown_usd": 3027.2500000001323,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -36.06,
+   "2023": -385.83,
+   "2024": -299.26,
+   "2025": -817.54,
+   "2026": -1471.92
+  },
+  "exits": {
+   "stop": 2768,
+   "target": 2422,
+   "time": 649
+  },
+  "months": 51,
+  "months_positive": 12,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_momentum",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fvg_momentum|sl2.5|nofilter": {
+  "trades": 6291,
+  "win_rate": 0.3144174217135591,
+  "gross_usd": -1434.8899999999994,
+  "net_usd": -2777.000000000001,
+  "net_per_trade": -0.4414242568749008,
+  "t_stat": -10.412769474507769,
+  "max_drawdown_usd": 2806.2200000001462,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -65.26,
+   "2023": -443.53,
+   "2024": -334.82,
+   "2025": -774.96,
+   "2026": -1158.43
+  },
+  "exits": {
+   "stop": 4228,
+   "target": 1758,
+   "time": 305
+  },
+  "months": 51,
+  "months_positive": 6,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_momentum",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": false
+ },
+ "M15|fvg_momentum|sl5|h1trend": {
+  "trades": 3253,
+  "win_rate": 0.45803873347679064,
+  "gross_usd": -1150.4900000000002,
+  "net_usd": -1847.4200000000008,
+  "net_per_trade": -0.5679126959729482,
+  "t_stat": -6.833861188240081,
+  "max_drawdown_usd": 1885.0900000000518,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -9.26,
+   "2023": -218.51,
+   "2024": -276.4,
+   "2025": -470.39,
+   "2026": -872.86
+  },
+  "exits": {
+   "stop": 1548,
+   "target": 1327,
+   "time": 378
+  },
+  "months": 51,
+  "months_positive": 13,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_momentum",
+  "stop_usd": 5.0,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ },
+ "M15|fvg_momentum|sl2.5|h1trend": {
+  "trades": 3381,
+  "win_rate": 0.3138124815143449,
+  "gross_usd": -750.1899999999985,
+  "net_usd": -1468.2999999999988,
+  "net_per_trade": -0.4342797988760718,
+  "t_stat": -7.4981803085995935,
+  "max_drawdown_usd": 1500.6800000000267,
+  "years_positive": 0,
+  "years": 5,
+  "by_year": {
+   "2022": -21.6,
+   "2023": -246.91,
+   "2024": -204.61,
+   "2025": -337.47,
+   "2026": -657.71
+  },
+  "exits": {
+   "stop": 2270,
+   "target": 952,
+   "time": 159
+  },
+  "months": 51,
+  "months_positive": 9,
+  "passes": false,
+  "frame": "M15",
+  "strategy": "fvg_momentum",
+  "stop_usd": 2.5,
+  "target_usd": 5.0,
+  "h1_trend_filter": true
+ }
+}

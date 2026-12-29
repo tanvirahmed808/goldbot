@@ -1,0 +1,748 @@
+
+====================================================================================================
+DATA
+====================================================================================================
+Dataset: 47786 rows, 2018-07-09 01:00:00 to 2026-12-24 08:00:00, 27 features
+Calendar: data/calendar_usd_v2.csv, 33352 rows, corrected to the candle clock (+1 hour on 19377 rows in European summer time)
+Costs (0.01 lot): spread 0.15 USD per trade (x3 in server hours 23, 0, 1), slippage 0.06 USD, swap long -0.126 / short -0.046 USD per night, commission 0.
+
+====================================================================================================
+LOOK-AHEAD CHECK ON THE REAL DATA
+====================================================================================================
+            cut_off  closed_candles_compared  largest_difference
+2019-06-05 16:00:00                     5540                 0.0
+2021-03-10 17:00:00                    15914                 0.0
+2022-11-10 16:00:00                    25834                 0.0
+2024-08-02 16:00:00                    36037                 0.0
+2026-07-15 10:00:00                    47443                 0.0
+OK: no closed row changes when later calendar rows and later candles are removed.
+
+Saved: D:\Projects\gold-bot\data\dataset_news.csv (47786 rows, 34 features)
+
+====================================================================================================
+COVERAGE
+====================================================================================================
+Calendar rows: 33352; HIGH or MODERATE: 16599; of those before the last candle close: 16567
+Releases (HIGH or MODERATE, actual AND forecast present): 10146 (61.1% of the HIGH/MODERATE rows), 82 different events
+             rows  with_actual  with_actual_and_forecast  share_usable
+importance                                                            
+MODERATE    11906        10053                      6181        0.5192
+HIGH         4693         4440                      3965        0.8449
+
+Releases:
+  releases: 10146
+  releases_after_last_candle: 0
+  with_z: 9502
+  z_clipped_at_5: 122
+  with_reaction_candle: 9548
+  with_z_and_reaction: 9357
+  with_learned_sign: 8459
+  used_by_signed_features: 7919
+  no z because fewer than 8 earlier releases: 644; no z because the earlier surprises have no spread: 0
+
+HIGH-importance rows before the last candle close: 4685 in 2782 different hours; 2611 of those hours have a candle (5.22% of all 50000 candles)
+
+Per year (HIGH/MODERATE rows before the last candle, releases, releases with z, with a learned sign):
+      high_moderate_rows  releases  with_z  with_sign  share_with_forecast
+year                                                                      
+2018                1854      1119     521         64                0.604
+2019                1976      1138    1102        605                0.576
+2020                1867      1184    1174       1110                0.634
+2021                1855      1180    1180       1163                0.636
+2022                1816      1176    1176       1168                0.648
+2023                1850      1166    1166       1166                0.630
+2024                1818      1093    1093       1093                0.601
+2025                1728      1017    1017       1017                0.589
+2026                1803      1073    1073       1073                0.595
+
+Dataset rows with a non-zero news feature (all 47786 rows; 33751 out-of-sample rows):
+                   nonzero_all_rows  share_all_rows  nonzero_test_rows  share_test_rows
+feature                                                                                
+news_abs_z_4h                  8955          0.1874               6294           0.1865
+news_abs_z_24h                33054          0.6917              23234           0.6884
+news_signed_4h                 8238          0.1724               6285           0.1862
+news_signed_24h               30836          0.6453              23211           0.6877
+news_reaction_4h               8186          0.1713               5698           0.1688
+news_reaction_24h             34560          0.7232              24045           0.7124
+news_count_24h                33467          0.7004              23358           0.6921
+any of the seven              38975          0.8156              27222           0.8066
+
+News features in the dataset, summary:
+       news_abs_z_4h  news_abs_z_24h  news_signed_4h  news_signed_24h  news_reaction_4h  news_reaction_24h  news_count_24h
+count    47786.00000     47786.00000     47786.00000      47786.00000       47786.00000        47786.00000     47786.00000
+mean         0.50613         2.27819         0.01880          0.07472          -0.00000            0.00001         3.45616
+std          1.75836         3.29248         1.04225          2.18430           0.00175            0.00426         3.45608
+min          0.00000         0.00000       -26.42956        -34.30530          -0.02677           -0.03605         0.00000
+25%          0.00000         0.00000         0.00000         -0.40848           0.00000           -0.00133         0.00000
+50%          0.00000         1.22353         0.00000          0.00000           0.00000            0.00000         3.00000
+75%          0.00000         3.33883         0.00000          0.38764           0.00000            0.00149         6.00000
+max         37.07904        40.00000        22.51444         24.88334           0.03503            0.03503        22.00000
+
+====================================================================================================
+WALK-FORWARD RUNS (same folds, purge and model settings as Experiment 3)
+====================================================================================================
+
+Running the walk-forward for base27 (27 features) ...
+
+Running the walk-forward for news34 (34 features) ...
+
+Running the walk-forward for cal31 (31 features) ...
+
+Running the walk-forward for calnews38 (38 features) ...
+
+Backtests (same rules and costs as Experiment 3) ...
+
+====================================================================================================
+REPRODUCTION OF EXPERIMENT 3 (REPORT_PART4.md)
+====================================================================================================
+
+base27: compared with data/oos_predictions.csv (33751 saved rows, 33751 new rows, same times: True)
+  logistic: largest difference in the probability of 'up' = 0; rows with a different up/down prediction = 0
+  gradient_boosting: largest difference in the probability of 'up' = 0; rows with a different up/down prediction = 0
+            model            number  REPORT_PART4   this_run  difference  match
+         logistic          accuracy        0.5131     0.5131    -0.00005   True
+         logistic balanced_accuracy        0.5087     0.5087    -0.00002   True
+         logistic               auc        0.5067     0.5067     0.00002   True
+         logistic     bps_per_trade        0.3158     0.3158    -0.00002   True
+         logistic         folds_won        7.0000     7.0000     0.00000   True
+         logistic   recent_accuracy        0.5107     0.5107    -0.00001   True
+         logistic  recent_folds_won        1.0000     1.0000     0.00000   True
+         logistic            trades     8542.0000  8542.0000     0.00000   True
+         logistic         gross_usd     1404.5400  1404.5400    -0.00000   True
+         logistic           net_usd     -835.1280  -835.1280    -0.00000   True
+gradient_boosting          accuracy        0.5053     0.5053     0.00005   True
+gradient_boosting balanced_accuracy        0.5019     0.5019    -0.00001   True
+gradient_boosting               auc        0.5062     0.5062     0.00005   True
+gradient_boosting     bps_per_trade       -0.3211    -0.3211     0.00000   True
+gradient_boosting         folds_won        5.0000     5.0000     0.00000   True
+gradient_boosting   recent_accuracy        0.5145     0.5145    -0.00005   True
+gradient_boosting  recent_folds_won        1.0000     1.0000     0.00000   True
+gradient_boosting            trades     8542.0000  8542.0000     0.00000   True
+gradient_boosting         gross_usd      -71.4200   -71.4200    -0.00000   True
+gradient_boosting           net_usd    -2305.4080 -2305.4080    -0.00000   True
+  majority baseline: 0.5111 (reported 0.5111), from 2024-01: 0.5272 (reported 0.5272)
+  ALL REPORTED NUMBERS REPRODUCED: True
+
+cal31: compared with data/oos_predictions_cal.csv (33751 saved rows, 33751 new rows, same times: True)
+  logistic: largest difference in the probability of 'up' = 0; rows with a different up/down prediction = 0
+  gradient_boosting: largest difference in the probability of 'up' = 0; rows with a different up/down prediction = 0
+            model            number  REPORT_PART4   this_run  difference  match
+         logistic          accuracy        0.5137     0.5137     0.00000   True
+         logistic balanced_accuracy        0.5096     0.5096    -0.00002   True
+         logistic               auc        0.5079     0.5079     0.00001   True
+         logistic     bps_per_trade        0.5014     0.5014    -0.00004   True
+         logistic         folds_won        7.0000     7.0000     0.00000   True
+         logistic   recent_accuracy        0.5145     0.5145    -0.00005   True
+         logistic  recent_folds_won        1.0000     1.0000     0.00000   True
+         logistic            trades     8542.0000  8542.0000     0.00000   True
+         logistic         gross_usd     1640.0400  1640.0400    -0.00000   True
+         logistic           net_usd     -600.6680  -600.6680    -0.00000   True
+gradient_boosting          accuracy        0.5083     0.5083    -0.00005   True
+gradient_boosting balanced_accuracy        0.5048     0.5048    -0.00002   True
+gradient_boosting               auc        0.5088     0.5088     0.00001   True
+gradient_boosting     bps_per_trade       -0.0550    -0.0550     0.00004   True
+gradient_boosting         folds_won        5.0000     5.0000     0.00000   True
+gradient_boosting   recent_accuracy        0.5188     0.5188     0.00001   True
+gradient_boosting  recent_folds_won        1.0000     1.0000     0.00000   True
+gradient_boosting            trades     8542.0000  8542.0000     0.00000   True
+gradient_boosting         gross_usd     -401.5200  -401.5200     0.00000   True
+gradient_boosting           net_usd    -2637.6680 -2637.6680     0.00000   True
+  majority baseline: 0.5111 (reported 0.5111), from 2024-01: 0.5272 (reported 0.5272)
+  ALL REPORTED NUMBERS REPRODUCED: True
+
+====================================================================================================
+FULL WALK-FORWARD REPORT: base27 (27 features)
+====================================================================================================
+Folds:
+ fold test_start  n_test
+    1 2021-01-01    2795
+    2 2021-07-01    2873
+    3 2022-01-01    2820
+    4 2022-07-01    2861
+    5 2023-01-01    2816
+    6 2023-07-01    2842
+    7 2024-01-01    2816
+    8 2024-07-01    2878
+    9 2025-01-01    2791
+   10 2025-07-01    2864
+   11 2026-01-01    2723
+   12 2026-07-01    2672
+
+Per fold: accuracy
+model  logistic  gradient_boosting  majority  momentum  mean_reversion
+fold                                                                  
+1        0.5063             0.4984    0.4962    0.4941          0.5059
+2        0.5280             0.5096    0.5078    0.4936          0.5064
+3        0.5007             0.4773    0.4823    0.4926          0.5074
+4        0.5152             0.5009    0.4869    0.4900          0.5100
+5        0.5114             0.4844    0.4982    0.4943          0.5057
+6        0.5303             0.5074    0.5004    0.4968          0.5032
+7        0.5231             0.5210    0.5334    0.5078          0.4922
+8        0.5285             0.5368    0.5573    0.5003          0.4997
+9        0.4944             0.5081    0.5518    0.5088          0.4912
+10       0.5192             0.5189    0.5461    0.4997          0.5003
+11       0.5035             0.4998    0.5079    0.4917          0.5083
+12       0.4936             0.5004    0.4618    0.4918          0.5082
+
+Per fold: balanced_accuracy
+model  logistic  gradient_boosting  majority  momentum  mean_reversion
+fold                                                                  
+1        0.5082             0.4998       0.5    0.4941          0.5059
+2        0.5238             0.5061       0.5    0.4934          0.5066
+3        0.5071             0.4826       0.5    0.4920          0.5080
+4        0.5214             0.5063       0.5    0.4897          0.5103
+5        0.5120             0.4849       0.5    0.4943          0.5057
+6        0.5301             0.5073       0.5    0.4968          0.5032
+7        0.5176             0.5115       0.5    0.5057          0.4943
+8        0.5148             0.5276       0.5    0.4938          0.5062
+9        0.4802             0.4936       0.5    0.5030          0.4970
+10       0.5020             0.4988       0.5    0.4952          0.5048
+11       0.4999             0.4983       0.5    0.4917          0.5083
+12       0.5143             0.5116       0.5    0.4889          0.5111
+
+Per fold: auc
+model  logistic  gradient_boosting  majority  momentum  mean_reversion
+fold                                                                  
+1        0.5122             0.5219       0.5    0.4848          0.5152
+2        0.5277             0.5062       0.5    0.4980          0.5020
+3        0.4916             0.4883       0.5    0.5022          0.4978
+4        0.5130             0.5208       0.5    0.5042          0.4958
+5        0.5070             0.4962       0.5    0.4830          0.5170
+6        0.5319             0.5093       0.5    0.4915          0.5085
+7        0.5229             0.5111       0.5    0.5161          0.4839
+8        0.5116             0.5308       0.5    0.4875          0.5125
+9        0.4786             0.5123       0.5    0.5007          0.4993
+10       0.5205             0.5042       0.5    0.4909          0.5091
+11       0.5030             0.5090       0.5    0.4992          0.5008
+12       0.5140             0.5126       0.5    0.4930          0.5070
+
+Per fold: train_accuracy
+model  logistic  gradient_boosting  majority  momentum  mean_reversion
+fold                                                                  
+1        0.5389             0.6362    0.5231    0.4869          0.5131
+2        0.5291             0.6006    0.5187    0.4882          0.5118
+3        0.5326             0.6228    0.5170    0.4888          0.5112
+4        0.5272             0.6146    0.5128    0.4893          0.5107
+5        0.5261             0.6076    0.5098    0.4895          0.5105
+6        0.5245             0.5874    0.5086    0.4899          0.5101
+7        0.5268             0.5564    0.5079    0.4906          0.5094
+8        0.5274             0.5933    0.5101    0.4919          0.5081
+9        0.5302             0.5909    0.5137    0.4926          0.5074
+10       0.5272             0.5867    0.5164    0.4937          0.5063
+11       0.5267             0.5873    0.5185    0.4942          0.5058
+12       0.5260             0.5877    0.5178    0.4940          0.5060
+
+Per fold: bps_per_trade
+model  logistic  gradient_boosting  majority  momentum  mean_reversion
+fold                                                                  
+1         -0.47              -1.38     -1.48      0.48           -0.48
+2          1.51               0.18      0.66     -0.01            0.01
+3         -0.01              -1.41     -0.66     -0.90            0.90
+4          1.33              -0.02      0.08      0.19           -0.19
+5         -0.46              -0.83      0.71      0.78           -0.78
+6          1.44               0.74      0.81     -0.22            0.22
+7          1.31               0.22      1.56      0.48           -0.48
+8          1.02               2.10      1.59      0.08           -0.08
+9         -1.09              -0.57      3.15      1.53           -1.53
+10         0.86               1.13      3.30      1.03           -1.03
+11        -2.15              -3.07     -0.92     -0.55            0.55
+12         0.32              -1.19     -2.07     -0.04            0.04
+
+Per fold: accuracy on the 20% most confident predictions
+model  logistic  gradient_boosting
+fold                              
+1        0.5027             0.5510
+2        0.5322             0.5183
+3        0.4752             0.4982
+4        0.4983             0.5192
+5        0.5009             0.5187
+6        0.5440             0.5194
+7        0.5400             0.5115
+8        0.5295             0.5590
+9        0.5179             0.5412
+10       0.5497             0.5079
+11       0.5174             0.4899
+12       0.4775             0.4869
+
+Overall (all test blocks pooled):
+                   n_test  accuracy  balanced_accuracy     auc  mean_train_accuracy  bps_per_trade  top20_accuracy
+model                                                                                                             
+logistic            33751    0.5131             0.5087  0.5067               0.5286         0.3158          0.5157
+gradient_boosting   33751    0.5053             0.5019  0.5062               0.5976        -0.3211          0.5187
+majority            33751    0.5111             0.5000  0.5000               0.5145         0.5809             NaN
+momentum            33751    0.4968             0.4965  0.4978               0.4908         0.2414             NaN
+mean_reversion      33751    0.5032             0.5035  0.5022               0.5092        -0.2414             NaN
+
+Folds where the model beats a baseline (accuracy), out of 12
+  logistic beats majority: 7
+  logistic beats momentum: 11
+  logistic beats mean_reversion: 9
+  gradient_boosting beats majority: 5
+  gradient_boosting beats momentum: 9
+  gradient_boosting beats mean_reversion: 6
+
+====================================================================================================
+FULL WALK-FORWARD REPORT: news34 (27 + 7 news features)
+====================================================================================================
+Folds:
+ fold test_start  n_test
+    1 2021-01-01    2795
+    2 2021-07-01    2873
+    3 2022-01-01    2820
+    4 2022-07-01    2861
+    5 2023-01-01    2816
+    6 2023-07-01    2842
+    7 2024-01-01    2816
+    8 2024-07-01    2878
+    9 2025-01-01    2791
+   10 2025-07-01    2864
+   11 2026-01-01    2723
+   12 2026-07-01    2672
+
+Per fold: accuracy
+model  logistic  gradient_boosting  majority  momentum  mean_reversion
+fold                                                                  
+1        0.5116             0.5070    0.4962    0.4941          0.5059
+2        0.5134             0.5089    0.5078    0.4936          0.5064
+3        0.4979             0.4926    0.4823    0.4926          0.5074
+4        0.5117             0.5103    0.4869    0.4900          0.5100
+5        0.5213             0.4862    0.4982    0.4943          0.5057
+6        0.5303             0.5067    0.5004    0.4968          0.5032
+7        0.5213             0.5188    0.5334    0.5078          0.4922
+8        0.5049             0.5184    0.5573    0.5003          0.4997
+9        0.4891             0.5342    0.5518    0.5088          0.4912
+10       0.5164             0.5286    0.5461    0.4997          0.5003
+11       0.5116             0.5068    0.5079    0.4917          0.5083
+12       0.4873             0.4921    0.4618    0.4918          0.5082
+
+Per fold: balanced_accuracy
+model  logistic  gradient_boosting  majority  momentum  mean_reversion
+fold                                                                  
+1        0.5132             0.5082       0.5    0.4941          0.5059
+2        0.5102             0.5071       0.5    0.4934          0.5066
+3        0.5028             0.4972       0.5    0.4920          0.5080
+4        0.5167             0.5147       0.5    0.4897          0.5103
+5        0.5218             0.4866       0.5    0.4943          0.5057
+6        0.5301             0.5066       0.5    0.4968          0.5032
+7        0.5194             0.5177       0.5    0.5057          0.4943
+8        0.4965             0.5123       0.5    0.4938          0.5062
+9        0.4773             0.5221       0.5    0.5030          0.4970
+10       0.5038             0.5107       0.5    0.4952          0.5048
+11       0.5082             0.5056       0.5    0.4917          0.5083
+12       0.5063             0.5057       0.5    0.4889          0.5111
+
+Per fold: auc
+model  logistic  gradient_boosting  majority  momentum  mean_reversion
+fold                                                                  
+1        0.5210             0.5297       0.5    0.4848          0.5152
+2        0.5083             0.5036       0.5    0.4980          0.5020
+3        0.4894             0.4883       0.5    0.5022          0.4978
+4        0.5047             0.5131       0.5    0.5042          0.4958
+5        0.5194             0.4962       0.5    0.4830          0.5170
+6        0.5357             0.5106       0.5    0.4915          0.5085
+7        0.5264             0.5136       0.5    0.5161          0.4839
+8        0.4962             0.5220       0.5    0.4875          0.5125
+9        0.4771             0.5286       0.5    0.5007          0.4993
+10       0.5101             0.5097       0.5    0.4909          0.5091
+11       0.5014             0.5010       0.5    0.4992          0.5008
+12       0.5085             0.5158       0.5    0.4930          0.5070
+
+Per fold: train_accuracy
+model  logistic  gradient_boosting  majority  momentum  mean_reversion
+fold                                                                  
+1        0.5404             0.6472    0.5231    0.4869          0.5131
+2        0.5302             0.6417    0.5187    0.4882          0.5118
+3        0.5301             0.6274    0.5170    0.4888          0.5112
+4        0.5266             0.6244    0.5128    0.4893          0.5107
+5        0.5268             0.6229    0.5098    0.4895          0.5105
+6        0.5287             0.6137    0.5086    0.4899          0.5101
+7        0.5326             0.5895    0.5079    0.4906          0.5094
+8        0.5318             0.6018    0.5101    0.4919          0.5081
+9        0.5319             0.6006    0.5137    0.4926          0.5074
+10       0.5282             0.5936    0.5164    0.4937          0.5063
+11       0.5284             0.5958    0.5185    0.4942          0.5058
+12       0.5252             0.5921    0.5178    0.4940          0.5060
+
+Per fold: bps_per_trade
+model  logistic  gradient_boosting  majority  momentum  mean_reversion
+fold                                                                  
+1         -0.34              -0.01     -1.48      0.48           -0.48
+2          0.70              -0.50      0.66     -0.01            0.01
+3          0.10              -0.67     -0.66     -0.90            0.90
+4          0.96               0.15      0.08      0.19           -0.19
+5          0.59              -1.20      0.71      0.78           -0.78
+6          1.68              -0.34      0.81     -0.22            0.22
+7          0.97               0.25      1.56      0.48           -0.48
+8         -0.29               0.93      1.59      0.08           -0.08
+9         -1.15               1.28      3.15      1.53           -1.53
+10         0.63               0.03      3.30      1.03           -1.03
+11         0.50              -0.97     -0.92     -0.55            0.55
+12        -1.24              -2.03     -2.07     -0.04            0.04
+
+Per fold: accuracy on the 20% most confident predictions
+model  logistic  gradient_boosting
+fold                              
+1        0.5295             0.5617
+2        0.5357             0.5148
+3        0.4858             0.4982
+4        0.4738             0.4773
+5        0.4938             0.5204
+6        0.5511             0.5317
+7        0.5329             0.5098
+8        0.5260             0.5885
+9        0.5054             0.5287
+10       0.5428             0.5113
+11       0.4972             0.4972
+12       0.4738             0.4963
+
+Overall (all test blocks pooled):
+                   n_test  accuracy  balanced_accuracy     auc  mean_train_accuracy  bps_per_trade  top20_accuracy
+model                                                                                                             
+logistic            33751    0.5099             0.5064  0.5038               0.5301         0.2688          0.5126
+gradient_boosting   33751    0.5093             0.5067  0.5077               0.6126        -0.2470          0.5199
+majority            33751    0.5111             0.5000  0.5000               0.5145         0.5809             NaN
+momentum            33751    0.4968             0.4965  0.4978               0.4908         0.2414             NaN
+mean_reversion      33751    0.5032             0.5035  0.5022               0.5092        -0.2414             NaN
+
+Folds where the model beats a baseline (accuracy), out of 12
+  logistic beats majority: 8
+  logistic beats momentum: 10
+  logistic beats mean_reversion: 9
+  gradient_boosting beats majority: 6
+  gradient_boosting beats momentum: 10
+  gradient_boosting beats mean_reversion: 8
+
+Sanity check: gradient boosting trained on shuffled labels (seed 42)
+ fold test_start  accuracy  share_predicted_up
+    1 2021-01-01    0.4980              0.9889
+    2 2021-07-01    0.5002              0.9631
+    3 2022-01-01    0.4887              0.9773
+    4 2022-07-01    0.4872              0.9409
+    5 2023-01-01    0.4954              0.9226
+    6 2023-07-01    0.5014              0.9356
+    7 2024-01-01    0.5302              0.8832
+    8 2024-07-01    0.5556              0.9781
+    9 2025-01-01    0.5485              0.9760
+   10 2025-07-01    0.5461              0.9777
+   11 2026-01-01    0.5068              0.9916
+   12 2026-07-01    0.4644              0.9936
+Overall shuffled-label accuracy: 0.5105
+Overall share of y == 1 in the test blocks: 0.5111
+
+Permutation importance, gradient boosting, last fold (test from 2026-07-01), top 10:
+                 mean_accuracy_drop     std
+lower_wick                   0.0055  0.0023
+ret_72                       0.0052  0.0031
+ret_24                       0.0049  0.0019
+news_abs_z_24h               0.0031  0.0034
+news_count_24h               0.0031  0.0029
+hour                         0.0030  0.0015
+atr_14                       0.0025  0.0031
+news_signed_24h              0.0019  0.0023
+dist_low_120                 0.0013  0.0056
+news_signed_4h               0.0012  0.0025
+
+====================================================================================================
+PRIMARY COMPARISON: base27 vs news34
+====================================================================================================
+old = base27 (27 features), new = news34 (34 features)
+
+All 12 folds pooled (bps per trade is before costs):
+                            accuracy  balanced_accuracy     auc  bps_per_trade folds_won_vs_majority
+model             features                                                                          
+gradient_boosting old         0.5053             0.5019  0.5062        -0.3211               5 of 12
+                  new         0.5093             0.5067  0.5077        -0.2470               6 of 12
+logistic          old         0.5131             0.5087  0.5067         0.3158               7 of 12
+                  new         0.5099             0.5064  0.5038         0.2688               8 of 12
+majority          old         0.5111             0.5000  0.5000         0.5809                     -
+                  new         0.5111             0.5000  0.5000         0.5809                     -
+
+The 6 folds from 2024-01 onwards:
+                            accuracy  balanced_accuracy     auc  bps_per_trade folds_won_vs_majority
+model             features                                                                          
+gradient_boosting old         0.5145             0.5070  0.5111        -0.1931                1 of 6
+                  new         0.5168             0.5110  0.5118        -0.0625                1 of 6
+logistic          old         0.5107             0.5015  0.5031         0.0620                1 of 6
+                  new         0.5053             0.4980  0.4976        -0.0870                2 of 6
+majority          old         0.5272             0.5000  0.5000         1.1447                     -
+                  new         0.5272             0.5000  0.5000         1.1447                     -
+
+Accuracy per fold, old vs new:
+      test_start  n_test  logistic_old  logistic_new  logistic_diff  gradient_boosting_old  gradient_boosting_new  gradient_boosting_diff  majority
+fold                                                                                                                                               
+1     2021-01-01    2795        0.5063        0.5116         0.0054                 0.4984                 0.5070                  0.0086    0.4962
+2     2021-07-01    2873        0.5280        0.5134        -0.0146                 0.5096                 0.5089                 -0.0007    0.5078
+3     2022-01-01    2820        0.5007        0.4979        -0.0028                 0.4773                 0.4926                  0.0152    0.4823
+4     2022-07-01    2861        0.5152        0.5117        -0.0035                 0.5009                 0.5103                  0.0094    0.4869
+5     2023-01-01    2816        0.5114        0.5213         0.0099                 0.4844                 0.4862                  0.0018    0.4982
+6     2023-07-01    2842        0.5303        0.5303         0.0000                 0.5074                 0.5067                 -0.0007    0.5004
+7     2024-01-01    2816        0.5231        0.5213        -0.0018                 0.5210                 0.5188                 -0.0021    0.5334
+8     2024-07-01    2878        0.5285        0.5049        -0.0236                 0.5368                 0.5184                 -0.0184    0.5573
+9     2025-01-01    2791        0.4944        0.4891        -0.0054                 0.5081                 0.5342                  0.0262    0.5518
+10    2025-07-01    2864        0.5192        0.5164        -0.0028                 0.5189                 0.5286                  0.0098    0.5461
+11    2026-01-01    2723        0.5035        0.5116         0.0081                 0.4998                 0.5068                  0.0070    0.5079
+12    2026-07-01    2672        0.4936        0.4873        -0.0064                 0.5004                 0.4921                 -0.0082    0.4618
+
+--- logistic ---
+Accuracy: old 51.3051%, new 50.9852%, difference -0.320 percentage points
+  standard error of the difference: week block bootstrap 0.228 points (312 weeks; 95% interval -0.752 to +0.133); naive per row 0.174; over the 12 folds 0.268
+  difference / standard error = -1.40  (rule 1 needs more than +2)
+  the up/down prediction changed on 3456 of 33751 rows: 1674 became right, 1782 became wrong
+  folds where new is more accurate than old: 3 of 12 (from 2024-01: 1 of 6)
+  folds won against the majority baseline: old 7, new 8 of 12
+AUC: old 0.5067, new 0.5038, difference -0.0029 (week block bootstrap standard error 0.0019)
+Net backtest: old -835.13 USD, new -930.83 USD, difference -95.70 USD (week block bootstrap standard error 758.30; 914 of 8542 trades take the other direction)
+Decision rule: 1. accuracy up by more than 2 standard errors: False;  2. better in at least 7 of 12 folds: False;  3. net backtest not worse: False
+  -> no evidence that these news features help direction
+
+--- gradient_boosting ---
+Accuracy: old 50.5348%, new 50.9318%, difference +0.397 percentage points
+  standard error of the difference: week block bootstrap 0.278 points (312 weeks; 95% interval -0.172 to +0.920); naive per row 0.222; over the 12 folds 0.331
+  difference / standard error = +1.43  (rule 1 needs more than +2)
+  the up/down prediction changed on 5594 of 33751 rows: 2864 became right, 2730 became wrong
+  folds where new is more accurate than old: 7 of 12 (from 2024-01: 3 of 6)
+  folds won against the majority baseline: old 5, new 6 of 12
+AUC: old 0.5062, new 0.5077, difference +0.0015 (week block bootstrap standard error 0.0028)
+Net backtest: old -2305.41 USD, new -2927.33 USD, difference -621.92 USD (week block bootstrap standard error 1200.20; 1356 of 8542 trades take the other direction)
+Decision rule: 1. accuracy up by more than 2 standard errors: False;  2. better in at least 7 of 12 folds: True;  3. net backtest not worse: False
+  -> no evidence that these news features help direction
+
+====================================================================================================
+SECONDARY COMPARISON: cal31 vs calnews38
+====================================================================================================
+old = cal31 (31 features), new = calnews38 (38 features)
+
+All 12 folds pooled (bps per trade is before costs):
+                            accuracy  balanced_accuracy     auc  bps_per_trade folds_won_vs_majority
+model             features                                                                          
+gradient_boosting old         0.5083             0.5048  0.5088        -0.0550               5 of 12
+                  new         0.5088             0.5061  0.5092        -0.1737               6 of 12
+logistic          old         0.5137             0.5096  0.5079         0.5014               7 of 12
+                  new         0.5097             0.5064  0.5049         0.1753               7 of 12
+majority          old         0.5111             0.5000  0.5000         0.5809                     -
+                  new         0.5111             0.5000  0.5000         0.5809                     -
+
+The 6 folds from 2024-01 onwards:
+                            accuracy  balanced_accuracy     auc  bps_per_trade folds_won_vs_majority
+model             features                                                                          
+gradient_boosting old         0.5188             0.5113  0.5172         0.1728                1 of 6
+                  new         0.5142             0.5083  0.5119        -0.3129                2 of 6
+logistic          old         0.5145             0.5062  0.5060         0.4721                1 of 6
+                  new         0.5067             0.5000  0.4998        -0.0862                1 of 6
+majority          old         0.5272             0.5000  0.5000         1.1447                     -
+                  new         0.5272             0.5000  0.5000         1.1447                     -
+
+Accuracy per fold, old vs new:
+      test_start  n_test  logistic_old  logistic_new  logistic_diff  gradient_boosting_old  gradient_boosting_new  gradient_boosting_diff  majority
+fold                                                                                                                                               
+1     2021-01-01    2795        0.5030        0.5048         0.0018                 0.4937                 0.5081                  0.0143    0.4962
+2     2021-07-01    2873        0.5256        0.5165        -0.0090                 0.5124                 0.5078                 -0.0045    0.5078
+3     2022-01-01    2820        0.5004        0.4957        -0.0046                 0.4872                 0.4901                  0.0028    0.4823
+4     2022-07-01    2861        0.5114        0.5051        -0.0063                 0.5033                 0.5208                  0.0175    0.4869
+5     2023-01-01    2816        0.5096        0.5174         0.0078                 0.4879                 0.4826                 -0.0053    0.4982
+6     2023-07-01    2842        0.5274        0.5362         0.0088                 0.5021                 0.5116                  0.0095    0.5004
+7     2024-01-01    2816        0.5270        0.5252        -0.0018                 0.5277                 0.5373                  0.0096    0.5334
+8     2024-07-01    2878        0.5295        0.5104        -0.0191                 0.5400                 0.5059                 -0.0341    0.5573
+9     2025-01-01    2791        0.5030        0.5027        -0.0004                 0.5138                 0.5306                  0.0168    0.5518
+10    2025-07-01    2864        0.5203        0.5045        -0.0157                 0.5213                 0.5150                 -0.0063    0.5461
+11    2026-01-01    2723        0.5057        0.5024        -0.0033                 0.5079                 0.4983                 -0.0095    0.5079
+12    2026-07-01    2672        0.4996        0.4940        -0.0056                 0.5004                 0.4966                 -0.0037    0.4618
+
+--- logistic ---
+Accuracy: old 51.3703%, new 50.9703%, difference -0.400 percentage points
+  standard error of the difference: week block bootstrap 0.219 points (312 weeks; 95% interval -0.836 to +0.044); naive per row 0.170; over the 12 folds 0.239
+  difference / standard error = -1.83  (rule 1 needs more than +2)
+  the up/down prediction changed on 3303 of 33751 rows: 1584 became right, 1719 became wrong
+  folds where new is more accurate than old: 3 of 12 (from 2024-01: 0 of 6)
+  folds won against the majority baseline: old 7, new 7 of 12
+AUC: old 0.5079, new 0.5049, difference -0.0030 (week block bootstrap standard error 0.0019)
+Net backtest: old -600.67 USD, new -986.23 USD, difference -385.56 USD (week block bootstrap standard error 784.89; 854 of 8542 trades take the other direction)
+Decision rule: 1. accuracy up by more than 2 standard errors: False;  2. better in at least 7 of 12 folds: False;  3. net backtest not worse: False
+  -> no evidence that these news features help direction
+
+--- gradient_boosting ---
+Accuracy: old 50.8252%, new 50.8815%, difference +0.056 percentage points
+  standard error of the difference: week block bootstrap 0.283 points (312 weeks; 95% interval -0.491 to +0.604); naive per row 0.223; over the 12 folds 0.420
+  difference / standard error = +0.20  (rule 1 needs more than +2)
+  the up/down prediction changed on 5641 of 33751 rows: 2830 became right, 2811 became wrong
+  folds where new is more accurate than old: 6 of 12 (from 2024-01: 2 of 6)
+  folds won against the majority baseline: old 5, new 6 of 12
+AUC: old 0.5088, new 0.5092, difference +0.0004 (week block bootstrap standard error 0.0027)
+Net backtest: old -2637.67 USD, new -3649.61 USD, difference -1011.94 USD (week block bootstrap standard error 1078.64; 1416 of 8542 trades take the other direction)
+Decision rule: 1. accuracy up by more than 2 standard errors: False;  2. better in at least 7 of 12 folds: False;  3. net backtest not worse: False
+  -> no evidence that these news features help direction
+
+====================================================================================================
+BACKTEST TABLE (USD for a 0.01 lot; costs are positive numbers)
+====================================================================================================
+                               trades  win_rate_gross  win_rate_net  gross_usd  spread_cost  slippage_cost  swap_cost   net_usd  net_bps_per_trade  max_drawdown_usd
+strategy                                                                                                                                                            
+logistic (base27)                8542          0.5123        0.4919    1404.54       1618.5         512.52    108.648  -835.128            -0.3871          1256.162
+gradient_boosting (base27)       8542          0.5057        0.4862     -71.42       1618.5         512.52    102.968 -2305.408            -1.0201          2342.082
+logistic (news34)                8542          0.5112        0.4919    1305.32       1618.5         512.52    105.128  -930.828            -0.3942          1253.214
+gradient_boosting (news34)       8542          0.5060        0.4865    -696.06       1618.5         512.52    100.248 -2927.328            -1.4159          3030.172
+logistic (cal31)                 8542          0.5145        0.4940    1640.04       1618.5         512.52    109.688  -600.668            -0.3631          1357.868
+gradient_boosting (cal31)        8542          0.5062        0.4875    -401.52       1618.5         512.52    105.128 -2637.668            -1.2563          2719.120
+logistic (calnews38)             8542          0.5123        0.4924    1251.20       1618.5         512.52    106.408  -986.228            -0.4086          1711.074
+gradient_boosting (calnews38)    8542          0.5052        0.4865   -1417.94       1618.5         512.52    100.648 -3649.608            -1.4347          3769.292
+
+Noise check: 1000 random-direction runs on the same trade schedule:
+                               trades  gross_usd  random_gross_mean  random_gross_std  random_gross_95th  share_random_at_least_as_good  share_random_net_above_0
+strategy                                                                                                                                                         
+logistic (base27)                8542    1404.54            70.5516         1503.1294           2581.486                          0.188                     0.086
+gradient_boosting (base27)       8542     -71.42            70.5516         1503.1294           2581.486                          0.525                     0.086
+logistic (news34)                8542    1305.32            70.5516         1503.1294           2581.486                          0.203                     0.086
+gradient_boosting (news34)       8542    -696.06            70.5516         1503.1294           2581.486                          0.699                     0.086
+logistic (cal31)                 8542    1640.04            70.5516         1503.1294           2581.486                          0.152                     0.086
+gradient_boosting (cal31)        8542    -401.52            70.5516         1503.1294           2581.486                          0.614                     0.086
+logistic (calnews38)             8542    1251.20            70.5516         1503.1294           2581.486                          0.215                     0.086
+gradient_boosting (calnews38)    8542   -1417.94            70.5516         1503.1294           2581.486                          0.856                     0.086
+
+Net USD per year (by exit date):
+      logistic (base27)  gradient_boosting (base27)  logistic (news34)  gradient_boosting (news34)  logistic (cal31)  gradient_boosting (cal31)  logistic (calnews38)  gradient_boosting (calnews38)
+year                                                                                                                                                                                                
+2021             -88.09                     -493.87            -245.99                     -470.05            -84.13                    -452.97               -189.09                        -491.75
+2022            -306.32                     -791.58            -230.56                     -573.72           -418.96                    -765.96               -256.68                        -292.84
+2023            -173.73                       30.71              40.13                     -558.87           -219.87                    -194.33                  4.61                        -565.33
+2024             183.78                       54.70              35.52                       26.58             55.80                     -43.14                -79.60                         -28.28
+2025            -171.85                      711.73            -278.51                     -751.97            232.51                    -155.39               -552.03                        -247.75
+2026            -278.93                    -1817.11            -251.43                     -599.31           -166.03                   -1025.89                 86.55                       -2023.67
+
+====================================================================================================
+DESCRIPTIVE ONLY: rows right after news (not part of the decision rule)
+====================================================================================================
+Accuracy of base27 (old) and news34 (new) on the out-of-sample rows:
+                                       n  share_up  majority  logistic_old  logistic_new  gradient_boosting_old  gradient_boosting_new
+rows                                                                                                                                  
+a 4-hour news feature is non-zero   7071    0.5162    0.5162        0.5021        0.5035                 0.4988                  0.503
+all other rows                     26680    0.5098    0.5098        0.5160        0.5115                 0.5071                  0.511
+
+====================================================================================================
+FEATURE USEFULNESS (news34, all 12 out-of-sample folds)
+====================================================================================================
+Refit check passed: the refitted models give the walk-forward predictions.
+
+Logistic regression: coefficient of each news feature per fold (features are standardised,
+so coefficients are comparable; positive = pushes towards 'up'):
+      news_abs_z_4h  news_abs_z_24h  news_signed_4h  news_signed_24h  news_reaction_4h  news_reaction_24h  news_count_24h
+fold                                                                                                                     
+1           -0.0363          0.0881          0.0464          -0.0481            0.0303             0.0363         -0.0360
+2           -0.0456          0.0968          0.0437          -0.0331            0.0276             0.0456         -0.0345
+3           -0.0348          0.0779          0.0324          -0.0322            0.0376             0.0161         -0.0092
+4           -0.0318          0.0786          0.0253          -0.0267            0.0264             0.0148         -0.0150
+5           -0.0291          0.0590          0.0237          -0.0203            0.0110             0.0202          0.0112
+6           -0.0266          0.0585          0.0220          -0.0181            0.0263             0.0179          0.0133
+7           -0.0270          0.0462          0.0248          -0.0186            0.0355             0.0041          0.0329
+8           -0.0235          0.0347          0.0235          -0.0182            0.0356             0.0037          0.0383
+9           -0.0218          0.0243          0.0174          -0.0089            0.0354            -0.0127          0.0337
+10          -0.0183          0.0193          0.0199          -0.0136            0.0374            -0.0343          0.0232
+11          -0.0247          0.0193          0.0232          -0.0196            0.0298            -0.0243          0.0144
+12          -0.0247          0.0184          0.0240          -0.0207            0.0220            -0.0066          0.0168
+
+Summary over the 12 folds (rank 1 = largest coefficient in absolute size among all features):
+                   mean_coefficient     min     max  folds_positive  folds_negative  mean_rank_of_34
+news_abs_z_4h               -0.0287 -0.0456 -0.0183               0              12          18.7500
+news_abs_z_24h               0.0518  0.0184  0.0968              12               0          13.0833
+news_signed_4h               0.0272  0.0174  0.0464              12               0          20.0000
+news_signed_24h             -0.0232 -0.0481 -0.0089               0              12          22.8333
+news_reaction_4h             0.0296  0.0110  0.0376              12               0          18.0000
+news_reaction_24h            0.0067 -0.0343  0.0456               8               4          23.9167
+news_count_24h               0.0074 -0.0360  0.0383               8               4          21.8333
+
+For scale, the 8 features with the largest mean absolute coefficient:
+macd_hist          0.1597
+sma_20_slope       0.1162
+atr_14             0.1099
+close_vs_sma_20    0.1084
+ret_24             0.1038
+close_vs_sma_50    0.1026
+vol_24             0.0625
+ret_8              0.0606
+
+Permutation importance on the out-of-sample blocks (mean over 12 folds, 10 shuffles each).
+A drop above 0 means the model got worse when the feature was scrambled, so it was using it.
+
+logistic: the seven news features
+                   mean_accuracy_drop  folds_accuracy_drop_above_0  mean_auc_drop  folds_auc_drop_above_0  rank_by_auc_drop_of_34
+feature                                                                                                                          
+news_abs_z_4h                 0.00131                           10        0.00084                       8                      12
+news_abs_z_24h                0.00170                            7        0.00168                       6                       7
+news_signed_4h                0.00101                            9        0.00015                       6                      21
+news_signed_24h               0.00007                            7       -0.00032                       5                      27
+news_reaction_4h              0.00067                            7       -0.00078                       5                      29
+news_reaction_24h             0.00044                            7       -0.00096                       4                      31
+news_count_24h               -0.00170                            7       -0.00122                       6                      32
+logistic: top 8 of all 34 features by mean AUC drop
+                    mean_accuracy_drop  folds_accuracy_drop_above_0  mean_auc_drop  folds_auc_drop_above_0
+feature                                                                                                   
+macd_hist                      0.00589                            7        0.00651                       9
+ret_24                         0.00813                           10        0.00554                       8
+vol_24                         0.00551                            9        0.00485                      10
+close_vs_sma_50                0.00529                           11        0.00422                       7
+sma_20_slope                   0.00530                            9        0.00197                       7
+dist_prev_day_high             0.00342                            8        0.00169                       8
+news_abs_z_24h                 0.00170                            7        0.00168                       6
+dist_low_120                   0.00151                            8        0.00157                       8
+logistic: sum over the seven news features: accuracy drop +0.00349, AUC drop -0.00060
+
+gradient_boosting: the seven news features
+                   mean_accuracy_drop  folds_accuracy_drop_above_0  mean_auc_drop  folds_auc_drop_above_0  rank_by_auc_drop_of_34
+feature                                                                                                                          
+news_abs_z_4h                -0.00051                            5       -0.00067                       3                      31
+news_abs_z_24h                0.00248                            8        0.00182                       8                       6
+news_signed_4h                0.00080                            9        0.00147                      10                      10
+news_signed_24h               0.00219                            8        0.00152                       6                       8
+news_reaction_4h             -0.00098                            5       -0.00109                       3                      34
+news_reaction_24h             0.00178                            8       -0.00009                       7                      22
+news_count_24h                0.00132                            8       -0.00020                       7                      23
+gradient_boosting: top 8 of all 34 features by mean AUC drop
+                    mean_accuracy_drop  folds_accuracy_drop_above_0  mean_auc_drop  folds_auc_drop_above_0
+feature                                                                                                   
+dist_prev_day_high             0.00435                           10        0.00422                       9
+rsi_14                         0.00525                            9        0.00390                       9
+dist_low_120                   0.00317                            9        0.00314                       9
+ret_72                         0.00226                           10        0.00258                      10
+dist_high_120                  0.00523                           11        0.00228                       8
+news_abs_z_24h                 0.00248                            8        0.00182                       8
+ret_24                         0.00285                           10        0.00168                      10
+news_signed_24h                0.00219                            8        0.00152                       6
+gradient_boosting: sum over the seven news features: accuracy drop +0.00709, AUC drop +0.00275
+
+====================================================================================================
+PLACEBO: 27 features + 7 columns of pure random numbers (yardstick only)
+====================================================================================================
+Difference = accuracy with 7 random columns minus base27 accuracy, in percentage points:
+ seed             model  accuracy  difference_points  folds_improved    auc   net_usd  net_difference
+    0          logistic    0.5113            -0.1748               2 0.5059  -987.268         -152.14
+    0 gradient_boosting    0.5102             0.4889              10 0.5081 -1490.768          814.64
+    1          logistic    0.5105            -0.2548               3 0.5057 -1250.188         -415.06
+    1 gradient_boosting    0.5076             0.2222               6 0.5073 -2788.168         -482.76
+    2          logistic    0.5105            -0.2578               2 0.5069 -1363.728         -528.60
+    2 gradient_boosting    0.5075             0.2193               7 0.5066 -1487.668          817.74
+    3          logistic    0.5105            -0.2578               5 0.5059 -1138.608         -303.48
+    3 gradient_boosting    0.5058             0.0415               6 0.5056 -4017.788        -1712.38
+    4          logistic    0.5120            -0.1037               6 0.5061 -1481.388         -646.26
+    4 gradient_boosting    0.5086             0.3230               9 0.5107 -2221.568           83.84
+
+====================================================================================================
+ALARMS (accuracy above 56% or a profitable net backtest = suspect a bug first)
+====================================================================================================
+Shuffled-label check with the news features: accuracy 0.5105, share of 'up' in the test blocks 0.5111
+None: no pooled accuracy above 56% and no positive net backtest.
+
+Saved: D:\Projects\gold-bot\data\oos_predictions_news.csv (33751 rows)
+
+Saved: D:\Projects\gold-bot\data\oos_predictions_news_cal.csv (33751 rows)
+
+====================================================================================================
+VERDICT (decision rule fixed in advance; primary comparison, logistic regression)
+====================================================================================================
+1. accuracy higher by more than 2 standard errors: False (difference -0.320 points, standard error 0.228 points)
+2. more accurate in at least 7 of 12 folds:        False (3 of 12)
+3. net backtest not worse:                         False (-835.13 -> -930.83 USD)
+VERDICT: no evidence that these news features help direction
+(gradient boosting, same rule: no evidence that these news features help direction)
+
+Existing files checked before and after (58 files in data/, models/, REPORT_PART*.md and the imported scripts): all identical
+Saved: D:\Projects\gold-bot\data\news_experiment_results.json
+Saved: D:\Projects\gold-bot\data\news_experiment_output.txt

@@ -1,0 +1,41 @@
+﻿Candles 2022-10-06 06:15:00 to 2026-12-28 18:30:00; 36 HIGH events with at least 15 releases.
+
+event                                           n    15m  usual    60m  usual  range60  90% 60m  cont.  against surprise
+FOMC Press Conference                          34   8.85   1.09  16.96   2.11    26.68    37.44    59%                 -
+Average Hourly Earnings m/m                    48  10.02   1.69  11.56   4.77    24.93    47.81    42%         74% of 34
+Nonfarm Payrolls                               48  10.02   1.69  11.56   4.77    24.93    47.81    42%         71% of 48
+Unemployment Rate                              48  10.02   1.69  11.56   4.77    24.93    47.81    42%         37% of 41
+CPI                                            50   9.62   1.69  10.15   4.77    22.69    29.14    50%         49% of 49
+CPI y/y                                        50   9.62   1.69  10.15   4.77    22.69    29.14    50%         51% of 43
+CPI m/m                                        49   9.49   1.69   9.69   4.77    22.75    29.84    51%         54% of 39
+Core CPI m/m                                   49   9.49   1.69   9.69   4.77    22.75    29.84    51%         57% of 28
+Core CPI n.s.a. m/m                            49   9.49   1.69   9.69   4.77    22.75    29.84    51%                 -
+Fed Interest Rate Decision                     34   6.69   1.09   9.22   2.11    24.88    40.71    53%                 -
+Fed Chair Powell Speech                        35   3.43   1.53   7.54   2.87    15.08    15.24    49%                 -
+New Home Sales                                 51   3.94   2.78   7.05   4.83    12.80    19.61    49%         61% of 49
+ADP Nonfarm Employment Change                  51   2.52   1.69   6.34   4.77    13.41    18.49    55%         50% of 48
+MNI Chicago Business Barometer                 49   3.23   2.43   6.22   5.89    14.25    20.38    63%         41% of 44
+GDP Sales q/q                                  48   4.81   1.69   6.18   4.77    15.95    23.59    58%         58% of 41
+GDP q/q                                        48   4.81   1.69   6.18   4.77    15.95    23.59    58%         68% of 40
+ISM Non-Manufacturing PMI                      48   4.60   2.78   5.90   4.83    15.83    16.01    42%         60% of 42
+ISM Non-Manufacturing Prices Paid              48   4.60   2.78   5.90   4.83    15.83    16.01    42%         69% of 45
+S&P Global Services PMI                        64   3.09   2.43   5.87   5.89    14.04    18.76    47%         62% of 61
+Initial Jobless Claims                        212   4.24   1.69   5.62   4.77    13.06    17.37    54%        39% of 201
+Philadelphia Fed Manufacturing Index           51   4.27   1.69   5.52   4.77    13.00    14.83    51%         54% of 50
+Core PCE Price Index m/m                       49   2.45   1.69   5.42   4.77    13.00    23.41    63%         47% of 32
+Core PCE Price Index y/y                       49   2.45   1.69   5.42   4.77    13.00    23.41    63%         42% of 38
+PPI m/m                                        50   4.71   1.69   5.41   4.77    14.28    17.03    50%         59% of 44
+CB Consumer Confidence Index                   51   3.26   2.78   5.30   4.83    12.51    21.83    61%         52% of 50
+ISM Manufacturing PMI                          50   3.71   2.78   5.12   4.83    14.03    18.14    52%         52% of 46
+ISM Manufacturing Prices Paid                  50   3.71   2.78   5.12   4.83    14.03    18.14    52%         47% of 47
+S&P Global Manufacturing PMI                   64   2.93   2.43   5.08   5.89    13.06    18.01    39%         67% of 55
+JOLTS Job Openings                             50   5.88   2.78   5.06   4.83    16.34    21.46    40%         59% of 49
+Durable Goods Orders m/m                       51   3.01   1.69   5.02   4.77    11.45    24.21    47%         51% of 51
+Existing Home Sales                            50   3.97   2.78   4.97   4.83    12.10    15.44    54%         57% of 49
+Core Retail Sales m/m                          51   4.64   1.69   4.46   4.77    13.06    14.54    41%         44% of 48
+Retail Sales m/m                               51   4.64   1.69   4.46   4.77    13.06    14.54    41%         46% of 50
+EIA Crude Oil Stocks Change                   219   2.30   2.78   3.73   4.83     9.48    15.91    48%        48% of 208
+30-Year Bond Auction                           51   2.14   1.22   3.44   2.25     6.94    10.99    47%                 -
+10-Year Note Auction                           51   1.48   1.22   3.17   2.25     6.68     9.10    58%                 -
+
+Saved: data/news_reaction.json

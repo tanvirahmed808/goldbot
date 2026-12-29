@@ -1,0 +1,33 @@
+{
+  "server": "MetaQuotes-Demo",
+  "account_currency": "USD",
+  "gold": {
+    "name": "XAUUSD",
+    "point": 0.01,
+    "digits": 2,
+    "trade_contract_size": 100.0,
+    "spread": 15,
+    "swap_mode": 1,
+    "swap_long": -12.6,
+    "swap_short": -4.6,
+    "swap_rollover3days": 3,
+    "volume_min": 0.01,
+    "volume_step": 0.01,
+    "trade_stops_level": 0
+  },
+  "found_symbols": {
+    "EURUSD": "EURUSD",
+    "USDJPY": "USDJPY",
+    "USDCNH": "USDCNH",
+    "XAGUSD": "XAGUSD",
+    "XPTUSD": "XPTUSD",
+    "S&P 500": "US500"
+  },
+  "not_found": [
+    "Dollar index",
+    "Crude oil",
+    "BTCUSD",
+    "VIX",
+    "US 10-year yield"
+  ]
+}

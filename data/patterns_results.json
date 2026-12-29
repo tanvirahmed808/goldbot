@@ -1,0 +1,326 @@
+{
+  "fibonacci_38.2": {
+    "trades": 1172,
+    "win_rate": 0.5401023890784983,
+    "gross_usd": -937.0700000000027,
+    "net_usd": -1196.390000000004,
+    "net_per_trade": -1.0208105802047815,
+    "t_stat": -1.1150962645823301,
+    "max_drawdown_usd": 1448.4700000000205,
+    "years_positive": 2,
+    "years": 9,
+    "by_year": {
+      "2018": -86.9,
+      "2019": -247.63,
+      "2020": 125.03,
+      "2021": -323.54,
+      "2022": -189.59,
+      "2023": -32.82,
+      "2024": -307.09,
+      "2025": 435.25,
+      "2026": -569.1
+    },
+    "exits": {
+      "target": 544,
+      "stop": 388,
+      "time": 240
+    },
+    "random_side_median_usd": -805.6999999999962,
+    "random_side_p95_usd": 864.1599999999911,
+    "checks": {
+      "net_above_zero": false,
+      "years_positive_at_least_6": false,
+      "t_stat_above_3": false,
+      "above_random_side_p95": false
+    },
+    "passes": false
+  },
+  "fibonacci_50.0": {
+    "trades": 968,
+    "win_rate": 0.4793388429752066,
+    "gross_usd": -45.43000000000143,
+    "net_usd": -258.9100000000019,
+    "net_per_trade": -0.2674690082644648,
+    "t_stat": -0.2794749774516517,
+    "max_drawdown_usd": 953.0400000000021,
+    "years_positive": 4,
+    "years": 9,
+    "by_year": {
+      "2018": -44.35,
+      "2019": -312.67,
+      "2020": 136.93,
+      "2021": -114.44,
+      "2022": -242.71,
+      "2023": 62.62,
+      "2024": -318.01,
+      "2025": 456.92,
+      "2026": 116.8
+    },
+    "exits": {
+      "stop": 416,
+      "target": 369,
+      "time": 183
+    },
+    "random_side_median_usd": -666.9400000000037,
+    "random_side_p95_usd": 971.9059999999926,
+    "checks": {
+      "net_above_zero": false,
+      "years_positive_at_least_6": false,
+      "t_stat_above_3": false,
+      "above_random_side_p95": false
+    },
+    "passes": false
+  },
+  "fibonacci_61.8": {
+    "trades": 807,
+    "win_rate": 0.40396530359355637,
+    "gross_usd": 175.24999999999955,
+    "net_usd": -3.8200000000005616,
+    "net_per_trade": -0.0047335811648086265,
+    "t_stat": -0.004719050533624258,
+    "max_drawdown_usd": 945.4499999999982,
+    "years_positive": 3,
+    "years": 9,
+    "by_year": {
+      "2018": -70.19,
+      "2019": -158.37,
+      "2020": 63.83,
+      "2021": -48.28,
+      "2022": -139.07,
+      "2023": -27.19,
+      "2024": -180.83,
+      "2025": 156.82,
+      "2026": 399.46
+    },
+    "exits": {
+      "stop": 446,
+      "target": 243,
+      "time": 118
+    },
+    "random_side_median_usd": -344.89499999999884,
+    "random_side_p95_usd": 1093.9614999999972,
+    "checks": {
+      "net_above_zero": false,
+      "years_positive_at_least_6": false,
+      "t_stat_above_3": false,
+      "above_random_side_p95": false
+    },
+    "passes": false
+  },
+  "engulfing_with_trend": {
+    "trades": 2439,
+    "win_rate": 0.36080360803608036,
+    "gross_usd": 286.89464285714575,
+    "net_usd": -245.69535714285536,
+    "net_per_trade": -0.1007361037896086,
+    "t_stat": -0.22920179788440517,
+    "max_drawdown_usd": 947.9553571428623,
+    "years_positive": 2,
+    "years": 9,
+    "by_year": {
+      "2018": -54.46,
+      "2019": -85.29,
+      "2020": 367.6,
+      "2021": -162.55,
+      "2022": -166.22,
+      "2023": -56.42,
+      "2024": -24.87,
+      "2025": -99.29,
+      "2026": 35.81
+    },
+    "exits": {
+      "stop": 1489,
+      "target": 709,
+      "time": 241
+    },
+    "random_side_median_usd": -613.655714285707,
+    "random_side_p95_usd": 1064.4357678571498,
+    "checks": {
+      "net_above_zero": false,
+      "years_positive_at_least_6": false,
+      "t_stat_above_3": false,
+      "above_random_side_p95": false
+    },
+    "passes": false
+  },
+  "pin_bar_with_trend": {
+    "trades": 2078,
+    "win_rate": 0.36284889316650626,
+    "gross_usd": -242.16857142859112,
+    "net_usd": -695.0485714285923,
+    "net_per_trade": -0.33447958201568445,
+    "t_stat": -0.7200610776525298,
+    "max_drawdown_usd": 1258.66321428572,
+    "years_positive": 3,
+    "years": 9,
+    "by_year": {
+      "2018": -77.2,
+      "2019": -97.94,
+      "2020": -232.32,
+      "2021": -209.17,
+      "2022": 90.39,
+      "2023": -65.71,
+      "2024": 270.26,
+      "2025": 183.36,
+      "2026": -556.72
+    },
+    "exits": {
+      "stop": 1266,
+      "target": 580,
+      "time": 232
+    },
+    "random_side_median_usd": 24.51517857141745,
+    "random_side_p95_usd": 1486.1559642857087,
+    "checks": {
+      "net_above_zero": false,
+      "years_positive_at_least_6": false,
+      "t_stat_above_3": false,
+      "above_random_side_p95": false
+    },
+    "passes": false
+  },
+  "donchian_20_breakout": {
+    "trades": 2493,
+    "win_rate": 0.3574007220216607,
+    "gross_usd": -64.0632142857005,
+    "net_usd": -612.1932142857024,
+    "net_per_trade": -0.24556486734284091,
+    "t_stat": -0.5746897317892272,
+    "max_drawdown_usd": 791.2039285714094,
+    "years_positive": 3,
+    "years": 9,
+    "by_year": {
+      "2018": -74.39,
+      "2019": -28.83,
+      "2020": 50.4,
+      "2021": -99.53,
+      "2022": -193.19,
+      "2023": -53.0,
+      "2024": 155.29,
+      "2025": 63.0,
+      "2026": -431.93
+    },
+    "exits": {
+      "stop": 1537,
+      "target": 746,
+      "time": 210
+    },
+    "random_side_median_usd": -983.708392857128,
+    "random_side_p95_usd": 649.2439642857223,
+    "checks": {
+      "net_above_zero": false,
+      "years_positive_at_least_6": false,
+      "t_stat_above_3": false,
+      "above_random_side_p95": false
+    },
+    "passes": false
+  },
+  "sma_20_50_cross": {
+    "trades": 918,
+    "win_rate": 0.4008714596949891,
+    "gross_usd": 1359.3500000000045,
+    "net_usd": 1159.0700000000036,
+    "net_per_trade": 1.2626034858387838,
+    "t_stat": 1.7222040639306588,
+    "max_drawdown_usd": 419.76857142857193,
+    "years_positive": 7,
+    "years": 9,
+    "by_year": {
+      "2018": -26.92,
+      "2019": 39.09,
+      "2020": -63.37,
+      "2021": 80.77,
+      "2022": 133.61,
+      "2023": 52.26,
+      "2024": 270.33,
+      "2025": 241.89,
+      "2026": 431.42
+    },
+    "exits": {
+      "stop": 516,
+      "target": 282,
+      "time": 120
+    },
+    "random_side_median_usd": -69.75160714285356,
+    "random_side_p95_usd": 873.6824285714303,
+    "checks": {
+      "net_above_zero": true,
+      "years_positive_at_least_6": true,
+      "t_stat_above_3": false,
+      "above_random_side_p95": true
+    },
+    "passes": false
+  },
+  "rsi_30_70_reversal": {
+    "trades": 1259,
+    "win_rate": 0.3653693407466243,
+    "gross_usd": 48.83071428571179,
+    "net_usd": -225.45928571428882,
+    "net_per_trade": -0.17907806649268374,
+    "t_stat": -0.25204079703317217,
+    "max_drawdown_usd": 1001.1182142857133,
+    "years_positive": 3,
+    "years": 9,
+    "by_year": {
+      "2018": 30.26,
+      "2019": -83.11,
+      "2020": -21.67,
+      "2021": -181.99,
+      "2022": -16.95,
+      "2023": -14.31,
+      "2024": 6.75,
+      "2025": -283.71,
+      "2026": 339.27
+    },
+    "exits": {
+      "stop": 751,
+      "target": 306,
+      "time": 202
+    },
+    "random_side_median_usd": -373.0212500000072,
+    "random_side_p95_usd": 834.5679642857109,
+    "checks": {
+      "net_above_zero": false,
+      "years_positive_at_least_6": false,
+      "t_stat_above_3": false,
+      "above_random_side_p95": false
+    },
+    "passes": false
+  },
+  "trend_pullback_sma": {
+    "trades": 1787,
+    "win_rate": 0.365976496922216,
+    "gross_usd": 365.635357142859,
+    "net_usd": -23.434642857142137,
+    "net_per_trade": -0.013113957950275399,
+    "t_stat": -0.028784512781256235,
+    "max_drawdown_usd": 799.1846428571392,
+    "years_positive": 4,
+    "years": 9,
+    "by_year": {
+      "2018": -33.69,
+      "2019": -50.1,
+      "2020": -281.65,
+      "2021": 24.39,
+      "2022": 94.79,
+      "2023": -10.89,
+      "2024": 169.71,
+      "2025": 299.09,
+      "2026": -235.09
+    },
+    "exits": {
+      "stop": 1074,
+      "target": 533,
+      "time": 180
+    },
+    "random_side_median_usd": 402.8971428571456,
+    "random_side_p95_usd": 1534.0780357142971,
+    "checks": {
+      "net_above_zero": false,
+      "years_positive_at_least_6": false,
+      "t_stat_above_3": false,
+      "above_random_side_p95": false
+    },
+    "passes": false
+  }
+}
