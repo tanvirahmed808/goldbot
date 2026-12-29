@@ -95,3 +95,25 @@ several hours. Two earlier runs were stopped when the code changed (36 of 149 an
   (buttons, two new tables), `analysis.py` (`level_setups`), `REPORT_PART9.md` (sections 9.1, 9.2, new 9.4),
   `results/15_third_fix_news_and_patterns.md` (mutation line).
 - Not changed: `bot.py`, `test_bot.py`.
+
+## 7. Addendum, 2026-12-29 evening
+
+- **First real manual trade.** The owner pressed BUY 0.01 on a grade C level setup (against the trend on H1, H4
+  and D1) at 14:47 server time: entry 3,589.30, stop 3,577.99, target 3,611.76. The stop was hit; result about
+  -11.31 USD. Balance 99,988.13. The order path worked as built (filled, stored as "manual", held by the bot).
+  Gold then fell to about 3,553.
+- **Why the bot looked dead.** The PC went to sleep again (19:02 to 21:57 PC time). Windows gives the reason
+  as "Battery": the laptop runs on battery and Windows puts it to sleep when the battery is low. The bot's
+  request to stay awake cannot stop that. The charger must stay plugged in.
+- **Why the bot opened nothing by itself.** Its rule (SMA 20/50 cross on H1) fires about 2 to 3 times a week.
+  The last cross was on 2026-12-28 13:00 server time, before the bot was switched to this rule.
+- **Added: paper trades of all 12 entry rules.** Every H1 signal of every rule is written down at the moment
+  the candle closes and scored later (stop 2 x ATR, target the same distance, costs included). Nothing is
+  sent. A rule should get the demo account only after 30 or more closed paper trades with a net result above
+  zero. Checked with made-up signals on a copy of the journal; no real signal has been recorded yet.
+- **Added: stronger warning** in the BUY / SELL confirmation box: it now names the failed checks and says
+  when the trade goes against the market bias.
+- The two level-setup signals in the journal (both BUY, grade C) are closed: both LOST (-13.03, -15.58 USD on paper).
+- No trade was forced. No rule has an edge that was shown; opening trades just to be active would only add costs.
+- The code was pushed to the owner's GitHub repository (branch main). Market data, logs and the local
+  databases are left out.
